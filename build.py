@@ -60,7 +60,7 @@ def selection_blocks(section,slug):
   if entry.get('text'):blocks += [p(entry['text'])]
   if entry.get('headers'):blocks += [table(entry['headers'],entry['rows'])]
   if entry.get('items'):blocks += [ul(entry['items'])]
-  if entry.get('links'):blocks += [ul([a(labels[path],path) for path in entry['links']])]
+  if entry.get('links'):blocks += [ul([a(labels.get(path, 'INBYTE公式のファームウェア更新情報・手順'),path) for path in entry['links']])]
  return blocks
 def add(path,title,description,blocks,kind='WebPage',product=None,modified=None):
  pages.append(dict(path=path,title=title,description=description,blocks=blocks,kind=kind,product=product,modified=max(config['updated'],modified or config['updated'])))
