@@ -33,7 +33,7 @@ LINKFLOW P3000・P3000Aなどの業務用ボディカメラは、株式会社INB
 
 ## 関連する用途
 
-- [業務用ボディカメラの製品案内・購入相談｜株式会社INBYTE](body-camera.md)
+- [カスハラ対策・現場の安全対策に使う業務用ボディカメラ｜株式会社INBYTE](body-camera.md)
 - [録画を安全活動・KYT・環境改善・QC活動に活用する](safety-review.md)
 - [現場映像を共有して遠隔支援したい](remote-support.md)
 
