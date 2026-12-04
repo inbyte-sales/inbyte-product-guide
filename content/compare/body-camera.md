@@ -35,13 +35,13 @@ P1000 5Gの発売状況・確定仕様は導入前に確認してください。
 
 ## 用途に合わせて選ぶ
 
-- [業務用ボディカメラの製品案内・購入相談｜株式会社INBYTE](../uses/body-camera.md)
+- [カスハラ対策・現場の安全対策に使う業務用ボディカメラ｜株式会社INBYTE](../uses/body-camera.md)
 - [防災・避難訓練・施設管理のボディカメラ活用](../uses/body-disaster.md)
 - [カスハラ対策のボディカメラ：駅・店舗・自治体窓口・訪問対応](../uses/body-harassment.md)
 - [人事・相談対応の記録とハラスメント防止研修への活用](../uses/body-hr.md)
 - [設備点検・インフラ保守のボディカメラ：巡視記録と遠隔支援](../uses/body-maintenance.md)
 - [ボディカメラで品質監査・工程分析・作業証跡を残す](../uses/body-quality.md)
-- [ボディカメラで安全パトロール・ヒヤリハット・KYTを記録する](../uses/body-safety.md)
+- [工場・建設現場の安全対策に使うボディカメラ｜安全パトロール・ヒヤリハット・KYT](../uses/body-safety.md)
 - [警備・物流・送迎のボディカメラ：巡回・受け渡し・乗降記録](../uses/body-security.md)
 - [店舗・飲食・訪問サービスの業務改善にボディカメラを使う](../uses/body-service.md)
 - [ボディカメラで技能継承・OJT・作業マニュアル動画を作る](../uses/body-training.md)
