@@ -110,6 +110,28 @@ add('index.html','INBYTE 製品・用途ガイド','車両の安全確認、現�
 catalog_blocks=[p('製品カテゴリごとに、用途・機能・仕様・導入条件を確認できます。'),*sales_blocks()]
 for cat in dict.fromkeys(v['category'] for v in P.values()):
  catalog_blocks += [h(cat),ul([plink(s) for s,v in P.items() if v['category']==cat])]
+def add_clear_ppf():
+ lines=(ROOT/'clear-ppf.md').read_text(encoding='utf-8-sig').splitlines()
+ blocks=[]
+ rows=[]
+ for line in [*lines[1:],'']:
+  line=line.strip()
+  if line.startswith('|'):
+   cells=[v.strip() for v in line.strip('|').split('|')]
+   if not all(re.fullmatch(r'[-: ]+',v) for v in cells):rows.append(cells)
+   continue
+  if rows:
+   blocks.append(table(rows[0],rows[1:]))
+   rows=[]
+  if line.startswith('## '):blocks.append(h(line[3:]))
+  elif line.startswith('**') and line.endswith('**'):blocks.append(('h3',line[2:-2]))
+  elif line.startswith('['):
+   label,href=line[1:-1].split('](',1)
+   blocks.append(p(a(label,href)))
+  elif line:blocks.append(p(line))
+ add('products/clear-ppf.html',lines[0][2:],'透明PPFの用途・仕様と仕入れ相談。発売中、1ロール単位で受注し、出荷は後日となります。',blocks,modified='2026-12-04')
+ catalog_blocks.extend([h('表面保護フィルム'),p(a('透明PPF（ペイントプロテクションフィルム）','products/clear-ppf.html'))])
+add_clear_ppf()
 add('products.html','製品一覧','INBYTEのAIカメラ、接近警報レーダー、外観検査、ボディカメラなどの製品・機種一覧です。',catalog_blocks,kind='CollectionPage')
 add('uses.html','用途別ガイド一覧','フォークリフト、トラック、建設現場、外観検査、現場記録など、課題別に製品を探せます。',[p('必要な機能と設置対象に合わせてお選びください。'),*[block for group in dict.fromkeys(u['group'] for u in U.values()) for block in [h(group),ul([ulink(s) for s,u in U.items() if u['group']==group])]]],kind='CollectionPage')
 add('compare.html','製品比較一覧','Qシリーズ、iシリーズ、レーダー、LINKFLOWの違いを用途・構成から比較できます。',[p('機種間の違いを確認し、製品ページで詳細な条件をご確認ください。'),ul([a(c['title'],'compare/'+c['slug']+'.html') for c in data['comparisons']])],kind='CollectionPage')
@@ -269,6 +291,7 @@ def build(out,base,production):
  intro+='[用途から選ぶ](content/uses.md) · [全製品](content/products.md) · [比較表](content/compare.md) · [販売パートナー募集](content/partners.md) · [出典](content/sources.md)\n\n'
  intro+='## 課題から製品を探す\n\n'+'\n'.join('- ['+U[slug]['title']+'](content/uses/'+slug+'.md)' for slug in ['body-camera','vehicle-person-safety','radar','inspection'])+'\n\n'
  intro+='## よくある質問・Q&A\n\n[分野別・用途別に質問を探す](content/faq.md)\n\n'+'\n'.join('- ['+F[fid]['question']+'](content/faq/'+F[fid]['category']+'.md#'+fid+')' for fid in ['faq-body-kyt','faq-body-ojt','faq-q-alarm','faq-q-kyt','faq-protect-camera','faq-add-10'])+'\n\n'
+ intro+='[透明PPF｜製品仕様・仕入れ相談](clear-ppf.md)\n\n'
  intro+='## 製品・機種一覧\n\n'+'\n'.join('- ['+v['name']+'](content/products/'+s+'.md)' for s,v in P.items())+'\n\n'
  intro+='## 公開と更新\n\n[公開手順](PUBLISHING.md)に従ってGitHub Pagesを設定すると、HTML・正規URL・XMLサイトマップを公開URLに合わせて生成できます。編集元は `data/catalog.json` と `faq-content.json`、生成コマンドは `python build.py` です。FAQの回答・関連リンク・製品と用途の対応は同じデータからHTMLとMarkdownへ反映します。\n'
  (ROOT/'README.md').write_text(intro,encoding='utf-8')

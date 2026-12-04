@@ -14,7 +14,7 @@ LINKFLOW P3000・P3000Aなどの業務用ボディカメラは、株式会社INB
 
 ## 課題から製品を探す
 
-- [業務用ボディカメラの製品案内・購入相談｜株式会社INBYTE](content/uses/body-camera.md)
+- [カスハラ対策・現場の安全対策に使う業務用ボディカメラ｜株式会社INBYTE](content/uses/body-camera.md)
 - [車両用AIカメラ・人物検知による事故防止支援｜株式会社INBYTE](content/uses/vehicle-person-safety.md)
 - [車両・重機用ミリ波レーダー（近接警戒装置）｜INBYTE](content/uses/radar.md)
 - [AI外観検査・目視検査の自動化｜AVIS｜株式会社INBYTE](content/uses/inspection.md)
@@ -29,6 +29,8 @@ LINKFLOW P3000・P3000Aなどの業務用ボディカメラは、株式会社INB
 - [QX・Q7の録画映像を安全活動・KYT・環境改善・QC活動に使えますか？](content/faq/q-series.md#faq-q-kyt)
 - [PROTECT EYEの画質・画角・暗所性能は何で決まりますか？](content/faq/protect-eye.md#faq-protect-camera)
 - [AVIS：目視検査の自動化を相談するとき、何を用意すればよいですか？](content/faq/avis.md#faq-add-10)
+
+[透明PPF｜製品仕様・仕入れ相談](clear-ppf.md)
 
 ## 製品・機種一覧
 
