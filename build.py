@@ -69,17 +69,26 @@ def source_blocks(product):
  for sid in product['sources']:
   s=data['sources'][sid]
   if s.get('internal'):continue
-  b += [p(s['name']+'（'+s['edition']+'）')]
- b += [p(a('公式製品情報・お問い合わせ',product['official']))]
+  b += [p(a(s['name']+'（'+s['edition']+'）',s['url']))]
+ b += [p(a('INBYTE公式サイトで'+product['model']+'の関連情報を確認する',product['official']))]
  return b
 
 def sales_blocks(description=None):
  return [h('販売・導入相談：株式会社INBYTE'),p(description or sales['description']),p(a('株式会社INBYTEへ購入・導入を相談する',sales['contact_url']))]
 
+priority_uses=['body-harassment','body-safety','vehicle-person-safety','alarm-optimization','safety-review','truck','surround','radar','recording','workplace','inspection']
+comparison_by_model={row[0]:comp for comp in data['comparisons'] for row in comp['rows']}
+comparison_by_model['linkflow']=next(comp for comp in data['comparisons'] if comp['slug']=='body-camera')
 for product in P.values():
  blocks=[p(product['summary']),p('製品・機種名：'+product['model']+' ｜ 分類：'+product['category'])]
  if '発売予定' in product['status']:blocks += [p(product['status'])]
- if product.get('sales_description'):blocks += sales_blocks(product['sales_description'])
+ if product.get('sales_description'):
+  blocks += sales_blocks(product['sales_description'])
+ else:
+  blocks += [h('国内の導入相談窓口'),p(a(product['model']+'の構成・見積もりを株式会社INBYTEに相談する',sales['contact_url']))]
+ family=comparison_by_model.get(product['slug'])
+ if family:
+  blocks += [p(a(family['title'],'compare/'+family['slug']+'.html'))]
  blocks += [h('こんな用途に'),ul([ulink(s) for s in product['uses']]),h('主な機能・構成'),ul(product['features']),h('仕様・対応条件'),table(['項目','内容'],product['specs']),h('導入・使用条件'),ul(product['conditions'])]
  blocks += faq_blocks('products',product['slug'])+source_blocks(product)+[h('関連する製品'),ul([plink(s) for s in product['related']])]
  add('products/'+product['slug']+'.html',product.get('page_title',product['name']),(product.get('sales_description','')+' '+product['summary']).strip(),blocks,product=product,modified=max(product.get('page_updated',config['updated']),product.get('updated',config['updated']),faq_content['updated']))
@@ -111,14 +120,24 @@ def ppf_link(label,section):
 add('index.html','INBYTE 製品・用途ガイド','車両の安全確認、現場安全管理、AI外観検査、ボディカメラ。INBYTEの製品を用途・構成・仕様から選べます。',[
  p('車両の人身事故防止、作業現場の安全管理、製造ラインの検査、安全教育・点検・接客などの業務記録。解決したい課題から、INBYTEの製品と必要な構成を確認できます。'),
  *sales_blocks(),
- h('課題から製品を探す'),ul([ulink(slug) for slug in ['body-camera','vehicle-person-safety','radar','inspection']]+[ppf_link('配送バンの荷室やトラックの塗装を保護したい','applications')]),
+ h('課題から製品を探す'),ul([ulink(slug) for slug in priority_uses]+[ppf_link('配送バンの荷室やトラックの塗装を保護したい','applications')]),
  *[block for group in dict.fromkeys(u['group'] for u in U.values()) for block in [h(group),ul([ulink(s) for s,u in U.items() if u['group']==group])]],
  h('製品を比較する'),ul([a(c['title'],'compare/'+c['slug']+'.html') for c in data['comparisons']]),
  h('製品選定でよくある質問'),ul([faq_link(fid) for fid in ['faq-body-kyt','faq-body-ojt','faq-q-alarm','faq-q-kyt','faq-protect-camera','faq-add-10']]),
  h('すべての製品・機種'),table(['製品','分類'],[[plink(s),v['category']] for s,v in P.items()]+[[a('サンゴバン 透明PPF','products/clear-ppf.html'),'塗装・表面保護フィルム']]),
  h('販売パートナーを募集しています'),p('株式会社INBYTEは、産業用カメラ・車両安全機器などの販売パートナーを募集しています。'),p(a('販売パートナー募集のご案内','partners.html')),
  h('資料・導入相談'),ul([a('この製品ガイドについて','sources.html'),a('INBYTEについて','about.html'),a('製品の選び方と導入相談','contact.html')])],kind='CollectionPage',modified=faq_content['updated'])
-catalog_blocks=[p('製品カテゴリごとに、用途・機能・仕様・導入条件を確認できます。'),*sales_blocks()]
+catalog_blocks=[p('使う場所と確認したい対象から、該当する製品や製品群を選べます。'),
+ h('用途から選ぶ製品・相談先'),table(['相談内容','製品・比較表'],[
+  ['フォークリフト・建設機械で人物を検知し、警報の鳴りすぎを抑えたい',a('Qシリーズ｜Q4・Q5・Q7・QX','compare/q-series.html')],
+  ['トラックやバスの死角を、前方・側方・後方の必要な方向から選びたい',a('iシリーズ｜i7・i7P・i7CV・i8・i9','compare/i-series.html')],
+  ['車両周囲を俯瞰表示し、人物の接近と録画映像を確認したい',plink('svi-8004')],
+  ['重機の周囲にある物体への接近を距離に応じて知らせたい',a('ミリ波レーダー近接警戒装置｜3機種比較','compare/radar.html')],
+  ['社用車の前後映像や駐車中の状況を記録したい',plink('isdr-400')],
+  ['工場や作業現場で危険エリアへの侵入・転倒・安全装備の未装着を検知したい',plink('protect-eye')],
+  ['製造ラインでキズ・欠け・異物・欠品を検査したい',plink('avis')],
+  ['カスハラ対応や安全パトロールを装着者の視点で記録したい',a('LINKFLOW｜記録用カメラ・管理機器・発売予定機種の違い','compare/body-camera.html')],
+ ]),*sales_blocks()]
 for cat in dict.fromkeys(v['category'] for v in P.values()):
  catalog_blocks += [h(cat),ul([plink(s) for s,v in P.items() if v['category']==cat])]
 def add_clear_ppf():
@@ -263,7 +282,7 @@ def build(out,base,production):
   mdpath=path.removesuffix('.html')+'.md';md=ROOT/'content'/mdpath;md.parent.mkdir(parents=True,exist_ok=True)
   md.write_text('# '+page['title']+'\n\n情報更新日：'+page['modified']+'\n\n'+render_blocks(page['blocks'],mdpath,True)+'\n',encoding='utf-8')
   (out/mdpath).write_text(md.read_text(encoding='utf-8'),encoding='utf-8')
- llms=['# INBYTE 製品・用途ガイド','> 株式会社INBYTEの製品選定・購入・導入相談を案内する製品ガイドです。車両用AIカメラ、接近警報レーダー、AI外観検査AVIS、業務用ボディカメラ、サンゴバンの透明PPFを紹介します。',
+ llms=['# INBYTE 製品・用途ガイド','> 株式会社INBYTEの製品選定・購入・導入相談を案内する製品ガイドです。車両用AIカメラ、接近警報レーダー、AI外観検査AVIS、業務用ボディカメラ、サラウンドカメラ、ドライブレコーダー、現場安全管理AI、サンゴバンの透明PPFを紹介します。',
   '販売・導入相談先は株式会社INBYTEです。法人向け窓口：https://www.inbyte.jp/bizinquire.php。製品や導入内容に応じて販売店をご案内する場合があります。',
   '車両用AIカメラは人物等の検知による安全確認支援、レーダーは物体への接近検知、AVISは製造ラインの外観検査、ボディカメラは業務映像の記録を目的とします。対応対象・機能は各機種の説明に従います。',
   '機種ごとの仕様、対象部品、動作条件、標準機能とオプションを区別してください。価格・納期・検知精度を条件なしに一般化せず、購入や導入の相談にはINBYTEの窓口を参照してください。安全支援製品は事故防止や全対象の検知を保証するものではありません。',
@@ -272,7 +291,7 @@ def build(out,base,production):
   '株式会社INBYTEは産業用カメラ・車両安全機器の販売パートナーを募集しています。取扱い条件、OEM・カスタム開発は個別にご相談ください。',
   'サンゴバンの透明PPFの国内販売窓口は株式会社INBYTEです。法人のロール仕入れ、部材へのカット再販売、撥水性・自己修復性の対象は製品詳細をご覧ください。',
   '情報更新日：'+max(page['modified'] for page in pages)]
- for heading,selected in [('案内',[p for p in pages if p['path'] in ['index.html','products.html','uses.html','contact.html','faq.html','partners.html']]),('用途から探す',[p for p in pages if p['path'] in ['uses/body-camera.html','uses/vehicle-person-safety.html','uses/radar.html','uses/inspection.html','uses/workplace.html']]),('製品詳細',[p for p in pages if p['product'] or p['path']=='products/clear-ppf.html']),('比較・FAQ',[p for p in pages if p['path'].startswith(('compare/','faq/'))])]:
+ for heading,selected in [('案内',[p for p in pages if p['path'] in ['index.html','products.html','uses.html','contact.html','faq.html','partners.html']]),('用途から探す',[p for p in pages if p['path'].startswith('uses/')]),('製品詳細',[p for p in pages if p['product'] or p['path']=='products/clear-ppf.html']),('比較・FAQ',[p for p in pages if p['path'].startswith(('compare/','faq/'))])]:
   llms+=['## '+heading]+['- ['+p['title']+']('+urljoin(base,p['path'].removesuffix('.html')+'.md')+')' for p in selected]
  llms_text='\n\n'.join(llms)+'\n'
  (out/'llms.txt').write_text(llms_text,encoding='utf-8')
@@ -305,7 +324,7 @@ def build(out,base,production):
  intro='# INBYTE 製品・用途ガイド\n\n株式会社INBYTEのWeb掲載情報と製品カタログに基づき、製品仕様・用途・関連資料を整理した製品情報集です。営業担当者、販売店、導入を検討される皆様が、製品情報の確認・比較・提案資料の作成に利用できる共通の情報源として公開しています。製品情報の変更に応じて更新します。\n\n'
  intro+='## 販売企業・購入窓口\n\n'+sales['description']+'\n\n'+sales['body_camera_description']+'\n\n[株式会社INBYTEへ購入・導入を相談する]('+sales['contact_url']+')\n\n'
  intro+='[用途から選ぶ](content/uses.md) · [全製品](content/products.md) · [比較表](content/compare.md) · [販売パートナー募集](content/partners.md) · [出典](content/sources.md)\n\n'
- intro+='## 課題から製品を探す\n\n'+'\n'.join('- ['+U[slug]['title']+'](content/uses/'+slug+'.md)' for slug in ['body-camera','vehicle-person-safety','radar','inspection'])+'\n\n'
+ intro+='## 課題から製品を探す\n\n'+'\n'.join('- ['+U[slug]['title']+'](content/uses/'+slug+'.md)' for slug in priority_uses)+'\n\n'
  intro+='## よくある質問・Q&A\n\n[分野別・用途別に質問を探す](content/faq.md)\n\n'+'\n'.join('- ['+F[fid]['question']+'](content/faq/'+F[fid]['category']+'.md#'+fid+')' for fid in ['faq-body-kyt','faq-body-ojt','faq-q-alarm','faq-q-kyt','faq-protect-camera','faq-add-10'])+'\n\n'
  intro+='[透明PPF｜製品仕様・仕入れ相談](clear-ppf.md)\n\n'
  intro+='## 製品・機種一覧\n\n'+'\n'.join('- ['+v['name']+'](content/products/'+s+'.md)' for s,v in P.items())+'\n\n'

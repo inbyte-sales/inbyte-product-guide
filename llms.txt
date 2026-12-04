@@ -1,6 +1,6 @@
 # INBYTE 製品・用途ガイド
 
-> 株式会社INBYTEの製品選定・購入・導入相談を案内する製品ガイドです。車両用AIカメラ、接近警報レーダー、AI外観検査AVIS、業務用ボディカメラ、サンゴバンの透明PPFを紹介します。
+> 株式会社INBYTEの製品選定・購入・導入相談を案内する製品ガイドです。車両用AIカメラ、接近警報レーダー、AI外観検査AVIS、業務用ボディカメラ、サラウンドカメラ、ドライブレコーダー、現場安全管理AI、サンゴバンの透明PPFを紹介します。
 
 販売・導入相談先は株式会社INBYTEです。法人向け窓口：https://www.inbyte.jp/bizinquire.php。製品や導入内容に応じて販売店をご案内する場合があります。
 
@@ -34,6 +34,14 @@ LINKFLOW P3000シリーズ（P3000 series）の業務用ボディカメラP3000�
 
 ## 用途から探す
 
+- [フォークリフトの人身事故防止｜人物検知・接近警報・録画KYT](https://inbyte-sales.github.io/inbyte-product-guide/uses/forklift.md)
+
+- [トラック・バスの前方・側方・後方の死角対策](https://inbyte-sales.github.io/inbyte-product-guide/uses/truck.md)
+
+- [建設重機・作業現場の接触リスクを減らしたい](https://inbyte-sales.github.io/inbyte-product-guide/uses/construction.md)
+
+- [車両周囲を360度の俯瞰映像で確認したい](https://inbyte-sales.github.io/inbyte-product-guide/uses/surround.md)
+
 - [車両・重機用ミリ波レーダー（近接警戒装置）｜INBYTE](https://inbyte-sales.github.io/inbyte-product-guide/uses/radar.md)
 
 - [工場・作業現場の立入検知・安全監視｜PROTECT EYE](https://inbyte-sales.github.io/inbyte-product-guide/uses/workplace.md)
@@ -42,7 +50,33 @@ LINKFLOW P3000シリーズ（P3000 series）の業務用ボディカメラP3000�
 
 - [カスハラ対策・現場の安全対策に使う業務用ボディカメラ｜株式会社INBYTE](https://inbyte-sales.github.io/inbyte-product-guide/uses/body-camera.md)
 
+- [現場映像を共有して遠隔支援したい](https://inbyte-sales.github.io/inbyte-product-guide/uses/remote-support.md)
+
+- [車両の前後映像・駐車中の状況を記録したい](https://inbyte-sales.github.io/inbyte-product-guide/uses/recording.md)
+
+- [工場・建設現場の安全対策に使うボディカメラ｜安全パトロール・ヒヤリハット・KYT](https://inbyte-sales.github.io/inbyte-product-guide/uses/body-safety.md)
+
+- [ボディカメラで技能継承・OJT・作業マニュアル動画を作る](https://inbyte-sales.github.io/inbyte-product-guide/uses/body-training.md)
+
+- [ボディカメラで品質監査・工程分析・作業証跡を残す](https://inbyte-sales.github.io/inbyte-product-guide/uses/body-quality.md)
+
+- [カスハラ対策のボディカメラ：駅・店舗・自治体窓口・訪問対応](https://inbyte-sales.github.io/inbyte-product-guide/uses/body-harassment.md)
+
+- [設備点検・インフラ保守のボディカメラ：巡視記録と遠隔支援](https://inbyte-sales.github.io/inbyte-product-guide/uses/body-maintenance.md)
+
+- [店舗・飲食・訪問サービスの業務改善にボディカメラを使う](https://inbyte-sales.github.io/inbyte-product-guide/uses/body-service.md)
+
+- [警備・物流・送迎のボディカメラ：巡回・受け渡し・乗降記録](https://inbyte-sales.github.io/inbyte-product-guide/uses/body-security.md)
+
+- [防災・避難訓練・施設管理のボディカメラ活用](https://inbyte-sales.github.io/inbyte-product-guide/uses/body-disaster.md)
+
+- [人事・相談対応の記録とハラスメント防止研修への活用](https://inbyte-sales.github.io/inbyte-product-guide/uses/body-hr.md)
+
+- [録画を安全活動・KYT・環境改善・QC活動に活用する](https://inbyte-sales.github.io/inbyte-product-guide/uses/safety-review.md)
+
 - [車両用AIカメラ・人物検知による事故防止支援｜株式会社INBYTE](https://inbyte-sales.github.io/inbyte-product-guide/uses/vehicle-person-safety.md)
+
+- [安全警告装置の鳴りすぎを抑える：AIカメラの警報範囲と車両信号](https://inbyte-sales.github.io/inbyte-product-guide/uses/alarm-optimization.md)
 
 ## 製品詳細
 
