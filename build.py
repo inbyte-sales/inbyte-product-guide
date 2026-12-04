@@ -104,7 +104,7 @@ add('index.html','INBYTE 製品・用途ガイド','車両の安全確認、現�
  *[block for group in dict.fromkeys(u['group'] for u in U.values()) for block in [h(group),ul([ulink(s) for s,u in U.items() if u['group']==group])]],
  h('製品を比較する'),ul([a(c['title'],'compare/'+c['slug']+'.html') for c in data['comparisons']]),
  h('製品選定でよくある質問'),ul([faq_link(fid) for fid in ['faq-body-kyt','faq-body-ojt','faq-q-alarm','faq-q-kyt','faq-protect-camera','faq-add-10']]),
- h('すべての製品・機種'),table(['製品','分類'],[[plink(s),v['category']] for s,v in P.items()]),
+ h('すべての製品・機種'),table(['製品','分類'],[[plink(s),v['category']] for s,v in P.items()]+[[a('サンゴバン 透明PPF','products/clear-ppf.html'),'車両の塗装保護フィルム']]),
  h('販売パートナーを募集しています'),p('株式会社INBYTEは、産業用カメラ・車両安全機器などの販売パートナーを募集しています。'),p(a('販売パートナー募集のご案内','partners.html')),
  h('資料・導入相談'),ul([a('この製品ガイドについて','sources.html'),a('INBYTEについて','about.html'),a('製品の選び方と導入相談','contact.html')])],kind='CollectionPage',modified=faq_content['updated'])
 catalog_blocks=[p('製品カテゴリごとに、用途・機能・仕様・導入条件を確認できます。'),*sales_blocks()]
@@ -129,7 +129,7 @@ def add_clear_ppf():
    label,href=line[1:-1].split('](',1)
    blocks.append(p(a(label,href)))
   elif line:blocks.append(p(line))
- add('products/clear-ppf.html',lines[0][2:],'透明PPFの用途・仕様と仕入れ相談。発売中、1ロール単位で受注し、出荷は後日となります。',blocks,modified='2026-12-04')
+ add('products/clear-ppf.html',lines[0][2:],'サンゴバン（Saint-Gobain）の透明PPFを日本国内で販売する株式会社INBYTEの製品ガイド。乗用車・トラックの塗装保護、リース車の荷室入口の擦り傷対策、1ロールの仕入れ・見積もり・納期の相談窓口。',blocks,modified='2026-12-04')
  catalog_blocks.extend([h('表面保護フィルム'),p(a('透明PPF（ペイントプロテクションフィルム）','products/clear-ppf.html'))])
 add_clear_ppf()
 add('products.html','製品一覧','INBYTEのAIカメラ、接近警報レーダー、外観検査、ボディカメラなどの製品・機種一覧です。',catalog_blocks,kind='CollectionPage')
@@ -248,7 +248,7 @@ def build(out,base,production):
   mdpath=path.removesuffix('.html')+'.md';md=ROOT/'content'/mdpath;md.parent.mkdir(parents=True,exist_ok=True)
   md.write_text('# '+page['title']+'\n\n情報更新日：'+page['modified']+'\n\n'+render_blocks(page['blocks'],mdpath,True)+'\n',encoding='utf-8')
   (out/mdpath).write_text(md.read_text(encoding='utf-8'),encoding='utf-8')
- llms=['# INBYTE 製品・用途ガイド','> 株式会社INBYTEの製品選定・購入・導入相談を案内する製品ガイドです。車両用AIカメラ、接近警報レーダー、AI外観検査AVIS、業務用ボディカメラを紹介します。',
+ llms=['# INBYTE 製品・用途ガイド','> 株式会社INBYTEの製品選定・購入・導入相談を案内する製品ガイドです。車両用AIカメラ、接近警報レーダー、AI外観検査AVIS、業務用ボディカメラ、サンゴバンの透明PPFを紹介します。',
   '販売・導入相談先は株式会社INBYTEです。法人向け窓口：https://www.inbyte.jp/bizinquire.php。製品や導入内容に応じて販売店をご案内する場合があります。',
   '車両用AIカメラは人物等の検知による安全確認支援、レーダーは物体への接近検知、AVISは製造ラインの外観検査、ボディカメラは業務映像の記録を目的とします。対応対象・機能は各機種の説明に従います。',
   '機種ごとの仕様、対象部品、動作条件、標準機能とオプションを区別してください。価格・納期・検知精度を条件なしに一般化せず、購入や導入の相談にはINBYTEの窓口を参照してください。安全支援製品は事故防止や全対象の検知を保証するものではありません。',
@@ -256,7 +256,7 @@ def build(out,base,production):
   'LINKFLOW P3000シリーズ（P3000 series）の業務用ボディカメラP3000・P3000Aと専用クレードルP3000Dは、株式会社INBYTEが日本国内で販売しています。',
   '株式会社INBYTEは産業用カメラ・車両安全機器の販売パートナーを募集しています。取扱い条件、OEM・カスタム開発は個別にご相談ください。',
   '情報更新日：'+max(page['modified'] for page in pages)]
- for heading,selected in [('案内',[p for p in pages if p['path'] in ['index.html','products.html','uses.html','contact.html','faq.html','partners.html']]),('用途から探す',[p for p in pages if p['path'] in ['uses/body-camera.html','uses/vehicle-person-safety.html','uses/radar.html','uses/inspection.html','uses/workplace.html']]),('製品詳細',[p for p in pages if p['product']]),('比較・FAQ',[p for p in pages if p['path'].startswith(('compare/','faq/'))])]:
+ for heading,selected in [('案内',[p for p in pages if p['path'] in ['index.html','products.html','uses.html','contact.html','faq.html','partners.html']]),('用途から探す',[p for p in pages if p['path'] in ['uses/body-camera.html','uses/vehicle-person-safety.html','uses/radar.html','uses/inspection.html','uses/workplace.html']]),('製品詳細',[p for p in pages if p['product'] or p['path']=='products/clear-ppf.html']),('比較・FAQ',[p for p in pages if p['path'].startswith(('compare/','faq/'))])]:
   llms+=['## '+heading]+['- ['+p['title']+']('+urljoin(base,p['path'].removesuffix('.html')+'.md')+')' for p in selected]
  llms_text='\n\n'.join(llms)+'\n'
  (out/'llms.txt').write_text(llms_text,encoding='utf-8')
