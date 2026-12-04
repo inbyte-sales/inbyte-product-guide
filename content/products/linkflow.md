@@ -12,13 +12,15 @@ LINKFLOW P3000シリーズの国内販売元は株式会社INBYTEです。価格
 
 [株式会社INBYTEへ購入・導入を相談する](https://www.inbyte.jp/bizinquire.php)
 
+[LINKFLOW比較：記録・管理・遠隔共有で選ぶ](../compare/body-camera.md)
+
 ## こんな用途に
 
-- [業務用ボディカメラの製品案内・購入相談｜株式会社INBYTE](../uses/body-camera.md)
-- [ボディカメラで安全パトロール・ヒヤリハット・KYTを記録する](../uses/body-safety.md)
+- [カスハラ対策のボディカメラ：駅・店舗・自治体窓口・訪問対応](../uses/body-harassment.md)
+- [工場・建設現場の安全対策に使うボディカメラ｜安全パトロール・ヒヤリハット・KYT](../uses/body-safety.md)
+- [カスハラ対策・現場の安全対策に使う業務用ボディカメラ｜株式会社INBYTE](../uses/body-camera.md)
 - [ボディカメラで技能継承・OJT・作業マニュアル動画を作る](../uses/body-training.md)
 - [ボディカメラで品質監査・工程分析・作業証跡を残す](../uses/body-quality.md)
-- [カスハラ対策のボディカメラ：駅・店舗・自治体窓口・訪問対応](../uses/body-harassment.md)
 - [設備点検・インフラ保守のボディカメラ：巡視記録と遠隔支援](../uses/body-maintenance.md)
 - [店舗・飲食・訪問サービスの業務改善にボディカメラを使う](../uses/body-service.md)
 - [警備・物流・送迎のボディカメラ：巡回・受け渡し・乗降記録](../uses/body-security.md)
@@ -99,11 +101,11 @@ P3000・P3000Aは64GBの内蔵メモリに録画するモデルで、PC・NAS・
 
 ## 関連情報
 
-車両用安全ソリューション 総合製品カタログ（CL_General product_02／2026年6月）
+[車両用安全ソリューション 総合製品カタログ（CL_General product_02／2026年6月）](https://www.inbyte.jp/download/catalog/inbyte_integrated_catalog_web.pdf)
 
-業務用ボディカメラLinkFlowシリーズ（2026年8月／P4–10）
+[業務用ボディカメラLinkFlowシリーズ（2026年8月／P4–10）](https://www.inbyte.jp/linkflow.php)
 
-[公式製品情報・お問い合わせ](https://www.inbyte.jp/linkflow.php)
+[INBYTE公式サイトでLINKFLOWの関連情報を確認する](https://www.inbyte.jp/linkflow.php)
 
 ## 関連する製品
 

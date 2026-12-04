@@ -12,6 +12,8 @@
 
 [株式会社INBYTEへ購入・導入を相談する](https://www.inbyte.jp/bizinquire.php)
 
+[iシリーズ比較：前方・側方・後方の確認範囲で選ぶ](../compare/i-series.md)
+
 ## こんな用途に
 
 - [トラック・バスの前方・側方・後方の死角対策](../uses/truck.md)
@@ -62,9 +64,9 @@ iシリーズは、人・自転車・バイクの接近をAIで検知して警�
 
 ## 関連情報
 
-車両用安全ソリューション 総合製品カタログ（CL_General product_02／2026年6月）
+[車両用安全ソリューション 総合製品カタログ（CL_General product_02／2026年6月）](https://www.inbyte.jp/download/catalog/inbyte_integrated_catalog_web.pdf)
 
-[公式製品情報・お問い合わせ](https://www.inbyte.jp/products.php)
+[INBYTE公式サイトでi7Pの関連情報を確認する](https://www.inbyte.jp/products.php)
 
 ## 関連する製品
 

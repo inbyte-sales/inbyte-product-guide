@@ -6,6 +6,10 @@ PROTECT EYEは、市販のPoE対応ネットワークカメラの映像をエッ
 
 製品・機種名：PTE-01 ｜ 分類：現場安全管理AI
 
+## 国内の導入相談窓口
+
+[PTE-01の構成・見積もりを株式会社INBYTEに相談する](https://www.inbyte.jp/bizinquire.php)
+
 ## こんな用途に
 
 - [工場・作業現場の立入検知・安全監視｜PROTECT EYE](../uses/workplace.md)
@@ -76,9 +80,9 @@ PROTECT EYEの撮影性能は、接続する市販PoEカメラの解像度、画
 
 ## 関連情報
 
-AIカメラソリューション「Protect EYE」のご案内（2026年8月／P5–10）
+[AIカメラソリューション「Protect EYE」のご案内（2026年8月／P5–10）](https://www.inbyte.jp/protecteye.php)
 
-[公式製品情報・お問い合わせ](https://www.inbyte.jp/protecteye.php)
+[INBYTE公式サイトでPTE-01の関連情報を確認する](https://www.inbyte.jp/protecteye.php)
 
 ## 関連する製品
 

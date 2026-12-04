@@ -12,6 +12,8 @@ RODS-RL6は、レーダーで周囲の物体への接近を検知する安全支
 
 [株式会社INBYTEへ購入・導入を相談する](https://www.inbyte.jp/bizinquire.php)
 
+[ミリ波レーダー（近接警戒装置）比較｜検知距離・映像確認で選ぶ](../compare/radar.md)
+
 ## こんな用途に
 
 - [車両・重機用ミリ波レーダー（近接警戒装置）｜INBYTE](../uses/radar.md)
@@ -84,9 +86,9 @@ RODS-RL6は3種類の検知モードから選択できます。必要な距離�
 
 ## 関連情報
 
-車両用安全ソリューション 総合製品カタログ（CL_General product_02／2026年6月）
+[車両用安全ソリューション 総合製品カタログ（CL_General product_02／2026年6月）](https://www.inbyte.jp/download/catalog/inbyte_integrated_catalog_web.pdf)
 
-[公式製品情報・お問い合わせ](https://www.inbyte.jp/rods_rl6.php)
+[INBYTE公式サイトでRODS-RL6 接近警報レーダーの関連情報を確認する](https://www.inbyte.jp/rods_rl6.php)
 
 ## 関連する製品
 

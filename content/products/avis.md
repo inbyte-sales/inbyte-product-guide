@@ -85,9 +85,9 @@ AVISは、AIモデルの学習・調整をオンラインで行い、実装後�
 
 ## 関連情報
 
-AI検品システム「AVIS」のご案内（2026年8月／P4–10）
+[AI検品システム「AVIS」のご案内（2026年8月／P4–10）](https://www.inbyte.jp/avis.php)
 
-[公式製品情報・お問い合わせ](https://www.inbyte.jp/avis.php)
+[INBYTE公式サイトでAVISの関連情報を確認する](https://www.inbyte.jp/avis.php)
 
 ## 関連する製品
 

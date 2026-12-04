@@ -6,6 +6,10 @@ ISDR-400は、フロントFull HD・リアHDの映像を記録する2カメラ�
 
 製品・機種名：S-CREW ISDR-400 ドライブレコーダー ｜ 分類：ドライブレコーダー
 
+## 国内の導入相談窓口
+
+[S-CREW ISDR-400 ドライブレコーダーの構成・見積もりを株式会社INBYTEに相談する](https://www.inbyte.jp/bizinquire.php)
+
 ## こんな用途に
 
 - [車両の前後映像・駐車中の状況を記録したい](../uses/recording.md)
@@ -63,9 +67,9 @@ S-CREW ISDR-400の駐車録画には、別売の常時電源コードと車両�
 
 ## 関連情報
 
-車両用安全ソリューション 総合製品カタログ（CL_General product_02／2026年6月）
+[車両用安全ソリューション 総合製品カタログ（CL_General product_02／2026年6月）](https://www.inbyte.jp/download/catalog/inbyte_integrated_catalog_web.pdf)
 
-[公式製品情報・お問い合わせ](https://www.inbyte.jp/isdr400.php)
+[INBYTE公式サイトでS-CREW ISDR-400 ドライブレコーダーの関連情報を確認する](https://www.inbyte.jp/isdr400.php)
 
 ## 関連する製品
 

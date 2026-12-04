@@ -12,6 +12,8 @@ i7CVは、トラックなどの前方と左側方を2台のカメラで確認す
 
 [株式会社INBYTEへ購入・導入を相談する](https://www.inbyte.jp/bizinquire.php)
 
+[iシリーズ比較：前方・側方・後方の確認範囲で選ぶ](../compare/i-series.md)
+
 ## こんな用途に
 
 - [トラック・バスの前方・側方・後方の死角対策](../uses/truck.md)
@@ -65,9 +67,9 @@ i7CVは、前方と左側方を2台のカメラで確認し、人・自転車・
 
 ## 関連情報
 
-i7CV AIコーナービューシステム（INBYTE公式製品情報）
+[i7CV AIコーナービューシステム（INBYTE公式製品情報）](https://www.inbyte.jp/i7cv.html)
 
-[公式製品情報・お問い合わせ](https://www.inbyte.jp/i7cv.html)
+[INBYTE公式サイトでi7CVの関連情報を確認する](https://www.inbyte.jp/i7cv.html)
 
 ## 関連する製品
 

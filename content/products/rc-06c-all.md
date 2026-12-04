@@ -12,6 +12,8 @@ RC-06C-ALLは、レーダーで周囲の物体への接近を検知する安全�
 
 [株式会社INBYTEへ購入・導入を相談する](https://www.inbyte.jp/bizinquire.php)
 
+[ミリ波レーダー（近接警戒装置）比較｜検知距離・映像確認で選ぶ](../compare/radar.md)
+
 ## こんな用途に
 
 - [車両・重機用ミリ波レーダー（近接警戒装置）｜INBYTE](../uses/radar.md)
@@ -80,9 +82,9 @@ RC-06C-ALLはミリ波レーダー搭載カメラ（1080P SONY CMOS、赤外線L
 
 ## 関連情報
 
-車両用安全ソリューション 総合製品カタログ（CL_General product_02／2026年6月）
+[車両用安全ソリューション 総合製品カタログ（CL_General product_02／2026年6月）](https://www.inbyte.jp/download/catalog/inbyte_integrated_catalog_web.pdf)
 
-[公式製品情報・お問い合わせ](https://www.inbyte.jp/rc_06c_all.php)
+[INBYTE公式サイトでRC-06C-ALL 接近警報レーダーの関連情報を確認する](https://www.inbyte.jp/rc_06c_all.php)
 
 ## 関連する製品
 

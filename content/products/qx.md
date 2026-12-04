@@ -12,6 +12,8 @@
 
 [株式会社INBYTEへ購入・導入を相談する](https://www.inbyte.jp/bizinquire.php)
 
+[人身事故防止に特化した車両用AIカメラ｜Qシリーズ4機種の比較](../compare/q-series.md)
+
 ## こんな用途に
 
 - [フォークリフトの人身事故防止｜人物検知・接近警報・録画KYT](../uses/forklift.md)
@@ -86,9 +88,9 @@ Qシリーズは、取り付け位置、警報距離、対応する車両信号�
 
 ## 関連情報
 
-車両用安全ソリューション 総合製品カタログ（CL_General product_02／2026年6月）
+[車両用安全ソリューション 総合製品カタログ（CL_General product_02／2026年6月）](https://www.inbyte.jp/download/catalog/inbyte_integrated_catalog_web.pdf)
 
-[公式製品情報・お問い合わせ](https://www.inbyte.jp/qx.php)
+[INBYTE公式サイトでQXの関連情報を確認する](https://www.inbyte.jp/qx.php)
 
 ## 関連する製品
 
