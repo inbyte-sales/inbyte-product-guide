@@ -48,8 +48,8 @@ P3000は画角148.2°・重量140g、P3000Aは画角210°・重量136gです。P
 - [LINKFLOW 業務用ボディカメラ](../products/linkflow.md)
 - [LINKFLOW P3000 ボディカメラ](../products/p3000.md)
 - [LINKFLOW P3000A ボディカメラ](../products/p3000a.md)
-- [業務用ボディカメラの製品案内・購入相談｜株式会社INBYTE](../uses/body-camera.md)
-- [ボディカメラで安全パトロール・ヒヤリハット・KYTを記録する](../uses/body-safety.md)
+- [カスハラ対策・現場の安全対策に使う業務用ボディカメラ｜株式会社INBYTE](../uses/body-camera.md)
+- [工場・建設現場の安全対策に使うボディカメラ｜安全パトロール・ヒヤリハット・KYT](../uses/body-safety.md)
 - [ボディカメラで技能継承・OJT・作業マニュアル動画を作る](../uses/body-training.md)
 - [カスハラ対策のボディカメラ：駅・店舗・自治体窓口・訪問対応](../uses/body-harassment.md)
 
@@ -67,7 +67,7 @@ P3000は画角148.2°・重量140g、P3000Aは画角210°・重量136gです。P
 
 - [LINKFLOW P3000 ボディカメラ](../products/p3000.md)
 - [LINKFLOW P3000D 専用クレードル](../products/p3000d.md)
-- [ボディカメラで安全パトロール・ヒヤリハット・KYTを記録する](../uses/body-safety.md)
+- [工場・建設現場の安全対策に使うボディカメラ｜安全パトロール・ヒヤリハット・KYT](../uses/body-safety.md)
 - [ボディカメラで品質監査・工程分析・作業証跡を残す](../uses/body-quality.md)
 - [カスハラ対策のボディカメラ：駅・店舗・自治体窓口・訪問対応](../uses/body-harassment.md)
 - [警備・物流・送迎のボディカメラ：巡回・受け渡し・乗降記録](../uses/body-security.md)
@@ -81,7 +81,7 @@ P3000Dは4連の充電・転送クレードルです。複数台の充電とデ�
 
 - [LINKFLOW 業務用ボディカメラ](../products/linkflow.md)
 - [LINKFLOW P3000D 専用クレードル](../products/p3000d.md)
-- [業務用ボディカメラの製品案内・購入相談｜株式会社INBYTE](../uses/body-camera.md)
+- [カスハラ対策・現場の安全対策に使う業務用ボディカメラ｜株式会社INBYTE](../uses/body-camera.md)
 - [ボディカメラで技能継承・OJT・作業マニュアル動画を作る](../uses/body-training.md)
 - [店舗・飲食・訪問サービスの業務改善にボディカメラを使う](../uses/body-service.md)
 
@@ -93,7 +93,7 @@ P1000 5Gは、5G／LTEでの映像共有と双方向音声に対応するモデ�
 
 - [LINKFLOW 業務用ボディカメラ](../products/linkflow.md)
 - [LINKFLOW P1000 5G 遠隔映像共有カメラ](../products/p1000-5g.md)
-- [業務用ボディカメラの製品案内・購入相談｜株式会社INBYTE](../uses/body-camera.md)
+- [カスハラ対策・現場の安全対策に使う業務用ボディカメラ｜株式会社INBYTE](../uses/body-camera.md)
 - [現場映像を共有して遠隔支援したい](../uses/remote-support.md)
 - [設備点検・インフラ保守のボディカメラ：巡視記録と遠隔支援](../uses/body-maintenance.md)
 - [防災・避難訓練・施設管理のボディカメラ活用](../uses/body-disaster.md)
@@ -104,11 +104,11 @@ P1000 5Gは、5G／LTEでの映像共有と双方向音声に対応するモデ�
 
 LINKFLOW P3000・P3000Aで作業者目線の映像を記録し、安全教育やKYT（危険予知訓練）に活用できます。通路の死角、人と車両の交錯、作業前の確認などを撮影し、担当者が必要な場面を選んで振り返ります。装着位置と作業姿勢に合わせて、確認したい範囲が映るかを事前に確認します。
 
-- [ボディカメラで安全パトロール・ヒヤリハット・KYTを記録する](../uses/body-safety.md)
+- [工場・建設現場の安全対策に使うボディカメラ｜安全パトロール・ヒヤリハット・KYT](../uses/body-safety.md)
 - [LINKFLOW P3000 ボディカメラ](../products/p3000.md)
 - [LINKFLOW P3000A ボディカメラ](../products/p3000a.md)
 - [LINKFLOW 業務用ボディカメラ](../products/linkflow.md)
-- [業務用ボディカメラの製品案内・購入相談｜株式会社INBYTE](../uses/body-camera.md)
+- [カスハラ対策・現場の安全対策に使う業務用ボディカメラ｜株式会社INBYTE](../uses/body-camera.md)
 - [録画を安全活動・KYT・環境改善・QC活動に活用する](../uses/safety-review.md)
 
 <a id="faq-body-ojt"></a>
@@ -122,7 +122,7 @@ P3000・P3000Aは、熟練者の段取り、工具の配置、確認動作を装
 - [LINKFLOW 業務用ボディカメラ](../products/linkflow.md)
 - [LINKFLOW P3000 ボディカメラ](../products/p3000.md)
 - [LINKFLOW P3000A ボディカメラ](../products/p3000a.md)
-- [業務用ボディカメラの製品案内・購入相談｜株式会社INBYTE](../uses/body-camera.md)
+- [カスハラ対策・現場の安全対策に使う業務用ボディカメラ｜株式会社INBYTE](../uses/body-camera.md)
 
 <a id="faq-body-harassment"></a>
 
@@ -196,7 +196,7 @@ P3000・P3000Aで誘導担当者の視点から通路の詰まりや見通しを
 - [LINKFLOW 業務用ボディカメラ](../products/linkflow.md)
 - [LINKFLOW P3000 ボディカメラ](../products/p3000.md)
 - [LINKFLOW P3000A ボディカメラ](../products/p3000a.md)
-- [業務用ボディカメラの製品案内・購入相談｜株式会社INBYTE](../uses/body-camera.md)
+- [カスハラ対策・現場の安全対策に使う業務用ボディカメラ｜株式会社INBYTE](../uses/body-camera.md)
 - [カスハラ対策のボディカメラ：駅・店舗・自治体窓口・訪問対応](../uses/body-harassment.md)
 
 <a id="faq-body-local-storage"></a>
@@ -209,7 +209,7 @@ P3000・P3000Aは64GBの内蔵メモリに録画するモデルで、PC・NAS・
 - [LINKFLOW P3000A ボディカメラ](../products/p3000a.md)
 - [LINKFLOW P3000D 専用クレードル](../products/p3000d.md)
 - [LINKFLOW 業務用ボディカメラ](../products/linkflow.md)
-- [業務用ボディカメラの製品案内・購入相談｜株式会社INBYTE](../uses/body-camera.md)
+- [カスハラ対策・現場の安全対策に使う業務用ボディカメラ｜株式会社INBYTE](../uses/body-camera.md)
 
 <a id="faq-body-retention"></a>
 
@@ -219,7 +219,7 @@ P3000・P3000Aは64GBの内蔵メモリに録画するモデルで、PC・NAS・
 
 - [LINKFLOW P3000 ボディカメラ](../products/p3000.md)
 - [LINKFLOW P3000A ボディカメラ](../products/p3000a.md)
-- [業務用ボディカメラの製品案内・購入相談｜株式会社INBYTE](../uses/body-camera.md)
+- [カスハラ対策・現場の安全対策に使う業務用ボディカメラ｜株式会社INBYTE](../uses/body-camera.md)
 
 <a id="faq-body-face-sharing"></a>
 
