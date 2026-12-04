@@ -16,6 +16,7 @@
 | 工場や作業現場で危険エリアへの侵入・転倒・安全装備の未装着を検知したい | [PROTECT EYE 現場安全管理AI](products/protect-eye.md) |
 | 製造ラインでキズ・欠け・異物・欠品を検査したい | [AVIS AI外観検査システム](products/avis.md) |
 | カスハラ対応や安全パトロールを装着者の視点で記録したい | [LINKFLOW｜記録用カメラ・管理機器・発売予定機種の違い](compare/body-camera.md) |
+| 乗用車・商用車の塗装を部分保護したい、透明フィルムをロールで仕入れたい | [サンゴバン 透明PPF｜用途・取扱店相談](products/clear-ppf.md) |
 
 ## 販売・導入相談：株式会社INBYTE
 
