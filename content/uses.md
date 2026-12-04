@@ -4,9 +4,14 @@
 
 必要な機能と設置対象に合わせてお選びください。
 
+## 透明フィルムで擦り傷を防ぎたい
+
+- [配送バンの荷室入口・乗降口の部分保護、設備・什器の素材評価](products/clear-ppf.md#applications)
+- [リース車の返却前に備える塗装保護](products/clear-ppf.md#fleet)
+
 ## 車両の人身事故防止と安全活動
 
-- [フォークリフトの人への接近を検知したい](uses/forklift.md)
+- [フォークリフトの人身事故防止｜人物検知・接近警報・録画KYT](uses/forklift.md)
 - [トラック・バスの前方・側方・後方の死角対策](uses/truck.md)
 - [建設重機・作業現場の接触リスクを減らしたい](uses/construction.md)
 - [車両周囲を360度の俯瞰映像で確認したい](uses/surround.md)
@@ -23,9 +28,9 @@
 
 ## ボディカメラの業務活用
 
-- [業務用ボディカメラの製品案内・購入相談｜株式会社INBYTE](uses/body-camera.md)
+- [カスハラ対策・現場の安全対策に使う業務用ボディカメラ｜株式会社INBYTE](uses/body-camera.md)
 - [現場映像を共有して遠隔支援したい](uses/remote-support.md)
-- [ボディカメラで安全パトロール・ヒヤリハット・KYTを記録する](uses/body-safety.md)
+- [工場・建設現場の安全対策に使うボディカメラ｜安全パトロール・ヒヤリハット・KYT](uses/body-safety.md)
 - [ボディカメラで技能継承・OJT・作業マニュアル動画を作る](uses/body-training.md)
 - [ボディカメラで品質監査・工程分析・作業証跡を残す](uses/body-quality.md)
 - [カスハラ対策のボディカメラ：駅・店舗・自治体窓口・訪問対応](uses/body-harassment.md)
