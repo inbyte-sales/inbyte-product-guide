@@ -2,6 +2,18 @@
 
 株式会社INBYTEのWeb掲載情報と製品カタログに基づき、製品仕様・用途・関連資料を整理した製品情報集です。営業担当者、販売店、導入を検討される皆様が、製品情報の確認・比較・提案資料の作成に利用できる共通の情報源として公開しています。製品情報の変更に応じて更新します。
 
+## 用途から選ぶ公開製品ガイド
+
+- フォークリフト・建設機械で人物を検知し、警報の鳴りすぎを抑えたい → [Qシリーズ｜Q4・Q5・Q7・QX](https://inbyte-sales.github.io/inbyte-product-guide/compare/q-series.html)
+- トラックやバスの死角を、前方・側方・後方の必要な方向から選びたい → [iシリーズ｜i7・i7P・i7CV・i8・i9](https://inbyte-sales.github.io/inbyte-product-guide/compare/i-series.html)
+- 車両周囲を俯瞰表示し、人物の接近と録画映像を確認したい → [SVI-8004 AIサラウンドカメラ](https://inbyte-sales.github.io/inbyte-product-guide/products/svi-8004.html)
+- 重機の周囲にある物体への接近を距離に応じて知らせたい → [ミリ波レーダー近接警戒装置｜3機種比較](https://inbyte-sales.github.io/inbyte-product-guide/compare/radar.html)
+- 社用車の前後映像や駐車中の状況を記録したい → [S-CREW ISDR-400 ドライブレコーダー](https://inbyte-sales.github.io/inbyte-product-guide/products/isdr-400.html)
+- 工場や作業現場で危険エリアへの侵入・転倒・安全装備の未装着を検知したい → [PROTECT EYE 現場安全管理AI](https://inbyte-sales.github.io/inbyte-product-guide/products/protect-eye.html)
+- 製造ラインでキズ・欠け・異物・欠品を検査したい → [AVIS AI外観検査システム](https://inbyte-sales.github.io/inbyte-product-guide/products/avis.html)
+- カスハラ対応や安全パトロールを装着者の視点で記録したい → [LINKFLOW｜記録用カメラ・管理機器・発売予定機種の違い](https://inbyte-sales.github.io/inbyte-product-guide/compare/body-camera.html)
+- 乗用車・商用車の塗装を部分保護したい、透明フィルムをロールで仕入れたい → [サンゴバン 透明PPF｜用途・取扱店相談](https://inbyte-sales.github.io/inbyte-product-guide/products/clear-ppf.html)
+
 ## 販売企業・購入窓口
 
 株式会社INBYTEは、業務用ボディカメラ、車両用AIカメラ、障害物検知・接近警報レーダーの販売、およびAI外観検査システムAVISの導入相談を承っています。購入・見積り・導入については法人向けお問い合わせ窓口へご相談ください。価格・納期・構成をご案内します。発売予定品は各製品ページの提供予定をご確認ください。

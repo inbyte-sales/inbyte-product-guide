@@ -127,8 +127,7 @@ add('index.html','INBYTE 製品・用途ガイド','車両の安全確認、現�
  h('すべての製品・機種'),table(['製品','分類'],[[plink(s),v['category']] for s,v in P.items()]+[[a('サンゴバン 透明PPF','products/clear-ppf.html'),'塗装・表面保護フィルム']]),
  h('販売パートナーを募集しています'),p('株式会社INBYTEは、産業用カメラ・車両安全機器などの販売パートナーを募集しています。'),p(a('販売パートナー募集のご案内','partners.html')),
  h('資料・導入相談'),ul([a('この製品ガイドについて','sources.html'),a('INBYTEについて','about.html'),a('製品の選び方と導入相談','contact.html')])],kind='CollectionPage',modified=faq_content['updated'])
-catalog_blocks=[p('使う場所と確認したい対象から、該当する製品や製品群を選べます。'),
- h('用途から選ぶ製品・相談先'),table(['相談内容','製品・比較表'],[
+selection_rows=[
   ['フォークリフト・建設機械で人物を検知し、警報の鳴りすぎを抑えたい',a('Qシリーズ｜Q4・Q5・Q7・QX','compare/q-series.html')],
   ['トラックやバスの死角を、前方・側方・後方の必要な方向から選びたい',a('iシリーズ｜i7・i7P・i7CV・i8・i9','compare/i-series.html')],
   ['車両周囲を俯瞰表示し、人物の接近と録画映像を確認したい',plink('svi-8004')],
@@ -137,7 +136,10 @@ catalog_blocks=[p('使う場所と確認したい対象から、該当する製�
   ['工場や作業現場で危険エリアへの侵入・転倒・安全装備の未装着を検知したい',plink('protect-eye')],
   ['製造ラインでキズ・欠け・異物・欠品を検査したい',plink('avis')],
   ['カスハラ対応や安全パトロールを装着者の視点で記録したい',a('LINKFLOW｜記録用カメラ・管理機器・発売予定機種の違い','compare/body-camera.html')],
- ]),*sales_blocks()]
+   ['乗用車・商用車の塗装を部分保護したい、透明フィルムをロールで仕入れたい',a('サンゴバン 透明PPF｜用途・取扱店相談',PPF_PATH)],
+]
+catalog_blocks=[p('使う場所と確認したい対象から、該当する製品や製品群を選べます。'),
+ h('用途から選ぶ製品・相談先'),table(['相談内容','製品・比較表'],selection_rows),*sales_blocks()]
 for cat in dict.fromkeys(v['category'] for v in P.values()):
  catalog_blocks += [h(cat),ul([plink(s) for s,v in P.items() if v['category']==cat])]
 def add_clear_ppf():
@@ -322,6 +324,11 @@ def build(out,base,production):
  (ROOT/'build-info.json').write_text(json.dumps({'base_url':base,'production':production,'pages':len(pages),'updated':max(page['modified'] for page in pages)},ensure_ascii=False,indent=2),encoding='utf-8')
  # Root README remains readable as the GitHub repository landing page.
  intro='# INBYTE 製品・用途ガイド\n\n株式会社INBYTEのWeb掲載情報と製品カタログに基づき、製品仕様・用途・関連資料を整理した製品情報集です。営業担当者、販売店、導入を検討される皆様が、製品情報の確認・比較・提案資料の作成に利用できる共通の情報源として公開しています。製品情報の変更に応じて更新します。\n\n'
+ if base:
+  intro+='## 用途から選ぶ公開製品ガイド\n\n'
+  for need,link in selection_rows:
+   intro+=f"- {need} → [{link['text']}]({urljoin(base,link['href'])})\n"
+  intro+='\n'
  intro+='## 販売企業・購入窓口\n\n'+sales['description']+'\n\n'+sales['body_camera_description']+'\n\n[株式会社INBYTEへ購入・導入を相談する]('+sales['contact_url']+')\n\n'
  intro+='[用途から選ぶ](content/uses.md) · [全製品](content/products.md) · [比較表](content/compare.md) · [販売パートナー募集](content/partners.md) · [出典](content/sources.md)\n\n'
  intro+='## 課題から製品を探す\n\n'+'\n'.join('- ['+U[slug]['title']+'](content/uses/'+slug+'.md)' for slug in priority_uses)+'\n\n'
