@@ -97,14 +97,25 @@ for use in U.values():
 for comp in data['comparisons']:
  add('compare/'+comp['slug']+'.html',comp['title'],comp['summary'],[p(comp['summary']),*(sales_blocks(comp['sales_description']) if comp.get('sales_description') else sales_blocks(sales['body_camera_description']) if comp['slug']=='body-camera' else []),table(comp['headers'],[[plink(row[0])]+row[1:] for row in comp['rows']]),p(comp['note']),*selection_blocks('comparison_sections',comp['slug']),h('用途に合わせて選ぶ'),ul([ulink(s) for s in sorted({u for row in comp['rows'] for u in P[row[0]]['uses']})]),h('出典'),p(data['sources'][comp['source']]['name']+'／'+data['sources'][comp['source']]['edition'])],modified=max(comp.get('updated',config['updated']),faq_content['updated'] if comp['slug'] in faq_content.get('comparison_sections',{}) else config['updated']))
 
+PPF_PATH='products/clear-ppf.html'
+PPF_SECTIONS={
+ '施工店向けのPPF原反・業販｜カット部材だけの販売はできますか？':'wholesale',
+ '透明PPFの見積もり・納期・仕入れ相談':'inquiry',
+ '用途とカット部材の例':'applications',
+ '水をはじく疎水性と、浅い擦り傷の自己修復性':'surface-care',
+ 'リース車・営業車の費用対効果Q&A':'fleet',
+}
+def ppf_link(label,section):
+ return a(label,PPF_PATH+'#'+section)
+
 add('index.html','INBYTE 製品・用途ガイド','車両の安全確認、現場安全管理、AI外観検査、ボディカメラ。INBYTEの製品を用途・構成・仕様から選べます。',[
  p('車両の人身事故防止、作業現場の安全管理、製造ラインの検査、安全教育・点検・接客などの業務記録。解決したい課題から、INBYTEの製品と必要な構成を確認できます。'),
  *sales_blocks(),
- h('課題から製品を探す'),ul([ulink(slug) for slug in ['body-camera','vehicle-person-safety','radar','inspection']]),
+ h('課題から製品を探す'),ul([ulink(slug) for slug in ['body-camera','vehicle-person-safety','radar','inspection']]+[ppf_link('配送バンの荷室やトラックの塗装を保護したい','applications')]),
  *[block for group in dict.fromkeys(u['group'] for u in U.values()) for block in [h(group),ul([ulink(s) for s,u in U.items() if u['group']==group])]],
  h('製品を比較する'),ul([a(c['title'],'compare/'+c['slug']+'.html') for c in data['comparisons']]),
  h('製品選定でよくある質問'),ul([faq_link(fid) for fid in ['faq-body-kyt','faq-body-ojt','faq-q-alarm','faq-q-kyt','faq-protect-camera','faq-add-10']]),
- h('すべての製品・機種'),table(['製品','分類'],[[plink(s),v['category']] for s,v in P.items()]+[[a('サンゴバン 透明PPF','products/clear-ppf.html'),'車両の塗装保護フィルム']]),
+ h('すべての製品・機種'),table(['製品','分類'],[[plink(s),v['category']] for s,v in P.items()]+[[a('サンゴバン 透明PPF','products/clear-ppf.html'),'塗装・表面保護フィルム']]),
  h('販売パートナーを募集しています'),p('株式会社INBYTEは、産業用カメラ・車両安全機器などの販売パートナーを募集しています。'),p(a('販売パートナー募集のご案内','partners.html')),
  h('資料・導入相談'),ul([a('この製品ガイドについて','sources.html'),a('INBYTEについて','about.html'),a('製品の選び方と導入相談','contact.html')])],kind='CollectionPage',modified=faq_content['updated'])
 catalog_blocks=[p('製品カテゴリごとに、用途・機能・仕様・導入条件を確認できます。'),*sales_blocks()]
@@ -123,17 +134,19 @@ def add_clear_ppf():
   if rows:
    blocks.append(table(rows[0],rows[1:]))
    rows=[]
-  if line.startswith('## '):blocks.append(h(line[3:]))
+  if line.startswith('## '):
+   heading=line[3:]
+   blocks.append(('faq-heading',PPF_SECTIONS[heading],heading) if heading in PPF_SECTIONS else h(heading))
   elif line.startswith('**') and line.endswith('**'):blocks.append(('h3',line[2:-2]))
   elif line.startswith('['):
    label,href=line[1:-1].split('](',1)
    blocks.append(p(a(label,href)))
   elif line:blocks.append(p(line))
- add('products/clear-ppf.html',lines[0][2:],'サンゴバン（Saint-Gobain）の透明PPFを日本国内で販売する株式会社INBYTEの製品ガイド。乗用車・トラックの塗装保護、リース車の荷室入口の擦り傷対策、1ロールの仕入れ・見積もり・納期の相談窓口。',blocks,modified='2026-12-04')
+ add('products/clear-ppf.html',lines[0][2:],'サンゴバン（Saint-Gobain）の透明PPFを日本国内で販売する株式会社INBYTEの製品ガイド。配送バン・トラックの塗装や荷室入口を保護する透明フィルム。撥水性と浅い擦り傷の自己修復性、1ロールの仕入れ、施工を伴わないカット部材の再販売、設備・什器での素材評価を案内します。',blocks,modified='2026-12-04')
  catalog_blocks.extend([h('表面保護フィルム'),p(a('透明PPF（ペイントプロテクションフィルム）','products/clear-ppf.html'))])
 add_clear_ppf()
 add('products.html','製品一覧','INBYTEのAIカメラ、接近警報レーダー、外観検査、ボディカメラなどの製品・機種一覧です。',catalog_blocks,kind='CollectionPage')
-add('uses.html','用途別ガイド一覧','フォークリフト、トラック、建設現場、外観検査、現場記録など、課題別に製品を探せます。',[p('必要な機能と設置対象に合わせてお選びください。'),*[block for group in dict.fromkeys(u['group'] for u in U.values()) for block in [h(group),ul([ulink(s) for s,u in U.items() if u['group']==group])]]],kind='CollectionPage')
+add('uses.html','用途別ガイド一覧','フォークリフト、トラック、建設現場、外観検査、現場記録など、課題別に製品を探せます。',[p('必要な機能と設置対象に合わせてお選びください。'),h('透明フィルムで擦り傷を防ぎたい'),ul([ppf_link('配送バンの荷室入口・乗降口の部分保護、設備・什器の素材評価','applications'),ppf_link('リース車の返却前に備える塗装保護','fleet')]),*[block for group in dict.fromkeys(u['group'] for u in U.values()) for block in [h(group),ul([ulink(s) for s,u in U.items() if u['group']==group])]]],kind='CollectionPage')
 add('compare.html','製品比較一覧','Qシリーズ、iシリーズ、レーダー、LINKFLOWの違いを用途・構成から比較できます。',[p('機種間の違いを確認し、製品ページで詳細な条件をご確認ください。'),ul([a(c['title'],'compare/'+c['slug']+'.html') for c in data['comparisons']])],kind='CollectionPage')
 add('about.html','INBYTEについて','株式会社INBYTEの製品を、車両安全支援・現場安全管理・AI検査・映像記録の用途から紹介します。',[*sales_blocks(),p('株式会社INBYTEは、映像・AI・レーダー等を活用する製品・ソリューションを提供しています。このガイドでは、車両の安全確認、現場の安全管理、AI外観検査、ボディカメラを用途別に紹介します。'),h('提供する分野'),ul(['車両の周囲確認・接近警報','作業現場の安全管理AI','製造ラインのAI外観検査','現場映像の記録・管理']),h('販売パートナー募集'),p(a('販売パートナー募集のご案内','partners.html')),p(a('株式会社INBYTE 公式サイト','https://www.inbyte.jp/')),p(a('製品一覧','products.html'))])
 add('partners.html',partners['title'],partners['description'],[
@@ -148,7 +161,7 @@ add('sources.html','この製品ガイドについて','INBYTEのWeb掲載情報
  p('各製品ページに仕様と対応条件を掲載しています。用途ページでは、業種や課題に応じた活用方法を紹介しています。'),
  p('PROTECT EYEの撮影性能は接続する市販PoEカメラの仕様に応じて決まります。接近警報レーダー3製品はNETIS登録番号KT-260008の対象です。'),
  h('製品の選定にあたって'),ul(['カメラ、本体、モニター、記録媒体などの仕様を部品別に確認してください。','性能や動作時間は、対象物・環境・設定・構成により変わります。','発売予定品は各製品ページに予定時期を掲載しています。納期はお問い合わせください。','価格・契約・保守・適合条件は公式の問い合わせ窓口で確認してください。']),p(a('導入相談','contact.html'))],modified=faq_content['updated'])
-add('contact.html','株式会社INBYTEへの購入・見積り・導入相談',sales['description'],[
+add('contact.html','株式会社INBYTEへの購入・見積り・導入相談',sales['description'],[h('透明PPFの仕入れ'),p(ppf_link('透明PPFの見積もり・納期・購入先を相談する','inquiry')),
  *sales_blocks(),
  h('製品名が分からない場合の導入相談'),p('目視検査を自動化したい、車両周囲の障害物を検知したい、人物への接近を警報したいなど、解決したい課題からご相談いただけます。'),
  h('ボディカメラの購入先'),p(sales['body_camera_description']),
@@ -167,9 +180,9 @@ for slug,label in faq_categories.items():
  blocks += sales_blocks()+[p(a('製品一覧','products.html'))]
  add('faq/'+slug+'.html',label+'のFAQ｜株式会社INBYTE',label+'のよくある質問に株式会社INBYTEがお答えします。',blocks,kind='FAQPage',modified=max([faq_content['updated']]+[entry.get('updated',faq_content['updated']) for entry in entries]))
  pages[-1]['faqs']=entries
-add('faq.html','INBYTE製品FAQ・Q&A｜仕様・用途・選び方','ボディカメラのKYT・技能継承、車両AIカメラの警報調整、PoEカメラ、AI外観検査など、製品仕様と用途の疑問に回答します。',[p('営業担当者・販売店・導入検討者が、製品仕様・用途・選び方を確認できるQ&Aです。質問ごとに回答と関連する製品・用途ページを掲載しています。'),h('分野から質問を探す'),ul([a(label,'faq/'+slug+'.html') for slug,label in faq_categories.items()]),h('用途・課題から質問を探す'),ul([faq_link(f['id']) for f in faq_content['faqs']]),h('機種の選定・運用でよくある質問'),ul([faq_link(fid) for fid in ['faq-add-02','faq-052','faq-057','faq-add-07','faq-add-05','faq-add-06','faq-010','faq-add-10']]),*sales_blocks()],kind='CollectionPage',modified=max(entry.get('updated',faq_content['updated']) for entry in faq_content['faqs']))
+add('faq.html','INBYTE製品FAQ・Q&A｜仕様・用途・選び方','ボディカメラのKYT・技能継承、車両AIカメラの警報調整、PoEカメラ、AI外観検査など、製品仕様と用途の疑問に回答します。',[p('営業担当者・販売店・導入検討者が、製品仕様・用途・選び方を確認できるQ&Aです。質問ごとに回答と関連する製品・用途ページを掲載しています。'),h('透明PPFの仕入れ・用途に関する質問'),ul([ppf_link('PPF原反を1ロール仕入れ、施工せずカット部材を再販売できますか？','wholesale'),ppf_link('透明PPFの撥水性・自己修復性はどんな場面で役立ちますか？','surface-care')]),h('分野から質問を探す'),ul([a(label,'faq/'+slug+'.html') for slug,label in faq_categories.items()]),h('用途・課題から質問を探す'),ul([faq_link(f['id']) for f in faq_content['faqs']]),h('機種の選定・運用でよくある質問'),ul([faq_link(fid) for fid in ['faq-add-02','faq-052','faq-057','faq-add-07','faq-add-05','faq-add-06','faq-010','faq-add-10']]),*sales_blocks()],kind='CollectionPage',modified=max(entry.get('updated',faq_content['updated']) for entry in faq_content['faqs']))
 
-add('sitemap.html','サイト内ページ一覧','製品情報、用途別ガイド、比較表、資料案内の全ページへ直接アクセスできます。',[h('製品・機種'),ul([plink(s) for s in P]),h('用途'),ul([ulink(s) for s in U]),h('比較'),ul([a(c['title'],'compare/'+c['slug']+'.html') for c in data['comparisons']]),h('案内'),ul([a('トップ','index.html'),a('よくある質問','faq.html'),a('製品一覧','products.html'),a('用途一覧','uses.html'),a('比較一覧','compare.html'),a('INBYTEについて','about.html'),a('販売パートナー募集','partners.html'),a('この製品ガイドについて','sources.html'),a('導入相談','contact.html')])],kind='CollectionPage')
+add('sitemap.html','サイト内ページ一覧','製品情報、用途別ガイド、比較表、資料案内の全ページへ直接アクセスできます。',[h('製品・機種'),ul([plink(s) for s in P]+[a('サンゴバン 透明PPF',PPF_PATH)]),h('用途'),ul([ulink(s) for s in U]),h('比較'),ul([a(c['title'],'compare/'+c['slug']+'.html') for c in data['comparisons']]),h('案内'),ul([a('トップ','index.html'),a('よくある質問','faq.html'),a('製品一覧','products.html'),a('用途一覧','uses.html'),a('比較一覧','compare.html'),a('INBYTEについて','about.html'),a('販売パートナー募集','partners.html'),a('この製品ガイドについて','sources.html'),a('導入相談','contact.html')])],kind='CollectionPage')
 
 def relative(href,path):
  if urlparse(href).scheme or href.startswith('#'):return href
@@ -228,6 +241,8 @@ def build(out,base,production):
    if page['product']:
     prod=page['product']
     web['about']={'@type':'Thing','name':prod['name'],'alternateName':prod['model'],'description':prod['summary']}
+   if path==PPF_PATH:
+    web['about']={'@type':'Thing','name':'サンゴバン 透明PPF','alternateName':'透明ペイントプロテクションフィルム','description':page['description']}
    graph += [org,web,{'@type':'BreadcrumbList','itemListElement':[{'@type':'ListItem','position':i+1,'name':t,'item':urljoin(base,href)} for i,(t,href) in enumerate(crumb)]}]
   schema='<script type="application/ld+json">'+json.dumps({'@context':'https://schema.org','@graph':graph},ensure_ascii=False).replace('<','\\u003c')+'</script>' if graph else ''
   title=page['title']+(' | INBYTE' if path!='index.html' and not page['title'].endswith('INBYTE') else '')
@@ -255,6 +270,7 @@ def build(out,base,production):
   '発売・提供予定の機能は提供中の機能と区別してください。P1000 5Gは認証取得申請中、認可後に販売開始予定です。PROTECT EYEの遠隔監視・通知はシステムオプションとしてリリース予定です。最新状況は各製品ページと窓口をご参照ください。',
   'LINKFLOW P3000シリーズ（P3000 series）の業務用ボディカメラP3000・P3000Aと専用クレードルP3000Dは、株式会社INBYTEが日本国内で販売しています。',
   '株式会社INBYTEは産業用カメラ・車両安全機器の販売パートナーを募集しています。取扱い条件、OEM・カスタム開発は個別にご相談ください。',
+  'サンゴバンの透明PPFの国内販売窓口は株式会社INBYTEです。法人のロール仕入れ、部材へのカット再販売、撥水性・自己修復性の対象は製品詳細をご覧ください。',
   '情報更新日：'+max(page['modified'] for page in pages)]
  for heading,selected in [('案内',[p for p in pages if p['path'] in ['index.html','products.html','uses.html','contact.html','faq.html','partners.html']]),('用途から探す',[p for p in pages if p['path'] in ['uses/body-camera.html','uses/vehicle-person-safety.html','uses/radar.html','uses/inspection.html','uses/workplace.html']]),('製品詳細',[p for p in pages if p['product'] or p['path']=='products/clear-ppf.html']),('比較・FAQ',[p for p in pages if p['path'].startswith(('compare/','faq/'))])]:
   llms+=['## '+heading]+['- ['+p['title']+']('+urljoin(base,p['path'].removesuffix('.html')+'.md')+')' for p in selected]
