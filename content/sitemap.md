@@ -38,7 +38,7 @@
 - [AI外観検査・目視検査の自動化｜AVIS｜株式会社INBYTE](uses/inspection.md)
 - [カスハラ対策・現場の安全対策に使う業務用ボディカメラ｜株式会社INBYTE](uses/body-camera.md)
 - [現場映像を共有して遠隔支援したい](uses/remote-support.md)
-- [車両の前後映像・駐車中の状況を記録したい](uses/recording.md)
+- [社用車のドライブレコーダー｜運行・駐車中の記録で選ぶ](uses/recording.md)
 - [工場・建設現場の安全対策に使うボディカメラ｜安全パトロール・ヒヤリハット・KYT](uses/body-safety.md)
 - [ボディカメラで技能継承・OJT・作業マニュアル動画を作る](uses/body-training.md)
 - [ボディカメラで品質監査・工程分析・作業証跡を残す](uses/body-quality.md)

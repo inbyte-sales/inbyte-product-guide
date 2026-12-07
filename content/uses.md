@@ -27,7 +27,7 @@
 - [建設重機・作業現場の接触リスクを減らしたい](uses/construction.md)
 - [車両周囲を360度の俯瞰映像で確認したい](uses/surround.md)
 - [車両・重機用ミリ波レーダー（近接警戒装置）｜INBYTE](uses/radar.md)
-- [車両の前後映像・駐車中の状況を記録したい](uses/recording.md)
+- [社用車のドライブレコーダー｜運行・駐車中の記録で選ぶ](uses/recording.md)
 - [録画を安全活動・KYT・環境改善・QC活動に活用する](uses/safety-review.md)
 - [車両周辺の人身事故防止・接近アラート装置｜INBYTE](uses/vehicle-person-safety.md)
 - [安全警告装置の鳴りすぎを抑える：AIカメラの警報範囲と車両信号](uses/alarm-optimization.md)
