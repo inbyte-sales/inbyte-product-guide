@@ -1,8 +1,19 @@
 # 用途別ガイド一覧
 
-情報更新日：2026-09-29
+情報更新日：2026-12-07
 
-必要な機能と設置対象に合わせてお選びください。
+型番が分からない場合は、解決したい課題からお選びください。
+
+## 何をしたいかで製品を探す
+
+| 困っていること | 製品・用途ガイド |
+| --- | --- |
+| 車両周辺の人身事故を防ぎたい・人の接近を警報で知らせたい | [車両の安全対策｜Qシリーズ・iシリーズ・SVI-8004・ミリ波レーダー](uses/vehicle-person-safety.md) |
+| 社用車の運行中や駐車中の状況を記録したい | [車載映像の記録｜S-CREW ISDR-400](uses/recording.md) |
+| 工場・倉庫で事故につながる状況に早く気づきたい | [現場の安全管理｜PROTECT EYE](uses/workplace.md) |
+| 製造ラインの目視検査を自動化したい | [AI外観検査｜AVIS](uses/inspection.md) |
+| 接客・作業・点検の様子を担当者の視点で記録したい | [業務用ボディカメラ｜LINKFLOW](uses/body-camera.md) |
+| 乗用車や商用車の塗装を傷から守りたい | [透明PPF｜サンゴバンの塗装保護フィルム](products/clear-ppf.md) |
 
 ## 透明フィルムで擦り傷を防ぎたい
 
@@ -18,7 +29,7 @@
 - [車両・重機用ミリ波レーダー（近接警戒装置）｜INBYTE](uses/radar.md)
 - [車両の前後映像・駐車中の状況を記録したい](uses/recording.md)
 - [録画を安全活動・KYT・環境改善・QC活動に活用する](uses/safety-review.md)
-- [車両用AIカメラ・人物検知による事故防止支援｜株式会社INBYTE](uses/vehicle-person-safety.md)
+- [車両周辺の人身事故防止・接近アラート装置｜INBYTE](uses/vehicle-person-safety.md)
 - [安全警告装置の鳴りすぎを抑える：AIカメラの警報範囲と車両信号](uses/alarm-optimization.md)
 
 ## 現場管理・AI外観検査

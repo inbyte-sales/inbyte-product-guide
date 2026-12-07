@@ -49,7 +49,7 @@
 - [防災・避難訓練・施設管理のボディカメラ活用](uses/body-disaster.md)
 - [人事・相談対応の記録とハラスメント防止研修への活用](uses/body-hr.md)
 - [録画を安全活動・KYT・環境改善・QC活動に活用する](uses/safety-review.md)
-- [車両用AIカメラ・人物検知による事故防止支援｜株式会社INBYTE](uses/vehicle-person-safety.md)
+- [車両周辺の人身事故防止・接近アラート装置｜INBYTE](uses/vehicle-person-safety.md)
 - [安全警告装置の鳴りすぎを抑える：AIカメラの警報範囲と車両信号](uses/alarm-optimization.md)
 
 ## 比較
