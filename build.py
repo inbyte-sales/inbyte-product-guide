@@ -172,10 +172,14 @@ add('compare.html','製品比較一覧','Qシリーズ、iシリーズ、レー�
 add('about.html','INBYTEについて','株式会社INBYTEの製品を、車両安全支援・現場安全管理・AI検査・映像記録の用途から紹介します。',[*sales_blocks(),p('株式会社INBYTEは、映像・AI・レーダー等を活用する製品・ソリューションを提供しています。このガイドでは、車両の安全確認、現場の安全管理、AI外観検査、ボディカメラを用途別に紹介します。'),h('提供する分野'),ul(['車両の周囲確認・接近警報','作業現場の安全管理AI','製造ラインのAI外観検査','現場映像の記録・管理']),h('販売パートナー募集'),p(a('販売パートナー募集のご案内','partners.html')),p(a('株式会社INBYTE 公式サイト','https://www.inbyte.jp/')),p(a('製品一覧','products.html'))])
 add('partners.html',partners['title'],partners['description'],[
  p(partners['intro']),
- h('取り扱う製品分野'),ul([a('業務用ボディカメラ','uses/body-camera.html'),a('車両用AIカメラ','uses/vehicle-person-safety.html'),a('障害物検知・接近警報レーダー','uses/radar.html'),a('AI外観検査システム AVIS','uses/inspection.html')]),p(partners['product_note']),
+ h('取り扱う製品分野'),ul([a('業務用ボディカメラ','uses/body-camera.html'),a('車両用AIカメラ','uses/vehicle-person-safety.html'),a('障害物検知・接近警報レーダー','uses/radar.html'),a('AI外観検査システム AVIS','uses/inspection.html'),a('現場安全管理 PROTECT EYE','uses/workplace.html')]),p(partners['product_note']),
+ h('自動車用の透明PPFを仕入れたい販売店・施工店へ'),
+ p('株式会社INBYTEは、乗用車・商用車の塗装保護に使えるサンゴバンの透明ペイントプロテクションフィルム（PPF）を、ロール単位で国内販売しています。施工用の仕入れや、カットした加工用部材として販売する場合の取引条件、施工者の手配についてご相談いただけます。'),
+ p(ppf_link('透明PPFの業販・取扱店向け仕入れとカット部材販売','wholesale')),
+ p(ppf_link('透明PPFの仕入れ・施工を株式会社INBYTEに相談する','inquiry')),
  h('現場の声を製品づくりに生かす'),p(partners['development']),
  h('協業とお取引について'),p(partners['terms']),
- h('販売パートナーに関するお問い合わせ'),p(partners['contact']),p('株式会社INBYTE'),p(a(partners['email'],'mailto:'+partners['email'])),p(a('INBYTE公式サイト','https://www.inbyte.jp/'))],modified=partners['updated'])
+ h('販売パートナーに関するお問い合わせ'),p(partners['contact']),p('株式会社INBYTE'),p(a(partners['email'],'mailto:'+partners['email'])),p(a('INBYTE公式サイト','https://www.inbyte.jp/'))],modified=max(partners['updated'],'2026-12-07'))
 add('sources.html','この製品ガイドについて','INBYTEのWeb掲載情報と製品カタログを、用途・機能・仕様から選べる形にまとめた製品ガイドです。',[
  p('本ガイドは、株式会社INBYTEのWeb掲載情報と製品カタログに基づき、製品仕様・用途・関連資料を整理した製品情報集です。営業担当者、販売店、導入を検討される皆様が、製品情報の確認・比較・提案資料の作成に利用できる共通の情報源として公開しています。製品情報の変更に応じて更新します。'),
  table(['資料','参照版・箇所','関連する公開情報'],[[s['name'],s['edition'],a('公式情報',s['url'])] for s in data['sources'].values() if not s.get('internal')]),
