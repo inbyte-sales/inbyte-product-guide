@@ -122,6 +122,8 @@ for product in P.values():
  blocks += [h('こんな用途に'),ul([ulink(s) for s in product['uses']]),h('主な機能・構成'),ul(product['features']),h('仕様・対応条件'),table(['項目','内容'],product['specs']),h('導入・使用条件'),ul(product['conditions'])]
  blocks += faq_blocks('products',product['slug'])+source_blocks(product)+[h('関連する製品'),ul([plink(s) for s in product['related']])]
  add('products/'+product['slug']+'.html',product.get('page_title',product['name']),(product.get('sales_description','')+' '+product['summary']).strip(),blocks,product=product,modified=max(product.get('page_updated',config['updated']),product.get('updated',config['updated']),faq_content['updated']))
+SITE_SAFETY_PATH='uses/site-safety.html'
+site_safety_title='工場・倉庫の安全対策機器の選び方'
 vehicle_choices=[
  ['車両の近くに人が来たら警報を出したい',a('Qシリーズ｜人物検知・接近警報','compare/q-series.html'),'フォークリフトや建設機械に後付け。車両周囲を4台のカメラで確認し、警報の距離設定と録画を使いたい場合はQ7・QXが候補です。'],
  ['警報が頻繁に鳴り、必要な警報に気づきにくい',ulink('alarm-optimization'),'人と車両の動線を確認し、必要な方向・範囲に警報を設定します。録画対応のQ7・QXは映像をKYTやヒヤリハットの振り返りにも使えます。'],
@@ -144,6 +146,8 @@ for use in U.values():
  blocks += selection_blocks('use_sections',use['slug'])
  if use.get('sales_description'):blocks[1:1]=sales_blocks(use['sales_description'])
  elif any(P[slug]['category']=='業務用ボディカメラ' for slug in use['products']):blocks[1:1]=sales_blocks(sales['body_camera_description'])
+ if use['slug'] in ('workplace','vehicle-person-safety','body-safety'):
+  blocks += [p(a(site_safety_title,SITE_SAFETY_PATH))]
  if use.get('examples'):blocks += [h('想定する利用シーン'),ul(use['examples'])]
  if use.get('related_uses'):blocks += [h('関連する用途'),ul([ulink(s) for s in use['related_uses']])]
 
@@ -164,10 +168,34 @@ PPF_SECTIONS={
 def ppf_link(label,section):
  return a(label,PPF_PATH+'#'+section)
 
+site_safety_choices=[
+ ['固定カメラで危険区域への立入り・転倒・保護具の未着用を検知したい',
+  a('現場安全管理AI｜PROTECT EYE','uses/workplace.html'),
+  '市販のPoE対応カメラとエッジAI本体で映像を解析します。既設カメラの型番・映像方式と、検知したい場所が映るかを確認します。'],
+ ['フォークリフトや作業車両の周りで人との接触を防ぎたい',
+  a('車両用の人物検知・接近警報｜Qシリーズなど','uses/vehicle-person-safety.html'),
+  '車両に取り付けた機器で接近を検知します。人物を検知するAIカメラと物体への接近を検知するミリ波レーダーを、車種や死角に応じて比較します。'],
+ ['安全パトロールや作業の映像を安全教育に使いたい',
+  a('装着者の視点で記録するボディカメラ｜LINKFLOW','uses/body-safety.html'),
+  '巡回や作業の様子を担当者の視点で記録し、危険箇所の共有やKYT（危険予知訓練）に使います。閲覧者と保存期間を決めて運用します。'],
+]
+add(SITE_SAFETY_PATH,site_safety_title+'｜立入・接触・転倒・安全教育',
+ '工場・倉庫の安全対策機器を選ぶなら、固定カメラによる立入・転倒検知、車両搭載の接近警報、ボディカメラによる安全教育の記録を、使う場所と目的で比較できます。',
+ [p('工場・倉庫の安全対策では、どこで何を検知し、誰が対応するかを決めてから機器を選びます。株式会社INBYTEは、固定カメラ映像を解析するPROTECT EYE、車両への接近を知らせるAIカメラ・レーダー、作業者の視点を記録するLINKFLOWを取り扱っています。'),
+  h('現場の課題から選ぶ'),table(['困っていること','機器・用途ガイド','導入前に確認すること'],site_safety_choices),
+  h('荷役エリアで立入りと車両接近の両方を確認したい場合'),
+  p('固定カメラは立入禁止区域の入口や境界を映し、車両搭載の機器は走行・後退する車両の周囲を確認します。例えば倉庫の荷役エリアでは、区域に人が入った場面と車両の死角に人が近づいた場面を分け、警報ごとに誰が何をするかを決めます。録画を振り返る場合は、必要な映像が残る機種と構成を確認します。'),
+  h('現場の構成を相談するときに伝えること'),
+  ul(['人と車両の動線、交差部、立入禁止区域、過去にヒヤリハットが起きた場所',
+      '既設カメラの型番・設置位置・撮影範囲と、対象車両の種類・台数',
+      '警報を受ける人と対応手順、録画を安全教育に使う場合の閲覧者と保存期間']),
+  *sales_blocks('株式会社INBYTEが、検知したい対象と現場の運用に合わせて機器の構成をご案内します。')],
+ modified='2026-12-07')
+
 broad_needs=[
  ['工場や工事現場で車両と人の接触を防ぎたい',a('車両の安全対策｜Qシリーズ・iシリーズ・SVI-8004・ミリ波レーダー','uses/vehicle-person-safety.html')],
  ['社用車の運行中や駐車中の状況を記録したい',a('車載映像の記録｜S-CREW ISDR-400','uses/recording.html')],
- ['工場・倉庫で危険区域への立入りや作業者の転倒に早く気づきたい',a('現場の安全管理｜PROTECT EYE','uses/workplace.html')],
+ ['工場・倉庫の安全対策機器を選びたい',a(site_safety_title,SITE_SAFETY_PATH)],
  ['製造ラインでキズ・欠け・異物の見逃しや判定のばらつきを減らしたい',a('AI外観検査｜AVIS','uses/inspection.html')],
  ['カスハラ対応や作業・点検の様子を担当者の視点で記録したい',a('業務用ボディカメラ｜LINKFLOW','uses/body-camera.html')],
  ['乗用車や商用車の塗装を傷から守りたい・保護フィルムを仕入れたい',a('透明PPF｜サンゴバンの塗装保護フィルム',PPF_PATH)],

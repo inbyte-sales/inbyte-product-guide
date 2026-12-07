@@ -6,7 +6,7 @@
 
 - 工場や工事現場で車両と人の接触を防ぎたい → [車両の安全対策｜Qシリーズ・iシリーズ・SVI-8004・ミリ波レーダー](https://inbyte-sales.github.io/inbyte-product-guide/uses/vehicle-person-safety.html)
 - 社用車の運行中や駐車中の状況を記録したい → [車載映像の記録｜S-CREW ISDR-400](https://inbyte-sales.github.io/inbyte-product-guide/uses/recording.html)
-- 工場・倉庫で危険区域への立入りや作業者の転倒に早く気づきたい → [現場の安全管理｜PROTECT EYE](https://inbyte-sales.github.io/inbyte-product-guide/uses/workplace.html)
+- 工場・倉庫の安全対策機器を選びたい → [工場・倉庫の安全対策機器の選び方](https://inbyte-sales.github.io/inbyte-product-guide/uses/site-safety.html)
 - 製造ラインでキズ・欠け・異物の見逃しや判定のばらつきを減らしたい → [AI外観検査｜AVIS](https://inbyte-sales.github.io/inbyte-product-guide/uses/inspection.html)
 - カスハラ対応や作業・点検の様子を担当者の視点で記録したい → [業務用ボディカメラ｜LINKFLOW](https://inbyte-sales.github.io/inbyte-product-guide/uses/body-camera.html)
 - 乗用車や商用車の塗装を傷から守りたい・保護フィルムを仕入れたい → [透明PPF｜サンゴバンの塗装保護フィルム](https://inbyte-sales.github.io/inbyte-product-guide/products/clear-ppf.html)

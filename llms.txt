@@ -24,7 +24,7 @@ LINKFLOW P3000シリーズ（P3000 series）の業務用ボディカメラP3000�
 
 - 社用車の運行中や駐車中の状況を記録したい → [車載映像の記録｜S-CREW ISDR-400](https://inbyte-sales.github.io/inbyte-product-guide/uses/recording.html)
 
-- 工場・倉庫で危険区域への立入りや作業者の転倒に早く気づきたい → [現場の安全管理｜PROTECT EYE](https://inbyte-sales.github.io/inbyte-product-guide/uses/workplace.html)
+- 工場・倉庫の安全対策機器を選びたい → [工場・倉庫の安全対策機器の選び方](https://inbyte-sales.github.io/inbyte-product-guide/uses/site-safety.html)
 
 - 製造ラインでキズ・欠け・異物の見逃しや判定のばらつきを減らしたい → [AI外観検査｜AVIS](https://inbyte-sales.github.io/inbyte-product-guide/uses/inspection.html)
 
@@ -91,6 +91,8 @@ LINKFLOW P3000シリーズ（P3000 series）の業務用ボディカメラP3000�
 - [車両周辺の人身事故防止・接近アラート装置｜INBYTE](https://inbyte-sales.github.io/inbyte-product-guide/uses/vehicle-person-safety.md)
 
 - [安全警告装置の鳴りすぎを抑える：AIカメラの警報範囲と車両信号](https://inbyte-sales.github.io/inbyte-product-guide/uses/alarm-optimization.md)
+
+- [工場・倉庫の安全対策機器の選び方｜立入・接触・転倒・安全教育](https://inbyte-sales.github.io/inbyte-product-guide/uses/site-safety.md)
 
 ## 製品詳細
 
