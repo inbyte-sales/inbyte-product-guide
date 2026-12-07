@@ -55,6 +55,7 @@ def selection_blocks(section,slug):
  labels={'contact.html':'製品の構成・費用を相談する'}
  labels.update({'uses/'+s+'.html':v['title'] for s,v in U.items()})
  labels.update({'compare/'+c['slug']+'.html':c['title'] for c in data['comparisons']})
+ labels['https://www.netis.mlit.go.jp/netis/pubsearch/details?regNo=KT-260008']='国土交通省NETISの登録詳細（KT-260008-A）'
  for entry in faq_content.get(section,{}).get(slug,[]):
   blocks += [h(entry['title'])]
   if entry.get('text'):blocks += [p(entry['text'])]
