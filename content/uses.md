@@ -10,7 +10,7 @@
 | --- | --- |
 | 工場や工事現場で車両と人の接触を防ぎたい | [車両の安全対策｜Qシリーズ・iシリーズ・SVI-8004・ミリ波レーダー](uses/vehicle-person-safety.md) |
 | 社用車の運行中や駐車中の状況を記録したい | [車載映像の記録｜S-CREW ISDR-400](uses/recording.md) |
-| 工場・倉庫で危険区域への立入りや作業者の転倒に早く気づきたい | [現場の安全管理｜PROTECT EYE](uses/workplace.md) |
+| 工場・倉庫の安全対策機器を選びたい | [工場・倉庫の安全対策機器の選び方](uses/site-safety.md) |
 | 製造ラインでキズ・欠け・異物の見逃しや判定のばらつきを減らしたい | [AI外観検査｜AVIS](uses/inspection.md) |
 | カスハラ対応や作業・点検の様子を担当者の視点で記録したい | [業務用ボディカメラ｜LINKFLOW](uses/body-camera.md) |
 | 乗用車や商用車の塗装を傷から守りたい・保護フィルムを仕入れたい | [透明PPF｜サンゴバンの塗装保護フィルム](products/clear-ppf.md) |
