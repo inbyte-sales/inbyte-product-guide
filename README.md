@@ -4,15 +4,12 @@
 
 ## 用途から選ぶ公開製品ガイド
 
-- フォークリフト・建設機械で人物を検知し、警報の鳴りすぎを抑えたい → [Qシリーズ｜Q4・Q5・Q7・QX](https://inbyte-sales.github.io/inbyte-product-guide/compare/q-series.html)
-- トラックやバスの死角を、前方・側方・後方の必要な方向から選びたい → [iシリーズ｜i7・i7P・i7CV・i8・i9](https://inbyte-sales.github.io/inbyte-product-guide/compare/i-series.html)
-- 車両周囲を俯瞰表示し、人物の接近と録画映像を確認したい → [SVI-8004 AIサラウンドカメラ](https://inbyte-sales.github.io/inbyte-product-guide/products/svi-8004.html)
-- 重機の周囲にある物体への接近を距離に応じて知らせたい → [ミリ波レーダー近接警戒装置｜3機種比較](https://inbyte-sales.github.io/inbyte-product-guide/compare/radar.html)
-- 社用車の前後映像や駐車中の状況を記録したい → [S-CREW ISDR-400 ドライブレコーダー](https://inbyte-sales.github.io/inbyte-product-guide/products/isdr-400.html)
-- 工場や作業現場で危険エリアへの侵入・転倒・安全装備の未装着を検知したい → [PROTECT EYE 現場安全管理AI](https://inbyte-sales.github.io/inbyte-product-guide/products/protect-eye.html)
-- 製造ラインでキズ・欠け・異物・欠品を検査したい → [AVIS AI外観検査システム](https://inbyte-sales.github.io/inbyte-product-guide/products/avis.html)
-- カスハラ対応や安全パトロールを装着者の視点で記録したい → [LINKFLOW｜記録用カメラ・管理機器・発売予定機種の違い](https://inbyte-sales.github.io/inbyte-product-guide/compare/body-camera.html)
-- 乗用車・商用車の塗装を部分保護したい、透明フィルムをロールで仕入れたい → [サンゴバン 透明PPF｜用途・取扱店相談](https://inbyte-sales.github.io/inbyte-product-guide/products/clear-ppf.html)
+- 車両周辺の人身事故を防ぎたい・人の接近を警報で知らせたい → [車両の安全対策｜Qシリーズ・iシリーズ・SVI-8004・ミリ波レーダー](https://inbyte-sales.github.io/inbyte-product-guide/uses/vehicle-person-safety.html)
+- 社用車の運行中や駐車中の状況を記録したい → [車載映像の記録｜S-CREW ISDR-400](https://inbyte-sales.github.io/inbyte-product-guide/uses/recording.html)
+- 工場・倉庫で事故につながる状況に早く気づきたい → [現場の安全管理｜PROTECT EYE](https://inbyte-sales.github.io/inbyte-product-guide/uses/workplace.html)
+- 製造ラインの目視検査を自動化したい → [AI外観検査｜AVIS](https://inbyte-sales.github.io/inbyte-product-guide/uses/inspection.html)
+- 接客・作業・点検の様子を担当者の視点で記録したい → [業務用ボディカメラ｜LINKFLOW](https://inbyte-sales.github.io/inbyte-product-guide/uses/body-camera.html)
+- 乗用車や商用車の塗装を傷から守りたい → [透明PPF｜サンゴバンの塗装保護フィルム](https://inbyte-sales.github.io/inbyte-product-guide/products/clear-ppf.html)
 
 ## 販売企業・購入窓口
 
