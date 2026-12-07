@@ -14,12 +14,12 @@
 
 | 困っていること | 製品・用途ガイド |
 | --- | --- |
-| 車両周辺の人身事故を防ぎたい・人の接近を警報で知らせたい | [車両の安全対策｜Qシリーズ・iシリーズ・SVI-8004・ミリ波レーダー](uses/vehicle-person-safety.md) |
+| 工場や工事現場で車両と人の接触を防ぎたい | [車両の安全対策｜Qシリーズ・iシリーズ・SVI-8004・ミリ波レーダー](uses/vehicle-person-safety.md) |
 | 社用車の運行中や駐車中の状況を記録したい | [車載映像の記録｜S-CREW ISDR-400](uses/recording.md) |
-| 工場・倉庫で事故につながる状況に早く気づきたい | [現場の安全管理｜PROTECT EYE](uses/workplace.md) |
-| 製造ラインの目視検査を自動化したい | [AI外観検査｜AVIS](uses/inspection.md) |
-| 接客・作業・点検の様子を担当者の視点で記録したい | [業務用ボディカメラ｜LINKFLOW](uses/body-camera.md) |
-| 乗用車や商用車の塗装を傷から守りたい | [透明PPF｜サンゴバンの塗装保護フィルム](products/clear-ppf.md) |
+| 工場・倉庫で危険区域への立入りや作業者の転倒に早く気づきたい | [現場の安全管理｜PROTECT EYE](uses/workplace.md) |
+| 製造ラインでキズ・欠け・異物の見逃しや判定のばらつきを減らしたい | [AI外観検査｜AVIS](uses/inspection.md) |
+| カスハラ対応や作業・点検の様子を担当者の視点で記録したい | [業務用ボディカメラ｜LINKFLOW](uses/body-camera.md) |
+| 乗用車や商用車の塗装を傷から守りたい・保護フィルムを仕入れたい | [透明PPF｜サンゴバンの塗装保護フィルム](products/clear-ppf.md) |
 
 ## 具体的な用途から探す
 
