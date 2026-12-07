@@ -50,7 +50,7 @@ INBYTEは機種別の更新内容と適用手順を案内しています。Q7で
 - [建設重機・作業現場の接触リスクを減らしたい](../uses/construction.md)
 - [フォークリフトの人身事故防止｜人物検知・接近警報・録画KYT](../uses/forklift.md)
 - [録画を安全活動・KYT・環境改善・QC活動に活用する](../uses/safety-review.md)
-- [車両用AIカメラ・人物検知による事故防止支援｜株式会社INBYTE](../uses/vehicle-person-safety.md)
+- [車両周辺の人身事故防止・接近アラート装置｜INBYTE](../uses/vehicle-person-safety.md)
 
 ## 出典
 

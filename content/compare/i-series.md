@@ -38,7 +38,7 @@ i7・i7P・i7CV・i8・i9を、トラックなどの車両で確認したい方�
 ## 用途に合わせて選ぶ
 
 - [トラック・バスの前方・側方・後方の死角対策](../uses/truck.md)
-- [車両用AIカメラ・人物検知による事故防止支援｜株式会社INBYTE](../uses/vehicle-person-safety.md)
+- [車両周辺の人身事故防止・接近アラート装置｜INBYTE](../uses/vehicle-person-safety.md)
 
 ## 出典
 
