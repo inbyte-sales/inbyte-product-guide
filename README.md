@@ -16,7 +16,7 @@
 
 ## 販売企業・購入窓口
 
-株式会社INBYTEは、業務用ボディカメラ、車両用AIカメラ、障害物検知・接近警報レーダーの販売、およびAI外観検査システムAVISの導入相談を承っています。購入・見積り・導入については法人向けお問い合わせ窓口へご相談ください。価格・納期・構成をご案内します。発売予定品は各製品ページの提供予定をご確認ください。
+株式会社INBYTEは、業務用ボディカメラ、車両用AIカメラ、障害物検知・接近警報レーダーの販売、およびAI外観検査システムAVISの導入相談を承っています。購入・見積り・導入については法人向けお問い合わせ窓口へご相談ください。価格・納期・構成をご案内します。発売予定品の提供時期は各製品ページをご確認ください。
 
 LINKFLOW P3000・P3000Aなどの業務用ボディカメラは、株式会社INBYTEが日本国内で販売しています。購入・見積り・導入相談は株式会社INBYTEの法人向けお問い合わせ窓口で承ります。
 
@@ -26,19 +26,19 @@ LINKFLOW P3000・P3000Aなどの業務用ボディカメラは、株式会社INB
 
 ## 課題から製品を探す
 
-- [カスハラ対策のボディカメラ：駅・店舗・自治体窓口・訪問対応](content/uses/body-harassment.md)
-- [工場・建設現場の安全対策に使うボディカメラ｜安全パトロール・ヒヤリハット・KYT](content/uses/body-safety.md)
-- [車両用AIカメラ・人物検知による事故防止支援｜株式会社INBYTE](content/uses/vehicle-person-safety.md)
-- [安全警告装置の鳴りすぎを抑える：AIカメラの警報範囲と車両信号](content/uses/alarm-optimization.md)
-- [録画を安全活動・KYT・環境改善・QC活動に活用する](content/uses/safety-review.md)
-- [トラック・バスの前方・側方・後方の死角対策](content/uses/truck.md)
-- [車両周囲を360度の俯瞰映像で確認したい](content/uses/surround.md)
-- [車両・重機用ミリ波レーダー（近接警戒装置）｜INBYTE](content/uses/radar.md)
-- [車両の前後映像・駐車中の状況を記録したい](content/uses/recording.md)
-- [工場・作業現場の立入検知・安全監視｜PROTECT EYE](content/uses/workplace.md)
-- [AI外観検査・目視検査の自動化｜AVIS｜株式会社INBYTE](content/uses/inspection.md)
+- [駅・店舗・自治体窓口・訪問先でのカスハラ対応を記録したい](content/uses/body-harassment.md)
+- [安全パトロールの映像をヒヤリハットの振り返りやKYTに使いたい](content/uses/body-safety.md)
+- [車両周囲の人物を検知して人身事故を防ぎたい](content/uses/vehicle-person-safety.md)
+- [安全警告装置の鳴りすぎを抑えたい](content/uses/alarm-optimization.md)
+- [録画を安全活動・KYT・環境改善・QC活動に使いたい](content/uses/safety-review.md)
+- [トラック・バスの前方・側方・後方の死角を減らしたい](content/uses/truck.md)
+- [車両の周囲を360度の俯瞰映像で確認したい](content/uses/surround.md)
+- [ミリ波レーダーで車両周囲の物体への接近を検知したい](content/uses/radar.md)
+- [車両の前後映像や駐車中の状況を記録したい](content/uses/recording.md)
+- [工場の危険区域への立入りや作業者の転倒を検知したい](content/uses/workplace.md)
+- [AIで製造ラインの目視検査を自動化したい](content/uses/inspection.md)
 
-## よくある質問・Q&A
+## よくある質問（Q&A）
 
 [分野別・用途別に質問を探す](content/faq.md)
 

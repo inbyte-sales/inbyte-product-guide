@@ -34,10 +34,10 @@ def faq_link(fid):
  return a(f['question'],'faq/'+f['category']+'.html#'+fid)
 
 def faq_blocks(section,slug):
- blocks=[h('よくある質問・Q&A')]
+ blocks=[h('よくある質問（Q&A）')]
  for fid in faq_content[section][slug]:
   f=F[fid]
-  blocks += [('h3',f['question']),p(f['answer']),p(faq_link(fid))]
+  blocks += [('h3',f['question'].split('：',1)[-1]),p(f['answer']),p(faq_link(fid))]
  return blocks
 
 def faq_detail_links(entry):
@@ -75,6 +75,34 @@ def source_blocks(product):
 
 def sales_blocks(description=None):
  return [h('販売・導入相談：株式会社INBYTE'),p(description or sales['description']),p(a('株式会社INBYTEへ購入・導入を相談する',sales['contact_url']))]
+
+home_use_labels={
+ 'forklift': 'フォークリフトと作業者の接触事故を防ぎたい',
+ 'truck': 'トラック・バスの前方・側方・後方の死角を減らしたい',
+ 'construction': '建設重機と作業者の接触リスクを減らしたい',
+ 'surround': '車両の周囲を360度の俯瞰映像で確認したい',
+ 'radar': 'ミリ波レーダーで車両周囲の物体への接近を検知したい',
+ 'workplace': '工場の危険区域への立入りや作業者の転倒を検知したい',
+ 'inspection': 'AIで製造ラインの目視検査を自動化したい',
+ 'body-camera': '接客や現場作業をボディカメラで記録したい',
+ 'remote-support': '現場の映像を共有して離れた場所から作業を支援したい',
+ 'recording': '車両の前後映像や駐車中の状況を記録したい',
+ 'body-safety': '安全パトロールの映像をヒヤリハットの振り返りやKYTに使いたい',
+ 'body-training': '熟練者の作業を撮影して技能継承やOJTに使いたい',
+ 'body-quality': '工程を撮影して品質監査や作業の記録に使いたい',
+ 'body-harassment': '駅・店舗・自治体窓口・訪問先でのカスハラ対応を記録したい',
+ 'body-maintenance': '設備の巡視・点検を記録し遠隔支援に使いたい',
+ 'body-service': '店舗・飲食店・訪問サービスの業務を見直したい',
+ 'body-security': '警備の巡回・物流の受け渡し・送迎時の乗降を記録したい',
+ 'body-disaster': '避難訓練や施設管理の状況を記録したい',
+ 'body-hr': '人事相談の記録やハラスメント防止研修に活用したい',
+ 'safety-review': '録画を安全活動・KYT・環境改善・QC活動に使いたい',
+ 'vehicle-person-safety': '車両周囲の人物を検知して人身事故を防ぎたい',
+ 'alarm-optimization': '安全警告装置の鳴りすぎを抑えたい',
+}
+
+def home_use_link(slug):
+ return a(home_use_labels[slug],'uses/'+slug+'.html')
 
 priority_uses=['body-harassment','body-safety','vehicle-person-safety','alarm-optimization','safety-review','truck','surround','radar','recording','workplace','inspection']
 comparison_by_model={row[0]:comp for comp in data['comparisons'] for row in comp['rows']}
@@ -120,8 +148,8 @@ def ppf_link(label,section):
 add('index.html','INBYTE 製品・用途ガイド','車両の安全確認、現場安全管理、AI外観検査、ボディカメラ。INBYTEの製品を用途・構成・仕様から選べます。',[
  p('車両の人身事故防止、作業現場の安全管理、製造ラインの検査、安全教育・点検・接客などの業務記録。解決したい課題から、INBYTEの製品と必要な構成を確認できます。'),
  *sales_blocks(),
- h('課題から製品を探す'),ul([ulink(slug) for slug in priority_uses]+[ppf_link('配送バンの荷室やトラックの塗装を保護したい','applications')]),
- *[block for group in dict.fromkeys(u['group'] for u in U.values()) for block in [h(group),ul([ulink(s) for s,u in U.items() if u['group']==group])]],
+ h('課題から製品を探す'),ul([home_use_link(slug) for slug in priority_uses]+[ppf_link('配送バンの荷室やトラックの塗装を保護したい','applications')]),
+ *[block for group in dict.fromkeys(u['group'] for u in U.values()) for block in [h(group),ul([home_use_link(s) for s,u in U.items() if u['group']==group])]],
  h('製品を比較する'),ul([a(c['title'],'compare/'+c['slug']+'.html') for c in data['comparisons']]),
  h('製品選定でよくある質問'),ul([faq_link(fid) for fid in ['faq-body-kyt','faq-body-ojt','faq-q-alarm','faq-q-kyt','faq-protect-camera','faq-add-10']]),
  h('すべての製品・機種'),table(['製品','分類'],[[plink(s),v['category']] for s,v in P.items()]+[[a('サンゴバン 透明PPF','products/clear-ppf.html'),'塗装・表面保護フィルム']]),
@@ -343,8 +371,8 @@ def build(out,base,production):
   intro+='\n'
  intro+='## 販売企業・購入窓口\n\n'+sales['description']+'\n\n'+sales['body_camera_description']+'\n\n[株式会社INBYTEへ購入・導入を相談する]('+sales['contact_url']+')\n\n'
  intro+='[用途から選ぶ](content/uses.md) · [全製品](content/products.md) · [比較表](content/compare.md) · [販売パートナー募集](content/partners.md) · [出典](content/sources.md)\n\n'
- intro+='## 課題から製品を探す\n\n'+'\n'.join('- ['+U[slug]['title']+'](content/uses/'+slug+'.md)' for slug in priority_uses)+'\n\n'
- intro+='## よくある質問・Q&A\n\n[分野別・用途別に質問を探す](content/faq.md)\n\n'+'\n'.join('- ['+F[fid]['question']+'](content/faq/'+F[fid]['category']+'.md#'+fid+')' for fid in ['faq-body-kyt','faq-body-ojt','faq-q-alarm','faq-q-kyt','faq-protect-camera','faq-add-10'])+'\n\n'
+ intro+='## 課題から製品を探す\n\n'+'\n'.join('- ['+home_use_labels[slug]+'](content/uses/'+slug+'.md)' for slug in priority_uses)+'\n\n'
+ intro+='## よくある質問（Q&A）\n\n[分野別・用途別に質問を探す](content/faq.md)\n\n'+'\n'.join('- ['+F[fid]['question']+'](content/faq/'+F[fid]['category']+'.md#'+fid+')' for fid in ['faq-body-kyt','faq-body-ojt','faq-q-alarm','faq-q-kyt','faq-protect-camera','faq-add-10'])+'\n\n'
  intro+='## 全製品・機種の参照先\n\n'
  intro+='| 製品・機種 | 確認用の原稿 |\n| --- | --- |\n'
  for page in product_references:
