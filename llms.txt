@@ -30,7 +30,7 @@ LINKFLOW P3000シリーズ（P3000 series）の業務用ボディカメラP3000�
 
 - カスハラ対応や作業・点検の様子を担当者の視点で記録したい → [業務用ボディカメラ｜LINKFLOW](https://inbyte-sales.github.io/inbyte-product-guide/uses/body-camera.html)
 
-- 乗用車や商用車の塗装を傷から守りたい・保護フィルムを仕入れたい → [透明PPF｜サンゴバンの塗装保護フィルム](https://inbyte-sales.github.io/inbyte-product-guide/products/clear-ppf.html)
+- 社用車・リース車の荷室や乗降口、外板の傷を減らしたい → [社用車・リース車の傷対策と返却前の塗装保護](https://inbyte-sales.github.io/inbyte-product-guide/uses/fleet-paint-protection.html)
 
 ## 案内
 
@@ -93,6 +93,8 @@ LINKFLOW P3000シリーズ（P3000 series）の業務用ボディカメラP3000�
 - [安全警告装置の鳴りすぎを抑える：AIカメラの警報範囲と車両信号](https://inbyte-sales.github.io/inbyte-product-guide/uses/alarm-optimization.md)
 
 - [工場・倉庫の安全対策機器の選び方｜立入・接触・転倒・安全教育](https://inbyte-sales.github.io/inbyte-product-guide/uses/site-safety.md)
+
+- [社用車・リース車の傷対策と返却前の塗装保護｜荷室・乗降口・飛び石](https://inbyte-sales.github.io/inbyte-product-guide/uses/fleet-paint-protection.md)
 
 ## 製品詳細
 

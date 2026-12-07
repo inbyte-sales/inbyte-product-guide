@@ -9,7 +9,7 @@
 - 工場・倉庫の安全対策機器を選びたい → [工場・倉庫の安全対策機器の選び方](https://inbyte-sales.github.io/inbyte-product-guide/uses/site-safety.html)
 - 製造ラインでキズ・欠け・異物の見逃しや判定のばらつきを減らしたい → [AI外観検査｜AVIS](https://inbyte-sales.github.io/inbyte-product-guide/uses/inspection.html)
 - カスハラ対応や作業・点検の様子を担当者の視点で記録したい → [業務用ボディカメラ｜LINKFLOW](https://inbyte-sales.github.io/inbyte-product-guide/uses/body-camera.html)
-- 乗用車や商用車の塗装を傷から守りたい・保護フィルムを仕入れたい → [透明PPF｜サンゴバンの塗装保護フィルム](https://inbyte-sales.github.io/inbyte-product-guide/products/clear-ppf.html)
+- 社用車・リース車の荷室や乗降口、外板の傷を減らしたい → [社用車・リース車の傷対策と返却前の塗装保護](https://inbyte-sales.github.io/inbyte-product-guide/uses/fleet-paint-protection.html)
 
 ## 販売企業・購入窓口
 

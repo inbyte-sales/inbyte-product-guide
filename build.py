@@ -192,13 +192,38 @@ add(SITE_SAFETY_PATH,site_safety_title+'｜立入・接触・転倒・安全教�
   *sales_blocks('株式会社INBYTEが、検知したい対象と現場の運用に合わせて機器の構成をご案内します。')],
  modified='2026-12-07')
 
+FLEET_PAINT_PATH='uses/fleet-paint-protection.html'
+fleet_paint_title='社用車・リース車の傷対策と返却前の塗装保護'
+add(FLEET_PAINT_PATH,fleet_paint_title+'｜荷室・乗降口・飛び石',
+ '配送バン・営業車・トラックのどこから傷対策を始めるか。荷物や靴による擦れ、走行時の飛び石、既存傷の補修、リース返却時の確認事項を整理し、透明PPFの部分施工を検討できます。',
+ [p('社用車やリース車の塗装傷を減らすには、点検や洗車で傷が付いた位置を記録し、繰り返し傷む部位から保護します。配送バンなら荷室入口、営業車や送迎車なら乗降口、トラックなら飛び石が当たりやすいキャブ前面が候補です。透明な塗装保護フィルム（PPF）は、表面が傷みやすい部位の予防に使えます。既存の塗膜欠けやへこみは、状態に応じて補修を検討します。'),
+  h('傷の原因から保護する位置を選ぶ'),
+  table(['車両の使い方','先に点検する部位','対策の考え方'],[
+   ['配送バンに台車や荷物を積み降ろす','荷室の開口部・リアバンパー上面の塗装','同じ位置に擦り跡が集中する場合は、荷物が触れる幅に合わせて部分施工を検討します。'],
+   ['営業・送迎で何度も乗り降りする','ドアハンドルのくぼみ・乗降口の側面','手や靴が触れる塗装面を確認します。左右や前後で傷む場所が異なる場合は、施工位置を分けます。'],
+   ['トラックが長時間屋外を走行する','キャブ前面・塗装バンパー','飛び石の跡が集中するパネルを確認し、灯火やセンサーを避けて施工範囲を決めます。'],
+   ['すでに塗膜が欠けている・へこんでいる','既存傷とその周囲の塗装','下地の補修を検討し、再塗装した場合は施工できる時期を確認します。フィルムは補修後の保護に使えます。'],
+  ]),
+  h('同型車に広げる前に、1台で比べる'),
+  ul(['施工前に部位ごとの傷を記録し、車種・年式・使い方・施工範囲を残します。',
+      '傷が集中する一部位から試し、普段の積み降ろしや洗車の後に、フィルムの擦れと端の浮きを確認します。',
+      '同じ車種・部位で、材料と施工、貼り替えにかかる費用・時間を比較します。塗装まで傷が達していなければ、部位単位でフィルムを貼り替える方法を検討できます。']),
+  h('リース車は施工前に返却条件を確認する'),
+  p('契約先に、貼り付けの可否、返却時に剥がす必要があるか、傷の判定基準を確認します。施工前の写真を車両ごとに残しておくと、当初の状態と返却前の状態を確認できます。原状回復費は返却時の車両状態と契約条件によって決まります。'),
+  h('透明フィルムの施工・材料について相談する'),
+  p('株式会社INBYTEはサンゴバンの透明PPFを国内販売し、施工者の手配も承ります。車種・台数・保護したい部位・施工場所をお知らせください。材料を仕入れる取扱店向けには、1ロール単位の注文とカット部材の再販売についてご案内しています。'),
+  ul([ppf_link('サンゴバン透明PPFの製品情報と部位別の施工例','applications'),
+      ppf_link('取扱店向けの原反仕入れ・カット部材販売','wholesale'),
+      ppf_link('施工・仕入れを相談する','inquiry')])],
+ modified='2026-12-07')
+
 broad_needs=[
  ['工場や工事現場で車両と人の接触を防ぎたい',a('車両の安全対策｜Qシリーズ・iシリーズ・SVI-8004・ミリ波レーダー','uses/vehicle-person-safety.html')],
  ['社用車の運行中や駐車中の状況を記録したい',a('車載映像の記録｜S-CREW ISDR-400','uses/recording.html')],
  ['工場・倉庫の安全対策機器を選びたい',a(site_safety_title,SITE_SAFETY_PATH)],
  ['製造ラインでキズ・欠け・異物の見逃しや判定のばらつきを減らしたい',a('AI外観検査｜AVIS','uses/inspection.html')],
  ['カスハラ対応や作業・点検の様子を担当者の視点で記録したい',a('業務用ボディカメラ｜LINKFLOW','uses/body-camera.html')],
- ['乗用車や商用車の塗装を傷から守りたい・保護フィルムを仕入れたい',a('透明PPF｜サンゴバンの塗装保護フィルム',PPF_PATH)],
+ ['社用車・リース車の荷室や乗降口、外板の傷を減らしたい',a(fleet_paint_title,FLEET_PAINT_PATH)],
 ]
 
 add('index.html','INBYTE 製品・用途ガイド','車両の安全確認、現場安全管理、AI外観検査、ボディカメラ。INBYTEの製品を用途・構成・仕様から選べます。',[
@@ -248,11 +273,12 @@ def add_clear_ppf():
    label,href=line[1:-1].split('](',1)
    blocks.append(p(a(label,href)))
   elif line:blocks.append(p(line))
- add('products/clear-ppf.html',lines[0][2:],'サンゴバン（Saint-Gobain）の透明PPFを日本国内で販売する株式会社INBYTEの製品ガイド。配送バン・トラックの塗装や荷室入口を保護する透明フィルム。撥水性と浅い擦り傷の自己修復性、1ロールの仕入れ、施工を伴わないカット部材の再販売、設備・什器での素材評価を案内します。',blocks,modified='2026-12-04')
+ blocks.append(p(a(fleet_paint_title,FLEET_PAINT_PATH)))
+ add('products/clear-ppf.html',lines[0][2:],'サンゴバン（Saint-Gobain）の透明PPFを日本国内で販売する株式会社INBYTEの製品ガイド。配送バン・トラックの塗装や荷室入口を保護する透明フィルム。撥水性と浅い擦り傷の自己修復性、1ロールの仕入れ、施工を伴わないカット部材の再販売、設備・什器での素材評価を案内します。',blocks,modified='2026-12-07')
  catalog_blocks.extend([h('表面保護フィルム'),p(a('透明PPF（ペイントプロテクションフィルム）','products/clear-ppf.html'))])
 add_clear_ppf()
 add('products.html','製品一覧','INBYTEのAIカメラ、接近警報レーダー、外観検査、ボディカメラなどの製品・機種一覧です。',catalog_blocks,kind='CollectionPage')
-add('uses.html','用途別ガイド一覧','フォークリフト、トラック、建設現場、外観検査、現場記録など、課題別に製品を探せます。',[p('型番が分からない場合は、解決したい課題からお選びください。'),h('何をしたいかで製品を探す'),table(['困っていること','製品・用途ガイド'],broad_needs),h('透明フィルムで擦り傷を防ぎたい'),ul([ppf_link('配送バンの荷室入口・乗降口の部分保護、設備・什器の素材評価','applications'),ppf_link('リース車の返却前に備える塗装保護','fleet')]),*[block for group in dict.fromkeys(u['group'] for u in U.values()) for block in [h(group),ul([ulink(s) for s,u in U.items() if u['group']==group])]]],kind='CollectionPage',modified='2026-12-07')
+add('uses.html','用途別ガイド一覧','フォークリフト、トラック、建設現場、外観検査、現場記録など、課題別に製品を探せます。',[p('型番が分からない場合は、解決したい課題からお選びください。'),h('何をしたいかで製品を探す'),table(['困っていること','製品・用途ガイド'],broad_needs),h('透明フィルムで擦り傷を防ぎたい'),ul([ppf_link('配送バンの荷室入口・乗降口の部分保護、設備・什器の素材評価','applications'),a('リース車の返却に備える傷対策と確認事項',FLEET_PAINT_PATH)]),*[block for group in dict.fromkeys(u['group'] for u in U.values()) for block in [h(group),ul([ulink(s) for s,u in U.items() if u['group']==group])]]],kind='CollectionPage',modified='2026-12-07')
 add('compare.html','製品比較一覧','Qシリーズ、iシリーズ、レーダー、LINKFLOWの違いを用途・構成から比較できます。',[p('機種間の違いを確認し、製品ページで詳細な条件をご確認ください。'),ul([a(c['title'],'compare/'+c['slug']+'.html') for c in data['comparisons']])],kind='CollectionPage')
 add('about.html','INBYTEについて','株式会社INBYTEの製品を、車両安全支援・現場安全管理・AI検査・映像記録の用途から紹介します。',[*sales_blocks(),p('株式会社INBYTEは、映像・AI・レーダー等を活用する製品・ソリューションを提供しています。このガイドでは、車両の安全確認、現場の安全管理、AI外観検査、ボディカメラを用途別に紹介します。'),h('提供する分野'),ul(['車両の周囲確認・接近警報','作業現場の安全管理AI','製造ラインのAI外観検査','現場映像の記録・管理']),h('販売パートナー募集'),p(a('販売パートナー募集のご案内','partners.html')),p(a('株式会社INBYTE 公式サイト','https://www.inbyte.jp/')),p(a('製品一覧','products.html'))])
 add('partners.html',partners['title'],partners['description'],[
