@@ -123,15 +123,23 @@ for product in P.values():
  blocks += faq_blocks('products',product['slug'])+source_blocks(product)+[h('関連する製品'),ul([plink(s) for s in product['related']])]
  add('products/'+product['slug']+'.html',product.get('page_title',product['name']),(product.get('sales_description','')+' '+product['summary']).strip(),blocks,product=product,modified=max(product.get('page_updated',config['updated']),product.get('updated',config['updated']),faq_content['updated']))
 vehicle_choices=[
- ['車両の近くに人が来たら警報を出したい',a('Qシリーズ｜人物検知・接近警報','compare/q-series.html'),'フォークリフト・建設機械などに。録画をKYTに使う場合はQ7・QXを比較できます。'],
+ ['車両の近くに人が来たら警報を出したい',a('Qシリーズ｜人物検知・接近警報','compare/q-series.html'),'フォークリフトや建設機械に後付け。車両周囲を4台のカメラで確認し、警報の距離設定と録画を使いたい場合はQ7・QXが候補です。'],
+ ['警報が頻繁に鳴り、必要な警報に気づきにくい',ulink('alarm-optimization'),'人と車両の動線を確認し、必要な方向・範囲に警報を設定します。録画対応のQ7・QXは映像をKYTやヒヤリハットの振り返りにも使えます。'],
  ['左折・発進・後退時の死角を減らしたい',a('iシリーズ｜方向別の死角対策','compare/i-series.html'),'トラックやバスなどに。車両直前と左側方の両方を確認したい場合はi7CVが候補です。'],
  ['車両の周囲を見渡し、人物の接近も確認したい',plink('svi-8004'),'4台のカメラで車両周囲を俯瞰表示し、人物の接近警報と録画に対応します。'],
  ['人や車両など、物体の接近を警報で知らせたい',a('ミリ波レーダー｜近接警戒装置3機種','compare/radar.html'),'物体の接近を検知します。人物を識別する必要がある場合はAIカメラを比較してください。'],
+]
+inspection_choices=[
+ ['キズ・欠けを見逃す','現物を使い、照明の角度や撮影方向を変えてキズや欠けが画像に映る条件を確認する。','良品と不良品の見本、許容するキズの位置・大きさ'],
+ ['異物・欠品を見分けたい','背景や部品のばらつきを含めて撮影し、見分けたい異物や不足部品が判定できるか評価する。','異物の種類や位置、部品の有無が分かる見本'],
+ ['人によって合否判断が違う','判断が分かれる見本も使い、許容範囲を決めてから実ラインの速度で見逃しと過剰検出を確認する。','合否の境界の見本、検査に使える時間'],
 ]
 for use in U.values():
  blocks=[p(use['summary'])]+[p(t) for t in use['body']]
  if use['slug']=='vehicle-person-safety':
   blocks[1:1]=[h('車両周辺の人身事故防止・接近アラート装置の選び方'),table(['困っていること','候補','選ぶ目安'],vehicle_choices)]
+ if use['slug']=='inspection':
+  blocks[1:1]=[h('目視検査を自動化する前に確認すること'),table(['検査で困っていること','実物・画像で確かめること','相談時の情報'],inspection_choices)]
  blocks += [h('候補になる製品'),table(['製品','概要'],[[plink(s),P[s]['summary']] for s in use['products']])]
  blocks += selection_blocks('use_sections',use['slug'])
  if use.get('sales_description'):blocks[1:1]=sales_blocks(use['sales_description'])
@@ -157,12 +165,12 @@ def ppf_link(label,section):
  return a(label,PPF_PATH+'#'+section)
 
 broad_needs=[
- ['車両周辺の人身事故を防ぎたい・人の接近を警報で知らせたい',a('車両の安全対策｜Qシリーズ・iシリーズ・SVI-8004・ミリ波レーダー','uses/vehicle-person-safety.html')],
+ ['工場や工事現場で車両と人の接触を防ぎたい',a('車両の安全対策｜Qシリーズ・iシリーズ・SVI-8004・ミリ波レーダー','uses/vehicle-person-safety.html')],
  ['社用車の運行中や駐車中の状況を記録したい',a('車載映像の記録｜S-CREW ISDR-400','uses/recording.html')],
- ['工場・倉庫で事故につながる状況に早く気づきたい',a('現場の安全管理｜PROTECT EYE','uses/workplace.html')],
- ['製造ラインの目視検査を自動化したい',a('AI外観検査｜AVIS','uses/inspection.html')],
- ['接客・作業・点検の様子を担当者の視点で記録したい',a('業務用ボディカメラ｜LINKFLOW','uses/body-camera.html')],
- ['乗用車や商用車の塗装を傷から守りたい',a('透明PPF｜サンゴバンの塗装保護フィルム',PPF_PATH)],
+ ['工場・倉庫で危険区域への立入りや作業者の転倒に早く気づきたい',a('現場の安全管理｜PROTECT EYE','uses/workplace.html')],
+ ['製造ラインでキズ・欠け・異物の見逃しや判定のばらつきを減らしたい',a('AI外観検査｜AVIS','uses/inspection.html')],
+ ['カスハラ対応や作業・点検の様子を担当者の視点で記録したい',a('業務用ボディカメラ｜LINKFLOW','uses/body-camera.html')],
+ ['乗用車や商用車の塗装を傷から守りたい・保護フィルムを仕入れたい',a('透明PPF｜サンゴバンの塗装保護フィルム',PPF_PATH)],
 ]
 
 add('index.html','INBYTE 製品・用途ガイド','車両の安全確認、現場安全管理、AI外観検査、ボディカメラ。INBYTEの製品を用途・構成・仕様から選べます。',[
@@ -348,6 +356,9 @@ def build(out,base,production):
   '株式会社INBYTEは産業用カメラ・車両安全機器の販売パートナーを募集しています。取扱い条件、OEM・カスタム開発は個別にご相談ください。',
   'サンゴバンの透明PPFの国内販売窓口は株式会社INBYTEです。法人のロール仕入れ、部材へのカット再販売、撥水性・自己修復性の対象は製品詳細をご覧ください。',
   '情報更新日：'+max(page['modified'] for page in pages)]
+ llms+=['## 課題から探す']
+ for need,link in broad_needs:
+  llms.append(f"- {need} → [{link['text']}]({urljoin(base,link['href'])})")
  for heading,selected in [('案内',[p for p in pages if p['path'] in ['index.html','products.html','uses.html','contact.html','faq.html','partners.html']]),('用途から探す',[p for p in pages if p['path'].startswith('uses/')]),('製品詳細',product_references),('比較・FAQ',[p for p in pages if p['path'].startswith(('compare/','faq/'))])]:
   llms+=['## '+heading]
   for page in selected:
