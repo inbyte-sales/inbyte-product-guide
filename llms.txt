@@ -80,49 +80,49 @@ LINKFLOW P3000シリーズ（P3000 series）の業務用ボディカメラP3000�
 
 ## 製品詳細
 
-- [QX｜フォークリフト・建機の人身事故防止AIカメラ（4カメラ録画）](https://inbyte-sales.github.io/inbyte-product-guide/products/qx.md)
+- [QX｜フォークリフト・建機の人身事故防止AIカメラ（4カメラ録画）](https://inbyte-sales.github.io/inbyte-product-guide/products/qx.md) · [引用用の公開ページ](https://inbyte-sales.github.io/inbyte-product-guide/products/qx.html)
 
-- [Q7｜フォークリフト・建機の人身事故防止AIカメラ（4カメラ録画）](https://inbyte-sales.github.io/inbyte-product-guide/products/q7.md)
+- [Q7｜フォークリフト・建機の人身事故防止AIカメラ（4カメラ録画）](https://inbyte-sales.github.io/inbyte-product-guide/products/q7.md) · [引用用の公開ページ](https://inbyte-sales.github.io/inbyte-product-guide/products/q7.html)
 
-- [Q4｜2カメラ・赤外線LEDの人身事故防止AIカメラ](https://inbyte-sales.github.io/inbyte-product-guide/products/q4.md)
+- [Q4｜2カメラ・赤外線LEDの人身事故防止AIカメラ](https://inbyte-sales.github.io/inbyte-product-guide/products/q4.md) · [引用用の公開ページ](https://inbyte-sales.github.io/inbyte-product-guide/products/q4.html)
 
-- [Q5｜1カメラの人身事故防止AIカメラ](https://inbyte-sales.github.io/inbyte-product-guide/products/q5.md)
+- [Q5｜1カメラの人身事故防止AIカメラ](https://inbyte-sales.github.io/inbyte-product-guide/products/q5.md) · [引用用の公開ページ](https://inbyte-sales.github.io/inbyte-product-guide/products/q5.html)
 
-- [i7 側方事故対策AIカメラ](https://inbyte-sales.github.io/inbyte-product-guide/products/i7.md)
+- [i7 側方事故対策AIカメラ](https://inbyte-sales.github.io/inbyte-product-guide/products/i7.md) · [引用用の公開ページ](https://inbyte-sales.github.io/inbyte-product-guide/products/i7.html)
 
-- [i7P 両側方事故対策AIカメラ](https://inbyte-sales.github.io/inbyte-product-guide/products/i7p.md)
+- [i7P 両側方事故対策AIカメラ](https://inbyte-sales.github.io/inbyte-product-guide/products/i7p.md) · [引用用の公開ページ](https://inbyte-sales.github.io/inbyte-product-guide/products/i7p.html)
 
-- [i7CV｜トラックの前方・左側方の死角対策AIカメラ](https://inbyte-sales.github.io/inbyte-product-guide/products/i7cv.md)
+- [i7CV｜トラックの前方・左側方の死角対策AIカメラ](https://inbyte-sales.github.io/inbyte-product-guide/products/i7cv.md) · [引用用の公開ページ](https://inbyte-sales.github.io/inbyte-product-guide/products/i7cv.html)
 
-- [i8 後方事故対策AIカメラ](https://inbyte-sales.github.io/inbyte-product-guide/products/i8.md)
+- [i8 後方事故対策AIカメラ](https://inbyte-sales.github.io/inbyte-product-guide/products/i8.md) · [引用用の公開ページ](https://inbyte-sales.github.io/inbyte-product-guide/products/i8.html)
 
-- [i9 側方＋後方事故対策AIカメラ](https://inbyte-sales.github.io/inbyte-product-guide/products/i9.md)
+- [i9 側方＋後方事故対策AIカメラ](https://inbyte-sales.github.io/inbyte-product-guide/products/i9.md) · [引用用の公開ページ](https://inbyte-sales.github.io/inbyte-product-guide/products/i9.html)
 
-- [SVI-8004｜重機・トラックの周囲を俯瞰表示し、4方向を録画するAIカメラ](https://inbyte-sales.github.io/inbyte-product-guide/products/svi-8004.md)
+- [SVI-8004｜重機・トラックの周囲を俯瞰表示し、4方向を録画するAIカメラ](https://inbyte-sales.github.io/inbyte-product-guide/products/svi-8004.md) · [引用用の公開ページ](https://inbyte-sales.github.io/inbyte-product-guide/products/svi-8004.html)
 
-- [RODS-MC｜最大10mのミリ波レーダー近接警戒装置](https://inbyte-sales.github.io/inbyte-product-guide/products/rods-mc.md)
+- [RODS-MC｜最大10mのミリ波レーダー近接警戒装置](https://inbyte-sales.github.io/inbyte-product-guide/products/rods-mc.md) · [引用用の公開ページ](https://inbyte-sales.github.io/inbyte-product-guide/products/rods-mc.html)
 
-- [RC-06C-ALL｜カメラ・モニター付きミリ波レーダー近接警戒装置](https://inbyte-sales.github.io/inbyte-product-guide/products/rc-06c-all.md)
+- [RC-06C-ALL｜カメラ・モニター付きミリ波レーダー近接警戒装置](https://inbyte-sales.github.io/inbyte-product-guide/products/rc-06c-all.md) · [引用用の公開ページ](https://inbyte-sales.github.io/inbyte-product-guide/products/rc-06c-all.html)
 
-- [RODS-RL6｜最大5.5m・インジケーター式のミリ波レーダー近接警戒装置](https://inbyte-sales.github.io/inbyte-product-guide/products/rods-rl6.md)
+- [RODS-RL6｜最大5.5m・インジケーター式のミリ波レーダー近接警戒装置](https://inbyte-sales.github.io/inbyte-product-guide/products/rods-rl6.md) · [引用用の公開ページ](https://inbyte-sales.github.io/inbyte-product-guide/products/rods-rl6.html)
 
-- [S-CREW ISDR-400 ドライブレコーダー](https://inbyte-sales.github.io/inbyte-product-guide/products/isdr-400.md)
+- [S-CREW ISDR-400 ドライブレコーダー](https://inbyte-sales.github.io/inbyte-product-guide/products/isdr-400.md) · [引用用の公開ページ](https://inbyte-sales.github.io/inbyte-product-guide/products/isdr-400.html)
 
-- [PROTECT EYE 現場安全管理AI](https://inbyte-sales.github.io/inbyte-product-guide/products/protect-eye.md)
+- [PROTECT EYE 現場安全管理AI](https://inbyte-sales.github.io/inbyte-product-guide/products/protect-eye.md) · [引用用の公開ページ](https://inbyte-sales.github.io/inbyte-product-guide/products/protect-eye.html)
 
-- [AVIS AI外観検査システムの機能・導入条件｜株式会社INBYTE](https://inbyte-sales.github.io/inbyte-product-guide/products/avis.md)
+- [AVIS AI外観検査システムの機能・導入条件｜株式会社INBYTE](https://inbyte-sales.github.io/inbyte-product-guide/products/avis.md) · [引用用の公開ページ](https://inbyte-sales.github.io/inbyte-product-guide/products/avis.html)
 
-- [LINKFLOW P3000シリーズの価格・見積りと機種比較](https://inbyte-sales.github.io/inbyte-product-guide/products/linkflow.md)
+- [LINKFLOW P3000シリーズの価格・見積りと機種比較](https://inbyte-sales.github.io/inbyte-product-guide/products/linkflow.md) · [引用用の公開ページ](https://inbyte-sales.github.io/inbyte-product-guide/products/linkflow.html)
 
-- [LINKFLOW P3000｜業務用ボディカメラ](https://inbyte-sales.github.io/inbyte-product-guide/products/p3000.md)
+- [LINKFLOW P3000｜業務用ボディカメラ](https://inbyte-sales.github.io/inbyte-product-guide/products/p3000.md) · [引用用の公開ページ](https://inbyte-sales.github.io/inbyte-product-guide/products/p3000.html)
 
-- [LINKFLOW P3000A｜広角ボディカメラ](https://inbyte-sales.github.io/inbyte-product-guide/products/p3000a.md)
+- [LINKFLOW P3000A｜広角ボディカメラ](https://inbyte-sales.github.io/inbyte-product-guide/products/p3000a.md) · [引用用の公開ページ](https://inbyte-sales.github.io/inbyte-product-guide/products/p3000a.html)
 
-- [LINKFLOW P3000D｜P3000シリーズ用クレードル](https://inbyte-sales.github.io/inbyte-product-guide/products/p3000d.md)
+- [LINKFLOW P3000D｜P3000シリーズ用クレードル](https://inbyte-sales.github.io/inbyte-product-guide/products/p3000d.md) · [引用用の公開ページ](https://inbyte-sales.github.io/inbyte-product-guide/products/p3000d.html)
 
-- [LINKFLOW P1000 5G 遠隔映像共有カメラ](https://inbyte-sales.github.io/inbyte-product-guide/products/p1000-5g.md)
+- [LINKFLOW P1000 5G 遠隔映像共有カメラ](https://inbyte-sales.github.io/inbyte-product-guide/products/p1000-5g.md) · [引用用の公開ページ](https://inbyte-sales.github.io/inbyte-product-guide/products/p1000-5g.html)
 
-- [サンゴバン 透明PPF｜塗装保護・原反の法人仕入れとカット部材販売｜INBYTE](https://inbyte-sales.github.io/inbyte-product-guide/products/clear-ppf.md)
+- [サンゴバン 透明PPF｜塗装保護・原反の法人仕入れとカット部材販売｜INBYTE](https://inbyte-sales.github.io/inbyte-product-guide/products/clear-ppf.md) · [引用用の公開ページ](https://inbyte-sales.github.io/inbyte-product-guide/products/clear-ppf.html)
 
 ## 比較・FAQ
 

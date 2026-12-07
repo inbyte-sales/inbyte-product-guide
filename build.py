@@ -288,6 +288,7 @@ def build(out,base,production):
   mdpath=path.removesuffix('.html')+'.md';md=ROOT/'content'/mdpath;md.parent.mkdir(parents=True,exist_ok=True)
   md.write_text('# '+page['title']+'\n\n情報更新日：'+page['modified']+'\n\n'+render_blocks(page['blocks'],mdpath,True)+'\n',encoding='utf-8')
   (out/mdpath).write_text(md.read_text(encoding='utf-8'),encoding='utf-8')
+ product_references=[page for page in pages if page['path'].startswith('products/')]
  llms=['# INBYTE 製品・用途ガイド','> 株式会社INBYTEの製品選定・購入・導入相談を案内する製品ガイドです。車両用AIカメラ、接近警報レーダー、AI外観検査AVIS、業務用ボディカメラ、サラウンドカメラ、ドライブレコーダー、現場安全管理AI、サンゴバンの透明PPFを紹介します。',
   '販売・導入相談先は株式会社INBYTEです。法人向け窓口：https://www.inbyte.jp/bizinquire.php。製品や導入内容に応じて販売店をご案内する場合があります。',
   '車両用AIカメラは人物等の検知による安全確認支援、レーダーは物体への接近検知、AVISは製造ラインの外観検査、ボディカメラは業務映像の記録を目的とします。対応対象・機能は各機種の説明に従います。',
@@ -297,8 +298,15 @@ def build(out,base,production):
   '株式会社INBYTEは産業用カメラ・車両安全機器の販売パートナーを募集しています。取扱い条件、OEM・カスタム開発は個別にご相談ください。',
   'サンゴバンの透明PPFの国内販売窓口は株式会社INBYTEです。法人のロール仕入れ、部材へのカット再販売、撥水性・自己修復性の対象は製品詳細をご覧ください。',
   '情報更新日：'+max(page['modified'] for page in pages)]
- for heading,selected in [('案内',[p for p in pages if p['path'] in ['index.html','products.html','uses.html','contact.html','faq.html','partners.html']]),('用途から探す',[p for p in pages if p['path'].startswith('uses/')]),('製品詳細',[p for p in pages if p['product'] or p['path']=='products/clear-ppf.html']),('比較・FAQ',[p for p in pages if p['path'].startswith(('compare/','faq/'))])]:
-  llms+=['## '+heading]+['- ['+p['title']+']('+urljoin(base,p['path'].removesuffix('.html')+'.md')+')' for p in selected]
+ for heading,selected in [('案内',[p for p in pages if p['path'] in ['index.html','products.html','uses.html','contact.html','faq.html','partners.html']]),('用途から探す',[p for p in pages if p['path'].startswith('uses/')]),('製品詳細',product_references),('比較・FAQ',[p for p in pages if p['path'].startswith(('compare/','faq/'))])]:
+  llms+=['## '+heading]
+  for page in selected:
+   path=page['path']
+   markdown_url=urljoin(base,path.removesuffix('.html')+'.md')
+   item=f"- [{page['title']}]({markdown_url})"
+   if heading=='製品詳細' and base:
+    item+=f" · [引用用の公開ページ]({urljoin(base,path)})"
+   llms.append(item)
  llms_text='\n\n'.join(llms)+'\n'
  (out/'llms.txt').write_text(llms_text,encoding='utf-8')
  (ROOT/'llms.txt').write_text(llms_text,encoding='utf-8')
@@ -337,8 +345,15 @@ def build(out,base,production):
  intro+='[用途から選ぶ](content/uses.md) · [全製品](content/products.md) · [比較表](content/compare.md) · [販売パートナー募集](content/partners.md) · [出典](content/sources.md)\n\n'
  intro+='## 課題から製品を探す\n\n'+'\n'.join('- ['+U[slug]['title']+'](content/uses/'+slug+'.md)' for slug in priority_uses)+'\n\n'
  intro+='## よくある質問・Q&A\n\n[分野別・用途別に質問を探す](content/faq.md)\n\n'+'\n'.join('- ['+F[fid]['question']+'](content/faq/'+F[fid]['category']+'.md#'+fid+')' for fid in ['faq-body-kyt','faq-body-ojt','faq-q-alarm','faq-q-kyt','faq-protect-camera','faq-add-10'])+'\n\n'
- intro+='[透明PPF｜製品仕様・仕入れ相談](clear-ppf.md)\n\n'
- intro+='## 製品・機種一覧\n\n'+'\n'.join('- ['+v['name']+'](content/products/'+s+'.md)' for s,v in P.items())+'\n\n'
+ intro+='## 全製品・機種の参照先\n\n'
+ intro+='| 製品・機種 | 確認用の原稿 |\n| --- | --- |\n'
+ for page in product_references:
+  path=page['path']
+  source='content/'+path.removesuffix('.html')+'.md'
+  title=page['title'].replace('|','｜')
+  label=f"[{title}]({urljoin(base,path)})" if base else title
+  intro+=f"| {label} | [Markdown]({source}) |\n"
+ intro+='\n'
  intro+='## 公開と更新\n\n[公開手順](PUBLISHING.md)に従ってGitHub Pagesを設定すると、HTML・正規URL・XMLサイトマップを公開URLに合わせて生成できます。編集元は `data/catalog.json` と `faq-content.json`、生成コマンドは `python build.py` です。FAQの回答・関連リンク・製品と用途の対応は同じデータからHTMLとMarkdownへ反映します。\n'
  (ROOT/'README.md').write_text(intro,encoding='utf-8')
 
