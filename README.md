@@ -8,7 +8,7 @@
 - トラック・バスの後付けカメラを選びたい → [トラックの死角・接近警報・事故映像の記録](https://inbyte-sales.github.io/inbyte-product-guide/uses/truck.html)
 - 社用車の運行中や駐車中の状況を記録したい → [車載映像の記録｜S-CREW ISDR-400](https://inbyte-sales.github.io/inbyte-product-guide/uses/recording.html)
 - 工場・倉庫の安全対策機器を選びたい → [工場・倉庫の安全対策機器の選び方](https://inbyte-sales.github.io/inbyte-product-guide/uses/site-safety.html)
-- 製造ラインでキズ・欠け・異物の見逃しや判定のばらつきを減らしたい → [AI外観検査｜AVIS](https://inbyte-sales.github.io/inbyte-product-guide/uses/inspection.html)
+- 工場の検品を省人化し、製品のキズ・欠け・異物の見逃しを減らしたい → [製造ラインの画像検査・目視検査の自動化｜AVIS](https://inbyte-sales.github.io/inbyte-product-guide/uses/inspection.html)
 - カスハラ対応や作業・点検の様子を担当者の視点で記録したい → [業務用ボディカメラ｜LINKFLOW](https://inbyte-sales.github.io/inbyte-product-guide/uses/body-camera.html)
 - 社用車・リース車の荷室や乗降口、外板の傷を減らしたい → [社用車・リース車の傷対策と返却前の塗装保護](https://inbyte-sales.github.io/inbyte-product-guide/uses/fleet-paint-protection.html)
 
@@ -34,7 +34,7 @@ LINKFLOW P3000・P3000Aなどの業務用ボディカメラは、株式会社INB
 - [ミリ波レーダーで車両周囲の物体への接近を検知したい](content/uses/radar.md)
 - [車両の前後映像や駐車中の状況を記録したい](content/uses/recording.md)
 - [工場の危険区域への立入りや作業者の転倒を検知したい](content/uses/workplace.md)
-- [AIで製造ラインの目視検査を自動化したい](content/uses/inspection.md)
+- [工場の検品の人手不足や不良品の見逃しを減らしたい](content/uses/inspection.md)
 
 ## よくある質問（Q&A）
 
