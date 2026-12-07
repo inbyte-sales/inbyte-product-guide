@@ -17,7 +17,7 @@
 ## こんな用途に
 
 - [トラック・バスの前方・側方・後方の死角対策](../uses/truck.md)
-- [車両用AIカメラ・人物検知による事故防止支援｜株式会社INBYTE](../uses/vehicle-person-safety.md)
+- [車両周辺の人身事故防止・接近アラート装置｜INBYTE](../uses/vehicle-person-safety.md)
 
 ## 主な機能・構成
 
