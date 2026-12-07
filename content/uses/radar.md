@@ -28,7 +28,7 @@
 
 ## 関連する用途
 
-- [車両用AIカメラ・人物検知による事故防止支援｜株式会社INBYTE](vehicle-person-safety.md)
+- [車両周辺の人身事故防止・接近アラート装置｜INBYTE](vehicle-person-safety.md)
 
 [製品比較表を見る](../compare/radar.md)
 

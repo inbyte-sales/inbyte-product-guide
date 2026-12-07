@@ -26,7 +26,7 @@ Q7・QXも4台のカメラを用いますが、分割表示と録画の構成で
 
 ## 関連する用途
 
-- [車両用AIカメラ・人物検知による事故防止支援｜株式会社INBYTE](vehicle-person-safety.md)
+- [車両周辺の人身事故防止・接近アラート装置｜INBYTE](vehicle-person-safety.md)
 - [安全警告装置の鳴りすぎを抑える：AIカメラの警報範囲と車両信号](alarm-optimization.md)
 - [録画を安全活動・KYT・環境改善・QC活動に活用する](safety-review.md)
 
