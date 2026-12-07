@@ -52,7 +52,7 @@ LINKFLOW P3000シリーズ（P3000 series）の業務用ボディカメラP3000�
 
 - [現場映像を共有して遠隔支援したい](https://inbyte-sales.github.io/inbyte-product-guide/uses/remote-support.md)
 
-- [車両の前後映像・駐車中の状況を記録したい](https://inbyte-sales.github.io/inbyte-product-guide/uses/recording.md)
+- [社用車のドライブレコーダー｜運行・駐車中の記録で選ぶ](https://inbyte-sales.github.io/inbyte-product-guide/uses/recording.md)
 
 - [工場・建設現場の安全対策に使うボディカメラ｜安全パトロール・ヒヤリハット・KYT](https://inbyte-sales.github.io/inbyte-product-guide/uses/body-safety.md)
 
