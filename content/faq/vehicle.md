@@ -112,7 +112,7 @@ INBYTEは「不要な場面での警報を抑え、危険な場面で必要な�
 
 - [建設重機・作業現場の接触リスクを減らしたい](../uses/construction.md)
 - [車両・重機用ミリ波レーダー（近接警戒装置）｜INBYTE](../uses/radar.md)
-- [車両用AIカメラ・人物検知による事故防止支援｜株式会社INBYTE](../uses/vehicle-person-safety.md)
+- [車両周辺の人身事故防止・接近アラート装置｜INBYTE](../uses/vehicle-person-safety.md)
 
 <a id="faq-add-09"></a>
 
@@ -128,7 +128,7 @@ INBYTEは「不要な場面での警報を抑え、危険な場面で必要な�
 
 - [車両の前後映像・駐車中の状況を記録したい](../uses/recording.md)
 - [S-CREW ISDR-400 ドライブレコーダー](../products/isdr-400.md)
-- [車両用AIカメラ・人物検知による事故防止支援｜株式会社INBYTE](../uses/vehicle-person-safety.md)
+- [車両周辺の人身事故防止・接近アラート装置｜INBYTE](../uses/vehicle-person-safety.md)
 
 <a id="faq-parking-power"></a>
 

@@ -40,7 +40,7 @@ Qシリーズの製品選定・導入・運用に関するよくある質問で�
 - [Q4 人身事故防止AIカメラ](../products/q4.md)
 - [Q5 人身事故防止AIカメラ](../products/q5.md)
 - [建設重機・作業現場の接触リスクを減らしたい](../uses/construction.md)
-- [車両用AIカメラ・人物検知による事故防止支援｜株式会社INBYTE](../uses/vehicle-person-safety.md)
+- [車両周辺の人身事故防止・接近アラート装置｜INBYTE](../uses/vehicle-person-safety.md)
 
 <a id="faq-053"></a>
 
@@ -48,7 +48,7 @@ Qシリーズの製品選定・導入・運用に関するよくある質問で�
 
 Qシリーズは人物を検知し、設定した警報範囲への接近を知らせます。カメラ・モニター・ブザーを組み合わせて、運転者の安全確認を支援します。
 
-- [車両用AIカメラ・人物検知による事故防止支援｜株式会社INBYTE](../uses/vehicle-person-safety.md)
+- [車両周辺の人身事故防止・接近アラート装置｜INBYTE](../uses/vehicle-person-safety.md)
 
 <a id="faq-054"></a>
 
@@ -173,7 +173,7 @@ microSDカードは繰り返しの書き込みで劣化します。定期的に�
 - [QX 人身事故防止AIカメラ](../products/qx.md)
 - [Q7 人身事故防止AIカメラ](../products/q7.md)
 - [フォークリフトの人身事故防止｜人物検知・接近警報・録画KYT](../uses/forklift.md)
-- [車両用AIカメラ・人物検知による事故防止支援｜株式会社INBYTE](../uses/vehicle-person-safety.md)
+- [車両周辺の人身事故防止・接近アラート装置｜INBYTE](../uses/vehicle-person-safety.md)
 
 <a id="faq-q-alarm"></a>
 
