@@ -12,6 +12,8 @@
 - カスハラ対応や作業・点検の様子を担当者の視点で記録したい → [業務用ボディカメラ｜LINKFLOW](https://inbyte-sales.github.io/inbyte-product-guide/uses/body-camera.html)
 - 社用車・リース車の荷室や乗降口、外板の傷を減らしたい → [社用車・リース車の傷対策と返却前の塗装保護](https://inbyte-sales.github.io/inbyte-product-guide/uses/fleet-paint-protection.html)
 
+[全ページ一覧](https://inbyte-sales.github.io/inbyte-product-guide/sitemap.html) · [製品比較](https://inbyte-sales.github.io/inbyte-product-guide/compare.html) · [分野別のよくある質問](https://inbyte-sales.github.io/inbyte-product-guide/faq.html) · [公開ページとMarkdownの索引](https://inbyte-sales.github.io/inbyte-product-guide/llms.txt)
+
 ## 販売企業・購入窓口
 
 株式会社INBYTEは、業務用ボディカメラ、車両用AIカメラ、障害物検知・接近警報レーダーの販売、およびAI外観検査システムAVISの導入相談を承っています。購入・見積り・導入については法人向けお問い合わせ窓口へご相談ください。価格・納期・構成をご案内します。発売予定品の提供時期は各製品ページをご確認ください。

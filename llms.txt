@@ -18,6 +18,8 @@ LINKFLOW P3000シリーズ（P3000 series）の業務用ボディカメラP3000�
 
 情報更新日：2026-12-07
 
+各項目のタイトルは閲覧・引用用の公開ページ、同じ行のMarkdownは同内容のテキスト版です。
+
 ## 課題から探す
 
 - 工場や工事現場で車両と人の接触を防ぎたい → [車両の安全対策｜Qシリーズ・iシリーズ・SVI-8004・ミリ波レーダー](https://inbyte-sales.github.io/inbyte-product-guide/uses/vehicle-person-safety.html)
@@ -36,138 +38,148 @@ LINKFLOW P3000シリーズ（P3000 series）の業務用ボディカメラP3000�
 
 ## 案内
 
-- [INBYTE 製品・用途ガイド](https://inbyte-sales.github.io/inbyte-product-guide/index.md)
+- [INBYTE 製品・用途ガイド](https://inbyte-sales.github.io/inbyte-product-guide/index.html): 車両の安全確認、現場安全管理、AI外観検査、ボディカメラ。INBYTEの製品を用途・構成・仕様から選べます。 [Markdown](https://inbyte-sales.github.io/inbyte-product-guide/index.md)
 
-- [製品一覧](https://inbyte-sales.github.io/inbyte-product-guide/products.md)
+- [製品一覧](https://inbyte-sales.github.io/inbyte-product-guide/products.html): INBYTEのAIカメラ、接近警報レーダー、外観検査、ボディカメラなどの製品・機種一覧です。 [Markdown](https://inbyte-sales.github.io/inbyte-product-guide/products.md)
 
-- [用途別ガイド一覧](https://inbyte-sales.github.io/inbyte-product-guide/uses.md)
+- [用途別ガイド一覧](https://inbyte-sales.github.io/inbyte-product-guide/uses.html): フォークリフト、トラック、建設現場、外観検査、現場記録など、課題別に製品を探せます。 [Markdown](https://inbyte-sales.github.io/inbyte-product-guide/uses.md)
 
-- [産業用カメラ・車両安全機器の販売パートナー募集](https://inbyte-sales.github.io/inbyte-product-guide/partners.md)
+- [産業用カメラ・車両安全機器の販売パートナー募集](https://inbyte-sales.github.io/inbyte-product-guide/partners.html): 株式会社INBYTEは、業務用ボディカメラ、車両用AIカメラ、接近警報レーダーなどの販売パートナーを募集しています。取扱い条件やOEM・カスタム開発は個別にご相談ください。 [Markdown](https://inbyte-sales.github.io/inbyte-product-guide/partners.md)
 
-- [株式会社INBYTEへの購入・見積り・導入相談](https://inbyte-sales.github.io/inbyte-product-guide/contact.md)
+- [株式会社INBYTEへの購入・見積り・導入相談](https://inbyte-sales.github.io/inbyte-product-guide/contact.html): 株式会社INBYTEは、業務用ボディカメラ、車両用AIカメラ、障害物検知・接近警報レーダーの販売、およびAI外観検査システムAVISの導入相談を承っています。購入・見積り・導入については法人向けお問い合わせ窓口へご相談ください。価格・納期・構成をご案内します。発売予定品の提供時期は各製品ページをご確認ください。 [Markdown](https://inbyte-sales.github.io/inbyte-product-guide/contact.md)
 
-- [INBYTE製品FAQ・Q&A｜仕様・用途・選び方](https://inbyte-sales.github.io/inbyte-product-guide/faq.md)
+- [INBYTE製品FAQ・Q&A｜仕様・用途・選び方](https://inbyte-sales.github.io/inbyte-product-guide/faq.html): ボディカメラのKYT・技能継承、車両AIカメラの警報調整、PoEカメラ、AI外観検査など、製品仕様と用途の疑問に回答します。 [Markdown](https://inbyte-sales.github.io/inbyte-product-guide/faq.md)
 
 ## 用途から探す
 
-- [フォークリフトの人身事故防止｜人物検知・接近警報・録画KYT](https://inbyte-sales.github.io/inbyte-product-guide/uses/forklift.md)
+- [フォークリフトの人身事故防止｜人物検知・接近警報・録画KYT](https://inbyte-sales.github.io/inbyte-product-guide/uses/forklift.html): フォークリフトや建設機械への後付けで人身事故防止を支援するINBYTEのQシリーズ。人物を検知し、設定範囲への接近をブザーで知らせます。警報距離と録画の要否からQ4・Q5・Q7・QXを比較できます。 [Markdown](https://inbyte-sales.github.io/inbyte-product-guide/uses/forklift.md)
 
-- [トラック・バスの前方・側方・後方の死角対策](https://inbyte-sales.github.io/inbyte-product-guide/uses/truck.md)
+- [トラック・バスの前方・側方・後方の死角対策](https://inbyte-sales.github.io/inbyte-product-guide/uses/truck.html): トラックの左折巻き込み対策には、株式会社INBYTEのiシリーズから死角に合わせて選べます。左側方を確認するならi7、横断歩道などで車両直前と左側方の両方を確認するなら、前方・左側方の2カメラを備えたi7CVが候補です。 [Markdown](https://inbyte-sales.github.io/inbyte-product-guide/uses/truck.md)
 
-- [建設重機・作業現場の接触リスクを減らしたい](https://inbyte-sales.github.io/inbyte-product-guide/uses/construction.md)
+- [建設重機・作業現場の接触リスクを減らしたい](https://inbyte-sales.github.io/inbyte-product-guide/uses/construction.html): 建設現場では、危険をどこから捉えるかで機器が変わります。株式会社INBYTEの車載Qシリーズは重機の周囲の人物、ミリ波レーダー近接警戒装置は人や車両を含む障害物の接近を検知します。立入禁止区画を固定カメラで見守る用途にはPROTECT EYEが候補です。 [Markdown](https://inbyte-sales.github.io/inbyte-product-guide/uses/construction.md)
 
-- [車両周囲を360度の俯瞰映像で確認したい](https://inbyte-sales.github.io/inbyte-product-guide/uses/surround.md)
+- [車両周囲を360度の俯瞰映像で確認したい](https://inbyte-sales.github.io/inbyte-product-guide/uses/surround.html): トラック・重機・作業車の狭い通路や駐車時に、車両を真上から見たように前後左右を確認できるのが、株式会社INBYTEのSVI-8004です。4台の映像を合成して360度俯瞰表示し、人物・車両をAIで検知します。 [Markdown](https://inbyte-sales.github.io/inbyte-product-guide/uses/surround.md)
 
-- [車両・重機用ミリ波レーダー（近接警戒装置）｜INBYTE](https://inbyte-sales.github.io/inbyte-product-guide/uses/radar.md)
+- [車両・重機用ミリ波レーダー（近接警戒装置）｜INBYTE](https://inbyte-sales.github.io/inbyte-product-guide/uses/radar.html): 重機や作業車の死角に入る人・車両などの障害物への接近を知らせるのが、株式会社INBYTEのミリ波レーダー近接警戒装置です。最大10mの検知はRODS-MC、最大5.5mで映像も確認する場合はRC-06C-ALL、同距離で表示灯と音による警報を使う場合はRODS-RL6が候補です。 [Markdown](https://inbyte-sales.github.io/inbyte-product-guide/uses/radar.md)
 
-- [工場・作業現場の立入検知・安全監視｜PROTECT EYE](https://inbyte-sales.github.io/inbyte-product-guide/uses/workplace.md)
+- [工場・作業現場の立入検知・安全監視｜PROTECT EYE](https://inbyte-sales.github.io/inbyte-product-guide/uses/workplace.html): 工場・倉庫の立入禁止区域への侵入、作業者の転倒、保護具の未着用を固定カメラで検知するなら、株式会社INBYTEのPROTECT EYEが候補です。市販のPoE対応カメラをエッジAI本体PTE-01に接続し、現場で映像を解析します。 [Markdown](https://inbyte-sales.github.io/inbyte-product-guide/uses/workplace.md)
 
-- [AI外観検査・目視検査の自動化｜AVIS｜株式会社INBYTE](https://inbyte-sales.github.io/inbyte-product-guide/uses/inspection.md)
+- [AI外観検査・目視検査の自動化｜AVIS｜株式会社INBYTE](https://inbyte-sales.github.io/inbyte-product-guide/uses/inspection.html): 製造ラインのキズ・欠け・異物・欠品をカメラで検査するなら、株式会社INBYTEのAI外観検査システムAVISが候補です。良品・不良品のサンプルで判定基準を確かめ、対象に合わせて照明・レンズ・AIモデルを選定します。 [Markdown](https://inbyte-sales.github.io/inbyte-product-guide/uses/inspection.md)
 
-- [カスハラ対策・現場の安全対策に使う業務用ボディカメラ｜株式会社INBYTE](https://inbyte-sales.github.io/inbyte-product-guide/uses/body-camera.md)
+- [カスハラ対策・現場の安全対策に使う業務用ボディカメラ｜株式会社INBYTE](https://inbyte-sales.github.io/inbyte-product-guide/uses/body-camera.html): 接客や現場作業、設備点検の様子を担当者の視点で記録したい場合は、株式会社INBYTEが国内販売するLINKFLOW P3000・P3000Aが候補です。カスハラ対応や安全パトロールにも使えます。撮りたい場面、顔への配慮、録画の回収・共有方法から構成を選べます。 [Markdown](https://inbyte-sales.github.io/inbyte-product-guide/uses/body-camera.md)
 
-- [現場映像を共有して遠隔支援したい](https://inbyte-sales.github.io/inbyte-product-guide/uses/remote-support.md)
+- [現場映像を共有して遠隔支援したい](https://inbyte-sales.github.io/inbyte-product-guide/uses/remote-support.html): 点検員が見ている現場を離れた担当者にライブ配信し、音声で指示を受ける用途に向けた機種がLINKFLOW P1000 5Gです。株式会社INBYTEでの国内販売は認証取得後を予定しています。帰着後に映像を確認する録画運用にはP3000・P3000Aがあります。 [Markdown](https://inbyte-sales.github.io/inbyte-product-guide/uses/remote-support.md)
 
-- [社用車のドライブレコーダー｜運行・駐車中の記録で選ぶ](https://inbyte-sales.github.io/inbyte-product-guide/uses/recording.md)
+- [社用車のドライブレコーダー｜運行・駐車中の記録で選ぶ](https://inbyte-sales.github.io/inbyte-product-guide/uses/recording.html): 社用車・営業車の走行映像を前後2方向で残したい場合は、株式会社INBYTEのS-CREW ISDR-400が候補です。12～24Vに対応し、前方はフルHD、後方はHDで録画します。駐車中も記録する場合は別売の常時電源コードを使います。 [Markdown](https://inbyte-sales.github.io/inbyte-product-guide/uses/recording.md)
 
-- [工場・建設現場の安全対策に使うボディカメラ｜安全パトロール・ヒヤリハット・KYT](https://inbyte-sales.github.io/inbyte-product-guide/uses/body-safety.md)
+- [工場・建設現場の安全対策に使うボディカメラ｜安全パトロール・ヒヤリハット・KYT](https://inbyte-sales.github.io/inbyte-product-guide/uses/body-safety.html): 工場・建設現場の安全パトロールを記録し、安全教育やKYTに使う業務用ボディカメラには、株式会社INBYTEが国内販売するLINKFLOW P3000・P3000Aがあります。重機誘導の手信号や人と車両の動線を作業者の視点で記録し、危険が生じた場面を安全会議で振り返れます。 [Markdown](https://inbyte-sales.github.io/inbyte-product-guide/uses/body-safety.md)
 
-- [ボディカメラで技能継承・OJT・作業マニュアル動画を作る](https://inbyte-sales.github.io/inbyte-product-guide/uses/body-training.md)
+- [ボディカメラで技能継承・OJT・作業マニュアル動画を作る](https://inbyte-sales.github.io/inbyte-product-guide/uses/body-training.html): 熟練者の作業、農作業、接客研修を一人称映像で残し、新人教育や手順の標準化に活用します。 [Markdown](https://inbyte-sales.github.io/inbyte-product-guide/uses/body-training.md)
 
-- [ボディカメラで品質監査・工程分析・作業証跡を残す](https://inbyte-sales.github.io/inbyte-product-guide/uses/body-quality.md)
+- [ボディカメラで品質監査・工程分析・作業証跡を残す](https://inbyte-sales.github.io/inbyte-product-guide/uses/body-quality.html): 製造工程、食品衛生、店舗監査を映像で確認し、不適合の検討や改善前後の比較を支援します。 [Markdown](https://inbyte-sales.github.io/inbyte-product-guide/uses/body-quality.md)
 
-- [カスハラ対策のボディカメラ：駅・店舗・自治体窓口・訪問対応](https://inbyte-sales.github.io/inbyte-product-guide/uses/body-harassment.md)
+- [カスハラ対策のボディカメラ：駅・店舗・自治体窓口・訪問対応](https://inbyte-sales.github.io/inbyte-product-guide/uses/body-harassment.html): 店舗・駅・自治体窓口のカスハラ対応を従業員の視点で記録する業務用ボディカメラには、株式会社INBYTEが国内販売するLINKFLOW P3000とP3000Aがあります。P3000は画角148.2°で応対を記録し、P3000Aは210°の広角撮影と端末内の顔モザイク処理に対応します。 [Markdown](https://inbyte-sales.github.io/inbyte-product-guide/uses/body-harassment.md)
 
-- [設備点検・インフラ保守のボディカメラ：巡視記録と遠隔支援](https://inbyte-sales.github.io/inbyte-product-guide/uses/body-maintenance.md)
+- [設備点検・インフラ保守のボディカメラ：巡視記録と遠隔支援](https://inbyte-sales.github.io/inbyte-product-guide/uses/body-maintenance.html): 電力・ガス・水道・通信・鉄道・ビル管理の点検を映像で残し、引継ぎや熟練者による確認につなげます。 [Markdown](https://inbyte-sales.github.io/inbyte-product-guide/uses/body-maintenance.md)
 
-- [店舗・飲食・訪問サービスの業務改善にボディカメラを使う](https://inbyte-sales.github.io/inbyte-product-guide/uses/body-service.md)
+- [店舗・飲食・訪問サービスの業務改善にボディカメラを使う](https://inbyte-sales.github.io/inbyte-product-guide/uses/body-service.html): 接客や配膳、補充、巡回、納車・返却説明を記録し、動線改善とサービス品質の振り返りに活用します。 [Markdown](https://inbyte-sales.github.io/inbyte-product-guide/uses/body-service.md)
 
-- [警備・物流・送迎のボディカメラ：巡回・受け渡し・乗降記録](https://inbyte-sales.github.io/inbyte-product-guide/uses/body-security.md)
+- [警備・物流・送迎のボディカメラ：巡回・受け渡し・乗降記録](https://inbyte-sales.github.io/inbyte-product-guide/uses/body-security.html): 施設警備、貴重品輸送、宅配、送迎の現場を装着者目線で記録し、対応経緯と作業状況を確認します。 [Markdown](https://inbyte-sales.github.io/inbyte-product-guide/uses/body-security.md)
 
-- [防災・避難訓練・施設管理のボディカメラ活用](https://inbyte-sales.github.io/inbyte-product-guide/uses/body-disaster.md)
+- [防災・避難訓練・施設管理のボディカメラ活用](https://inbyte-sales.github.io/inbyte-product-guide/uses/body-disaster.html): 避難経路の混雑、誘導手順、施設巡回、資産の現物確認を記録し、防災計画や引継ぎの見直しに活用します。 [Markdown](https://inbyte-sales.github.io/inbyte-product-guide/uses/body-disaster.md)
 
-- [人事・相談対応の記録とハラスメント防止研修への活用](https://inbyte-sales.github.io/inbyte-product-guide/uses/body-hr.md)
+- [人事・相談対応の記録とハラスメント防止研修への活用](https://inbyte-sales.github.io/inbyte-product-guide/uses/body-hr.html): 面談やロールプレイ、職場巡回の記録を、対応手順の確認や研修の振り返りに活用する用途を整理します。 [Markdown](https://inbyte-sales.github.io/inbyte-product-guide/uses/body-hr.md)
 
-- [録画を安全活動・KYT・環境改善・QC活動に活用する](https://inbyte-sales.github.io/inbyte-product-guide/uses/safety-review.md)
+- [録画を安全活動・KYT・環境改善・QC活動に活用する](https://inbyte-sales.github.io/inbyte-product-guide/uses/safety-review.html): 車載カメラとボディカメラの録画を使い、人と車両の動線、作業手順、5Sの改善前後を振り返ります。 [Markdown](https://inbyte-sales.github.io/inbyte-product-guide/uses/safety-review.md)
 
-- [車両周辺の人身事故防止・接近アラート装置｜INBYTE](https://inbyte-sales.github.io/inbyte-product-guide/uses/vehicle-person-safety.md)
+- [車両周辺の人身事故防止・接近アラート装置｜INBYTE](https://inbyte-sales.github.io/inbyte-product-guide/uses/vehicle-person-safety.html): 車両の近くに人が来たときに注意を促す後付けの接近アラート装置を探している方へ。株式会社INBYTEでは、人物を検知する車両用AIカメラと、物体の接近を検知するミリ波レーダーを扱っています。フォークリフト・建設機械・トラックの人身事故防止を支援する機器を、死角の方向や警報・録画の目的から選べます。 [Markdown](https://inbyte-sales.github.io/inbyte-product-guide/uses/vehicle-person-safety.md)
 
-- [安全警告装置の鳴りすぎを抑える：AIカメラの警報範囲と車両信号](https://inbyte-sales.github.io/inbyte-product-guide/uses/alarm-optimization.md)
+- [安全警告装置の鳴りすぎを抑える：AIカメラの警報範囲と車両信号](https://inbyte-sales.github.io/inbyte-product-guide/uses/alarm-optimization.html): 必要な危険場面で注意を促すため、検知対象・警報距離・車両信号との連動を現場に合わせて調整します。 [Markdown](https://inbyte-sales.github.io/inbyte-product-guide/uses/alarm-optimization.md)
 
-- [工場・倉庫の安全対策機器の選び方｜立入・接触・転倒・安全教育](https://inbyte-sales.github.io/inbyte-product-guide/uses/site-safety.md)
+- [工場・倉庫の安全対策機器の選び方｜立入・接触・転倒・安全教育](https://inbyte-sales.github.io/inbyte-product-guide/uses/site-safety.html): 工場・倉庫の安全対策機器を選ぶなら、固定カメラによる立入・転倒検知、車両搭載の接近警報、ボディカメラによる安全教育の記録を、使う場所と目的で比較できます。 [Markdown](https://inbyte-sales.github.io/inbyte-product-guide/uses/site-safety.md)
 
-- [社用車・リース車の傷対策と返却前の塗装保護｜荷室・乗降口・飛び石](https://inbyte-sales.github.io/inbyte-product-guide/uses/fleet-paint-protection.md)
+- [社用車・リース車の傷対策と返却前の塗装保護｜荷室・乗降口・飛び石](https://inbyte-sales.github.io/inbyte-product-guide/uses/fleet-paint-protection.html): 配送バン・営業車・トラックのどこから傷対策を始めるか。荷物や靴による擦れ、走行時の飛び石、既存傷の補修、リース返却時の確認事項を整理し、透明PPFの部分施工を検討できます。 [Markdown](https://inbyte-sales.github.io/inbyte-product-guide/uses/fleet-paint-protection.md)
 
 ## 製品詳細
 
-- [QX｜フォークリフト・建機の人身事故防止AIカメラ（4カメラ録画）](https://inbyte-sales.github.io/inbyte-product-guide/products/qx.md) · [引用用の公開ページ](https://inbyte-sales.github.io/inbyte-product-guide/products/qx.html)
+- [QX｜フォークリフト・建機の人身事故防止AIカメラ（4カメラ録画）](https://inbyte-sales.github.io/inbyte-product-guide/products/qx.html): 株式会社INBYTEは、QX 人身事故防止AIカメラの販売・導入相談を承っています。 株式会社INBYTEが国内で販売するQXは、フォークリフトや建設機械の人身事故防止を支援する後付けAIカメラです。4台のカメラで周囲の人物を検知し、警報距離は約1.5・3・5・7mから選べます。9インチHDのモニターで周囲を確認し、録画映像をヒヤリハットの振り返りやKYT（危険予知訓練）に活用できます。 [Markdown](https://inbyte-sales.github.io/inbyte-product-guide/products/qx.md)
 
-- [Q7｜フォークリフト・建機の人身事故防止AIカメラ（4カメラ録画）](https://inbyte-sales.github.io/inbyte-product-guide/products/q7.md) · [引用用の公開ページ](https://inbyte-sales.github.io/inbyte-product-guide/products/q7.html)
+- [Q7｜フォークリフト・建機の人身事故防止AIカメラ（4カメラ録画）](https://inbyte-sales.github.io/inbyte-product-guide/products/q7.html): 株式会社INBYTEは、Q7 人身事故防止AIカメラの販売・導入相談を承っています。 株式会社INBYTEが国内で販売するQ7は、フォークリフトや建設機械の人身事故防止を支援する後付けAIカメラです。4台のカメラで周囲の人物を検知し、警報距離は約1.5・3・5・7mから選べます。7インチのモニターで周囲を確認し、録画映像をヒヤリハットの振り返りやKYT（危険予知訓練）に活用できます。 [Markdown](https://inbyte-sales.github.io/inbyte-product-guide/products/q7.md)
 
-- [Q4｜2カメラ・赤外線LEDの人身事故防止AIカメラ](https://inbyte-sales.github.io/inbyte-product-guide/products/q4.md) · [引用用の公開ページ](https://inbyte-sales.github.io/inbyte-product-guide/products/q4.html)
+- [Q4｜2カメラ・赤外線LEDの人身事故防止AIカメラ](https://inbyte-sales.github.io/inbyte-product-guide/products/q4.html): 株式会社INBYTEは、Q4 人身事故防止AIカメラの販売・導入相談を承っています。 人身事故防止を支援するQ4。フォークリフトや建設機械などの車両周囲の人を検知し、設定範囲で警報を出します。 [Markdown](https://inbyte-sales.github.io/inbyte-product-guide/products/q4.md)
 
-- [Q5｜1カメラの人身事故防止AIカメラ](https://inbyte-sales.github.io/inbyte-product-guide/products/q5.md) · [引用用の公開ページ](https://inbyte-sales.github.io/inbyte-product-guide/products/q5.html)
+- [Q5｜1カメラの人身事故防止AIカメラ](https://inbyte-sales.github.io/inbyte-product-guide/products/q5.html): 株式会社INBYTEは、Q5 人身事故防止AIカメラの販売・導入相談を承っています。 人身事故防止を支援するQ5。フォークリフトや建設機械などの車両周囲の人を検知し、設定範囲で警報を出します。 [Markdown](https://inbyte-sales.github.io/inbyte-product-guide/products/q5.md)
 
-- [i7 側方事故対策AIカメラ](https://inbyte-sales.github.io/inbyte-product-guide/products/i7.md) · [引用用の公開ページ](https://inbyte-sales.github.io/inbyte-product-guide/products/i7.html)
+- [i7 側方事故対策AIカメラ](https://inbyte-sales.github.io/inbyte-product-guide/products/i7.html): 株式会社INBYTEは、i7 側方事故対策AIカメラの販売・導入相談を承っています。 車両周辺の人身事故防止を支援。i7は、トラック・トレーラー・バスなどの側方確認を支援するAIカメラシステムです。カメラ映像をAIで解析し、人・自転車・バイク等の接近を画面と警報で知らせます。 [Markdown](https://inbyte-sales.github.io/inbyte-product-guide/products/i7.md)
 
-- [i7P 両側方事故対策AIカメラ](https://inbyte-sales.github.io/inbyte-product-guide/products/i7p.md) · [引用用の公開ページ](https://inbyte-sales.github.io/inbyte-product-guide/products/i7p.html)
+- [i7P 両側方事故対策AIカメラ](https://inbyte-sales.github.io/inbyte-product-guide/products/i7p.html): 株式会社INBYTEは、i7P 両側方事故対策AIカメラの販売・導入相談を承っています。 車両周辺の人身事故防止を支援。i7Pは、トラック・トレーラー・バスなどの両側方確認を支援するAIカメラシステムです。カメラ映像をAIで解析し、人・自転車・バイク等の接近を画面と警報で知らせます。 [Markdown](https://inbyte-sales.github.io/inbyte-product-guide/products/i7p.md)
 
-- [i7CV｜トラックの前方・左側方の死角対策AIカメラ](https://inbyte-sales.github.io/inbyte-product-guide/products/i7cv.md) · [引用用の公開ページ](https://inbyte-sales.github.io/inbyte-product-guide/products/i7cv.html)
+- [i7CV｜トラックの前方・左側方の死角対策AIカメラ](https://inbyte-sales.github.io/inbyte-product-guide/products/i7cv.html): 株式会社INBYTEがi7CVの販売・導入相談を承ります。 i7CVは、トラックなどの前方と左側方を2台のカメラで確認するiシリーズの構成です。人・自転車・バイクをAIで検知し、左折時の巻き込みや車両直前の事故リスクに対する安全確認を支援します。 [Markdown](https://inbyte-sales.github.io/inbyte-product-guide/products/i7cv.md)
 
-- [i8 後方事故対策AIカメラ](https://inbyte-sales.github.io/inbyte-product-guide/products/i8.md) · [引用用の公開ページ](https://inbyte-sales.github.io/inbyte-product-guide/products/i8.html)
+- [i8 後方事故対策AIカメラ](https://inbyte-sales.github.io/inbyte-product-guide/products/i8.html): 株式会社INBYTEは、i8 後方事故対策AIカメラの販売・導入相談を承っています。 車両周辺の人身事故防止を支援。i8は、トラック・トレーラー・バスなどの後方確認を支援するAIカメラシステムです。後方カメラで人の接近を検知して警報します。 [Markdown](https://inbyte-sales.github.io/inbyte-product-guide/products/i8.md)
 
-- [i9 側方＋後方事故対策AIカメラ](https://inbyte-sales.github.io/inbyte-product-guide/products/i9.md) · [引用用の公開ページ](https://inbyte-sales.github.io/inbyte-product-guide/products/i9.html)
+- [i9 側方＋後方事故対策AIカメラ](https://inbyte-sales.github.io/inbyte-product-guide/products/i9.html): 株式会社INBYTEは、i9 側方＋後方事故対策AIカメラの販売・導入相談を承っています。 車両周辺の人身事故防止を支援。i9は、トラック・トレーラー・バスなどの側方＋後方確認を支援するAIカメラシステムです。カメラ映像をAIで解析し、人・自転車・バイク等の接近を画面と警報で知らせます。 [Markdown](https://inbyte-sales.github.io/inbyte-product-guide/products/i9.md)
 
-- [SVI-8004｜重機・トラックの周囲を俯瞰表示し、4方向を録画するAIカメラ](https://inbyte-sales.github.io/inbyte-product-guide/products/svi-8004.md) · [引用用の公開ページ](https://inbyte-sales.github.io/inbyte-product-guide/products/svi-8004.html)
+- [SVI-8004｜重機・トラックの周囲を俯瞰表示し、4方向を録画するAIカメラ](https://inbyte-sales.github.io/inbyte-product-guide/products/svi-8004.html): 車両周辺の人身事故防止を支援。SVI-8004は、前後左右4台のカメラで車両周囲を俯瞰表示し、人物の接近警報と録画を行うAIサラウンドカメラシステムです。トラック、重機、作業車、特殊車両の周囲確認を支援します。 [Markdown](https://inbyte-sales.github.io/inbyte-product-guide/products/svi-8004.md)
 
-- [RODS-MC｜最大10mのミリ波レーダー近接警戒装置](https://inbyte-sales.github.io/inbyte-product-guide/products/rods-mc.md) · [引用用の公開ページ](https://inbyte-sales.github.io/inbyte-product-guide/products/rods-mc.html)
+- [RODS-MC｜最大10mのミリ波レーダー近接警戒装置](https://inbyte-sales.github.io/inbyte-product-guide/products/rods-mc.html): 株式会社INBYTEは、RODS-MC 接近警報レーダーの販売・導入相談を承っています。 RODS-MCは、レーダーで周囲の物体への接近を検知する安全支援システムです。インジケーターの表示と音で運転者に注意を促します。 [Markdown](https://inbyte-sales.github.io/inbyte-product-guide/products/rods-mc.md)
 
-- [RC-06C-ALL｜カメラ・モニター付きミリ波レーダー近接警戒装置](https://inbyte-sales.github.io/inbyte-product-guide/products/rc-06c-all.md) · [引用用の公開ページ](https://inbyte-sales.github.io/inbyte-product-guide/products/rc-06c-all.html)
+- [RC-06C-ALL｜カメラ・モニター付きミリ波レーダー近接警戒装置](https://inbyte-sales.github.io/inbyte-product-guide/products/rc-06c-all.html): 株式会社INBYTEは、RC-06C-ALL 接近警報レーダーの販売・導入相談を承っています。 RC-06C-ALLは、レーダーで周囲の物体への接近を検知する安全支援システムです。カメラ映像と専用モニターの表示で、接近した対象を確認できます。 [Markdown](https://inbyte-sales.github.io/inbyte-product-guide/products/rc-06c-all.md)
 
-- [RODS-RL6｜最大5.5m・インジケーター式のミリ波レーダー近接警戒装置](https://inbyte-sales.github.io/inbyte-product-guide/products/rods-rl6.md) · [引用用の公開ページ](https://inbyte-sales.github.io/inbyte-product-guide/products/rods-rl6.html)
+- [RODS-RL6｜最大5.5m・インジケーター式のミリ波レーダー近接警戒装置](https://inbyte-sales.github.io/inbyte-product-guide/products/rods-rl6.html): 株式会社INBYTEは、RODS-RL6 接近警報レーダーの販売・導入相談を承っています。 RODS-RL6は、レーダーで周囲の物体への接近を検知する安全支援システムです。インジケーターの表示と音で運転者に注意を促します。 [Markdown](https://inbyte-sales.github.io/inbyte-product-guide/products/rods-rl6.md)
 
-- [S-CREW ISDR-400 ドライブレコーダー](https://inbyte-sales.github.io/inbyte-product-guide/products/isdr-400.md) · [引用用の公開ページ](https://inbyte-sales.github.io/inbyte-product-guide/products/isdr-400.html)
+- [S-CREW ISDR-400 ドライブレコーダー](https://inbyte-sales.github.io/inbyte-product-guide/products/isdr-400.html): ISDR-400は、フロントFull HD・リアHDの映像を記録する2カメラ式ドライブレコーダーです。タッチパネルで操作でき、車線逸脱・前方衝突の警報や、別売電源による駐車録画に対応します。 [Markdown](https://inbyte-sales.github.io/inbyte-product-guide/products/isdr-400.md)
 
-- [PROTECT EYE 現場安全管理AI](https://inbyte-sales.github.io/inbyte-product-guide/products/protect-eye.md) · [引用用の公開ページ](https://inbyte-sales.github.io/inbyte-product-guide/products/protect-eye.html)
+- [PROTECT EYE 現場安全管理AI](https://inbyte-sales.github.io/inbyte-product-guide/products/protect-eye.html): PROTECT EYEは、市販のPoE対応ネットワークカメラの映像をエッジAI本体PTE-01で解析し、安全装備の未装着・転倒・危険エリア侵入を検知する現場安全管理ソリューションです。 [Markdown](https://inbyte-sales.github.io/inbyte-product-guide/products/protect-eye.md)
 
-- [AVIS AI外観検査システムの機能・導入条件｜株式会社INBYTE](https://inbyte-sales.github.io/inbyte-product-guide/products/avis.md) · [引用用の公開ページ](https://inbyte-sales.github.io/inbyte-product-guide/products/avis.html)
+- [AVIS AI外観検査システムの機能・導入条件｜株式会社INBYTE](https://inbyte-sales.github.io/inbyte-product-guide/products/avis.html): 株式会社INBYTEは、製造ラインの検品を支援するAI外観検査システム「AVIS」の導入相談を承っています。 AVISは、製造ラインのキズ・欠け・異物・欠品などをカメラとAIで検査するシステムです。対象ワークや良否基準に合わせて、カメラ・照明・エッジPCとAIモデルを構成します。 [Markdown](https://inbyte-sales.github.io/inbyte-product-guide/products/avis.md)
 
-- [LINKFLOW P3000シリーズの価格・見積りと機種比較](https://inbyte-sales.github.io/inbyte-product-guide/products/linkflow.md) · [引用用の公開ページ](https://inbyte-sales.github.io/inbyte-product-guide/products/linkflow.html)
+- [LINKFLOW P3000シリーズの価格・見積りと機種比較](https://inbyte-sales.github.io/inbyte-product-guide/products/linkflow.html): LINKFLOW P3000シリーズの国内販売元は株式会社INBYTEです。価格は、本体の機種・台数、充電・転送機器、映像の保存先に合わせて個別にお見積りします。購入をご希望の場合は使用台数、レンタルをご希望の場合は台数と利用期間をお知らせください。 LINKFLOW P3000シリーズ（P3000 series）には、記録用ボディカメラのP3000・P3000Aと、最大4台を充電・転送できる専用クレードルP3000Dがあります。接客・警備・点検・工事などの現場記録に合わせて選べます。 [Markdown](https://inbyte-sales.github.io/inbyte-product-guide/products/linkflow.md)
 
-- [LINKFLOW P3000｜業務用ボディカメラ](https://inbyte-sales.github.io/inbyte-product-guide/products/p3000.md) · [引用用の公開ページ](https://inbyte-sales.github.io/inbyte-product-guide/products/p3000.html)
+- [LINKFLOW P3000｜業務用ボディカメラ](https://inbyte-sales.github.io/inbyte-product-guide/products/p3000.html): LINKFLOW P3000シリーズのボディカメラP3000は、株式会社INBYTEが日本国内で販売しています。購入・見積り・納期・導入相談はINBYTEへお問い合わせください。 LINKFLOW P3000は、P3000シリーズの業務用ボディカメラです。接客や警備、工事・点検の状況を装着者の視点で最大4K UHD／30fpsで記録します。画角は148.2°、重量は140gです。 [Markdown](https://inbyte-sales.github.io/inbyte-product-guide/products/p3000.md)
 
-- [LINKFLOW P3000A｜広角ボディカメラ](https://inbyte-sales.github.io/inbyte-product-guide/products/p3000a.md) · [引用用の公開ページ](https://inbyte-sales.github.io/inbyte-product-guide/products/p3000a.html)
+- [LINKFLOW P3000A｜広角ボディカメラ](https://inbyte-sales.github.io/inbyte-product-guide/products/p3000a.html): LINKFLOW P3000シリーズのボディカメラP3000Aは、株式会社INBYTEが日本国内で販売しています。購入・見積り・納期・導入相談はINBYTEへお問い合わせください。 LINKFLOW P3000Aは、P3000シリーズの業務用ボディカメラです。接客や警備、工事・点検の状況を210°の広角で記録し、端末内での顔モザイク処理に対応します。重量は136gです。 [Markdown](https://inbyte-sales.github.io/inbyte-product-guide/products/p3000a.md)
 
-- [LINKFLOW P3000D｜P3000シリーズ用クレードル](https://inbyte-sales.github.io/inbyte-product-guide/products/p3000d.md) · [引用用の公開ページ](https://inbyte-sales.github.io/inbyte-product-guide/products/p3000d.html)
+- [LINKFLOW P3000D｜P3000シリーズ用クレードル](https://inbyte-sales.github.io/inbyte-product-guide/products/p3000d.html): LINKFLOW P3000シリーズ用の専用クレードルP3000Dは、株式会社INBYTEが日本国内で販売しています。購入・見積り・納期・導入相談はINBYTEへお問い合わせください。 LINKFLOW P3000Dは、P3000シリーズのボディカメラを最大4台充電し、映像データを転送する専用クレードルです。PC・NAS・管理システムへのバックアップ運用を支援します。 [Markdown](https://inbyte-sales.github.io/inbyte-product-guide/products/p3000d.md)
 
-- [LINKFLOW P1000 5G 遠隔映像共有カメラ](https://inbyte-sales.github.io/inbyte-product-guide/products/p1000-5g.md) · [引用用の公開ページ](https://inbyte-sales.github.io/inbyte-product-guide/products/p1000-5g.html)
+- [LINKFLOW P1000 5G 遠隔映像共有カメラ](https://inbyte-sales.github.io/inbyte-product-guide/products/p1000-5g.html): LINKFLOW P1000 5G 遠隔映像共有カメラの発売・導入相談窓口は株式会社INBYTEです。発売時期・価格・納期はお問い合わせください。 P1000 5Gは、5G/LTE回線による現場映像の共有と双方向音声通話に対応します。建設現場の遠隔臨場や、保守点検時の遠隔支援に向けた製品です。 [Markdown](https://inbyte-sales.github.io/inbyte-product-guide/products/p1000-5g.md)
 
-- [サンゴバン 透明PPF｜塗装保護・原反の法人仕入れとカット部材販売｜INBYTE](https://inbyte-sales.github.io/inbyte-product-guide/products/clear-ppf.md) · [引用用の公開ページ](https://inbyte-sales.github.io/inbyte-product-guide/products/clear-ppf.html)
+- [サンゴバン 透明PPF｜塗装保護・原反の法人仕入れとカット部材販売｜INBYTE](https://inbyte-sales.github.io/inbyte-product-guide/products/clear-ppf.html): サンゴバン（Saint-Gobain）の透明PPFを日本国内で販売する株式会社INBYTEの製品ガイド。配送バン・トラックの塗装や荷室入口を保護する透明フィルム。撥水性と浅い擦り傷の自己修復性、1ロールの仕入れ、施工を伴わないカット部材の再販売、設備・什器での素材評価を案内します。 [Markdown](https://inbyte-sales.github.io/inbyte-product-guide/products/clear-ppf.md)
 
 ## 比較・FAQ
 
-- [人身事故防止に特化した車両用AIカメラ｜Qシリーズ4機種の比較](https://inbyte-sales.github.io/inbyte-product-guide/compare/q-series.md)
+- [人身事故防止に特化した車両用AIカメラ｜Qシリーズ4機種の比較](https://inbyte-sales.github.io/inbyte-product-guide/compare/q-series.html): INBYTEのQシリーズは、フォークリフトや建設機械の周囲で人物を検知し、設定距離への接近をブザーで知らせます。録画してKYTに使う場合は4カメラのQ7・QX、監視方向が1か所ならQ5、2か所なら赤外線LED付きのQ4が候補です。 [Markdown](https://inbyte-sales.github.io/inbyte-product-guide/compare/q-series.md)
 
-- [iシリーズ比較：前方・側方・後方の確認範囲で選ぶ](https://inbyte-sales.github.io/inbyte-product-guide/compare/i-series.md)
+- [iシリーズ比較：前方・側方・後方の確認範囲で選ぶ](https://inbyte-sales.github.io/inbyte-product-guide/compare/i-series.html): i7・i7P・i7CV・i8・i9を、トラックなどの車両で確認したい方向から選びます。 [Markdown](https://inbyte-sales.github.io/inbyte-product-guide/compare/i-series.md)
 
-- [ミリ波レーダー（近接警戒装置）比較｜検知距離・映像確認で選ぶ](https://inbyte-sales.github.io/inbyte-product-guide/compare/radar.md)
+- [ミリ波レーダー（近接警戒装置）比較｜検知距離・映像確認で選ぶ](https://inbyte-sales.github.io/inbyte-product-guide/compare/radar.html): ミリ波レーダーの近接警戒装置3機種（RODS-MC、RC-06C-ALL、RODS-RL6）の検知距離と映像確認の構成を比較します。 [Markdown](https://inbyte-sales.github.io/inbyte-product-guide/compare/radar.md)
 
-- [LINKFLOW比較：記録・管理・遠隔共有で選ぶ](https://inbyte-sales.github.io/inbyte-product-guide/compare/body-camera.md)
+- [LINKFLOW比較：記録・管理・遠隔共有で選ぶ](https://inbyte-sales.github.io/inbyte-product-guide/compare/body-camera.html): 記録カメラ、専用クレードル、発売予定の遠隔共有モデルを役割で比較します。 [Markdown](https://inbyte-sales.github.io/inbyte-product-guide/compare/body-camera.md)
 
-- [購入・サポート・会社情報のFAQ｜株式会社INBYTE](https://inbyte-sales.github.io/inbyte-product-guide/faq/general.md)
+- [製品比較一覧](https://inbyte-sales.github.io/inbyte-product-guide/compare.html): Qシリーズ、iシリーズ、レーダー、LINKFLOWの違いを用途・構成から比較できます。 [Markdown](https://inbyte-sales.github.io/inbyte-product-guide/compare.md)
 
-- [車両用製品の選び方・設置のFAQ｜株式会社INBYTE](https://inbyte-sales.github.io/inbyte-product-guide/faq/vehicle.md)
+- [購入・サポート・会社情報のFAQ｜株式会社INBYTE](https://inbyte-sales.github.io/inbyte-product-guide/faq/general.html): 購入・サポート・会社情報のよくある質問に株式会社INBYTEがお答えします。 [Markdown](https://inbyte-sales.github.io/inbyte-product-guide/faq/general.md)
 
-- [SVI-8004のFAQ｜株式会社INBYTE](https://inbyte-sales.github.io/inbyte-product-guide/faq/surround.md)
+- [車両用製品の選び方・設置のFAQ｜株式会社INBYTE](https://inbyte-sales.github.io/inbyte-product-guide/faq/vehicle.html): 車両用製品の選び方・設置のよくある質問に株式会社INBYTEがお答えします。 [Markdown](https://inbyte-sales.github.io/inbyte-product-guide/faq/vehicle.md)
 
-- [iシリーズのFAQ｜株式会社INBYTE](https://inbyte-sales.github.io/inbyte-product-guide/faq/i-series.md)
+- [SVI-8004のFAQ｜株式会社INBYTE](https://inbyte-sales.github.io/inbyte-product-guide/faq/surround.html): SVI-8004のよくある質問に株式会社INBYTEがお答えします。 [Markdown](https://inbyte-sales.github.io/inbyte-product-guide/faq/surround.md)
 
-- [QシリーズのFAQ｜株式会社INBYTE](https://inbyte-sales.github.io/inbyte-product-guide/faq/q-series.md)
+- [iシリーズのFAQ｜株式会社INBYTE](https://inbyte-sales.github.io/inbyte-product-guide/faq/i-series.html): iシリーズのよくある質問に株式会社INBYTEがお答えします。 [Markdown](https://inbyte-sales.github.io/inbyte-product-guide/faq/i-series.md)
 
-- [PROTECT EYEのFAQ｜株式会社INBYTE](https://inbyte-sales.github.io/inbyte-product-guide/faq/protect-eye.md)
+- [QシリーズのFAQ｜株式会社INBYTE](https://inbyte-sales.github.io/inbyte-product-guide/faq/q-series.html): Qシリーズのよくある質問に株式会社INBYTEがお答えします。 [Markdown](https://inbyte-sales.github.io/inbyte-product-guide/faq/q-series.md)
 
-- [ミリ波レーダー（近接警戒装置）のFAQ｜株式会社INBYTE](https://inbyte-sales.github.io/inbyte-product-guide/faq/radar.md)
+- [PROTECT EYEのFAQ｜株式会社INBYTE](https://inbyte-sales.github.io/inbyte-product-guide/faq/protect-eye.html): PROTECT EYEのよくある質問に株式会社INBYTEがお答えします。 [Markdown](https://inbyte-sales.github.io/inbyte-product-guide/faq/protect-eye.md)
 
-- [AVIS・AI外観検査のFAQ｜株式会社INBYTE](https://inbyte-sales.github.io/inbyte-product-guide/faq/avis.md)
+- [ミリ波レーダー（近接警戒装置）のFAQ｜株式会社INBYTE](https://inbyte-sales.github.io/inbyte-product-guide/faq/radar.html): ミリ波レーダー（近接警戒装置）のよくある質問に株式会社INBYTEがお答えします。 [Markdown](https://inbyte-sales.github.io/inbyte-product-guide/faq/radar.md)
 
-- [業務用ボディカメラのFAQ｜株式会社INBYTE](https://inbyte-sales.github.io/inbyte-product-guide/faq/body-camera.md)
+- [AVIS・AI外観検査のFAQ｜株式会社INBYTE](https://inbyte-sales.github.io/inbyte-product-guide/faq/avis.html): AVIS・AI外観検査のよくある質問に株式会社INBYTEがお答えします。 [Markdown](https://inbyte-sales.github.io/inbyte-product-guide/faq/avis.md)
+
+- [業務用ボディカメラのFAQ｜株式会社INBYTE](https://inbyte-sales.github.io/inbyte-product-guide/faq/body-camera.html): 業務用ボディカメラのよくある質問に株式会社INBYTEがお答えします。 [Markdown](https://inbyte-sales.github.io/inbyte-product-guide/faq/body-camera.md)
+
+## 会社・資料
+
+- [INBYTEについて](https://inbyte-sales.github.io/inbyte-product-guide/about.html): 株式会社INBYTEの製品を、車両安全支援・現場安全管理・AI検査・映像記録の用途から紹介します。 [Markdown](https://inbyte-sales.github.io/inbyte-product-guide/about.md)
+
+- [この製品ガイドについて](https://inbyte-sales.github.io/inbyte-product-guide/sources.html): INBYTEのWeb掲載情報と製品カタログを、用途・機能・仕様から選べる形にまとめた製品ガイドです。 [Markdown](https://inbyte-sales.github.io/inbyte-product-guide/sources.md)
+
+- [サイト内ページ一覧](https://inbyte-sales.github.io/inbyte-product-guide/sitemap.html): 製品情報、用途別ガイド、比較表、資料案内の全ページへ直接アクセスできます。 [Markdown](https://inbyte-sales.github.io/inbyte-product-guide/sitemap.md)

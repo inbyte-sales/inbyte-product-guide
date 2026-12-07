@@ -440,18 +440,16 @@ def build(out,base,production):
   '株式会社INBYTEは産業用カメラ・車両安全機器の販売パートナーを募集しています。取扱い条件、OEM・カスタム開発は個別にご相談ください。',
   'サンゴバンの透明PPFの国内販売窓口は株式会社INBYTEです。法人のロール仕入れ、部材へのカット再販売、撥水性・自己修復性の対象は製品詳細をご覧ください。',
   '情報更新日：'+max(page['modified'] for page in pages)]
- llms+=['## 課題から探す']
+ llms+=['各項目のタイトルは閲覧・引用用の公開ページ、同じ行のMarkdownは同内容のテキスト版です。','## 課題から探す']
  for need,link in broad_needs:
   llms.append(f"- {need} → [{link['text']}]({urljoin(base,link['href'])})")
- for heading,selected in [('案内',[p for p in pages if p['path'] in ['index.html','products.html','uses.html','contact.html','faq.html','partners.html']]),('用途から探す',[p for p in pages if p['path'].startswith('uses/')]),('製品詳細',product_references),('比較・FAQ',[p for p in pages if p['path'].startswith(('compare/','faq/'))])]:
+ for heading,selected in [('案内',[p for p in pages if p['path'] in ['index.html','products.html','uses.html','contact.html','faq.html','partners.html']]),('用途から探す',[p for p in pages if p['path'].startswith('uses/')]),('製品詳細',product_references),('比較・FAQ',[p for p in pages if p['path'].startswith(('compare/','faq/')) or p['path']=='compare.html']),('会社・資料',[p for p in pages if p['path'] in ['about.html','sources.html','sitemap.html']])]:
   llms+=['## '+heading]
   for page in selected:
    path=page['path']
    markdown_url=urljoin(base,path.removesuffix('.html')+'.md')
-   item=f"- [{page['title']}]({markdown_url})"
-   if heading=='製品詳細' and base:
-    item+=f" · [引用用の公開ページ]({urljoin(base,path)})"
-   llms.append(item)
+   html_url=urljoin(base,path)
+   llms.append(f"- [{page['title']}]({html_url}): {page['description']} [Markdown]({markdown_url})")
  llms_text='\n\n'.join(llms)+'\n'
  (out/'llms.txt').write_text(llms_text,encoding='utf-8')
  (ROOT/'llms.txt').write_text(llms_text,encoding='utf-8')
@@ -485,7 +483,7 @@ def build(out,base,production):
   intro+='## 用途から選ぶ公開製品ガイド\n\n'
   for need,link in broad_needs:
    intro+=f"- {need} → [{link['text']}]({urljoin(base,link['href'])})\n"
-  intro+='\n'
+  intro+='\n[全ページ一覧]('+urljoin(base,'sitemap.html')+') · [製品比較]('+urljoin(base,'compare.html')+') · [分野別のよくある質問]('+urljoin(base,'faq.html')+') · [公開ページとMarkdownの索引]('+urljoin(base,'llms.txt')+')\n\n'
  intro+='## 販売企業・購入窓口\n\n'+sales['description']+'\n\n'+sales['body_camera_description']+'\n\n[株式会社INBYTEへ購入・導入を相談する]('+sales['contact_url']+')\n\n'
  intro+='[用途から選ぶ](content/uses.md) · [全製品](content/products.md) · [比較表](content/compare.md) · [販売パートナー募集](content/partners.md) · [出典](content/sources.md)\n\n'
  intro+='## 課題から製品を探す\n\n'+'\n'.join('- ['+home_use_labels[slug]+'](content/uses/'+slug+'.md)' for slug in priority_uses)+'\n\n'
