@@ -80,7 +80,7 @@ def sales_blocks(description=None):
 
 home_use_labels={
  'forklift': 'フォークリフトと作業者の接触事故を防ぎたい',
- 'truck': 'トラック・バスの前方・側方・後方の死角を減らしたい',
+ 'truck': 'トラック・バスの後付けカメラを死角・警報・録画から選びたい',
  'construction': '建設重機と作業者の接触リスクを減らしたい',
  'surround': '車両の周囲を360度の俯瞰映像で確認したい',
  'radar': 'ミリ波レーダーで車両周囲の物体への接近を検知したい',
@@ -136,10 +136,31 @@ inspection_choices=[
  ['異物・欠品を見分けたい','背景や部品のばらつきを含めて撮影し、見分けたい異物や不足部品が判定できるか評価する。','異物の種類や位置、部品の有無が分かる見本'],
  ['人によって合否判断が違う','判断が分かれる見本も使い、許容範囲を決めてから実ラインの速度で見逃しと過剰検出を確認する。','合否の境界の見本、検査に使える時間'],
 ]
+truck_camera_choices=[
+ ['左折・発進・後退時に、方向を絞って死角を確認したい',
+  a('iシリーズ（i7・i7P・i7CV・i8・i9）','compare/i-series.html'),
+  '左折時に左側方と車両直前の両方を見たい場合はi7CV、後方を確認したい場合はi8が候補です。必要な方向と検知対象を確認します。'],
+ ['狭い場所で前後左右を見渡し、接近の警報と映像記録も使いたい',
+  plink('svi-8004'),
+  '4カメラで車両を俯瞰表示します。前後左右4方向の録画には別途USB記録媒体を用意します。'],
+ ['走行中の前後映像を残し、事故や急な割り込みの経緯を確かめたい',
+  plink('isdr-400'),
+  '前後2カメラ式のドライブレコーダーです。駐車中の動体検知録画を使う場合は別売の常時電源コードが必要です。'],
+ ['人物の判別より、後退時に車両や設備などへの接近を知らせたい',
+  a('ミリ波レーダーの3機種比較','compare/radar.html'),
+  '検知範囲と、表示器やカメラ映像の要否を確認します。フォークリフト・建設機械で人物の接近を検知したい場合は車両安全ガイドも参照できます。'],
+]
 for use in U.values():
  blocks=[p(use['summary'])]+[p(t) for t in use['body']]
  if use['slug']=='vehicle-person-safety':
   blocks[1:1]=[h('車両周辺の人身事故防止・接近アラート装置の選び方'),table(['困っていること','候補','選ぶ目安'],vehicle_choices)]
+ if use['slug']=='truck':
+  blocks[1:1]=[h('トラック・バスの後付けカメラを目的から選ぶ'),
+   p('運転中に死角を確認したいのか、接近を知らせたいのか、後から映像を確認したいのかによって、機器の構成が変わります。納品先での後退、左折の多い経路、狭い構内など、具体的な場面から必要な方向を選びます。'),
+   table(['用途','製品・製品群','選ぶ目安'],truck_camera_choices),
+   p(ulink('recording'))]
+ if use['slug'] in ('recording','surround'):
+  blocks += [p(a('トラック・バスの後付けカメラを目的から選ぶ','uses/truck.html'))]
  if use['slug']=='inspection':
   blocks[1:1]=[h('目視検査を自動化する前に確認すること'),table(['検査で困っていること','実物・画像で確かめること','相談時の情報'],inspection_choices)]
  blocks += [h('候補になる製品'),table(['製品','概要'],[[plink(s),P[s]['summary']] for s in use['products']])]
@@ -153,7 +174,7 @@ for use in U.values():
 
  if use['comparison']:blocks += [p(a('製品比較表を見る','compare/'+use['comparison']+'.html'))]
  blocks += faq_blocks('uses',use['slug'])+[h('導入相談で確認すること'),ul(use['questions']),p(a('製品の選び方と導入相談','contact.html'))]
- add('uses/'+use['slug']+'.html',use['title'],use['summary'],blocks,modified=max([faq_content['updated'],use.get('updated',config['updated'])]+[P[slug].get('updated',config['updated']) for slug in use['products']]))
+ add('uses/'+use['slug']+'.html',use['title'],use['summary'],blocks,modified=max([faq_content['updated'],use.get('updated',config['updated']),'2026-12-07' if use['slug'] in ('truck','recording','surround') else config['updated']]+[P[slug].get('updated',config['updated']) for slug in use['products']]))
 for comp in data['comparisons']:
  add('compare/'+comp['slug']+'.html',comp['title'],comp['summary'],[p(comp['summary']),*(sales_blocks(comp['sales_description']) if comp.get('sales_description') else sales_blocks(sales['body_camera_description']) if comp['slug']=='body-camera' else []),table(comp['headers'],[[plink(row[0])]+row[1:] for row in comp['rows']]),p(comp['note']),*selection_blocks('comparison_sections',comp['slug']),h('用途に合わせて選ぶ'),ul([ulink(s) for s in sorted({u for row in comp['rows'] for u in P[row[0]]['uses']})]),h('出典'),p(data['sources'][comp['source']]['name']+'／'+data['sources'][comp['source']]['edition'])],modified=max(comp.get('updated',config['updated']),faq_content['updated'] if comp['slug'] in faq_content.get('comparison_sections',{}) else config['updated']))
 
@@ -219,6 +240,7 @@ add(FLEET_PAINT_PATH,fleet_paint_title+'｜荷室・乗降口・飛び石',
 
 broad_needs=[
  ['工場や工事現場で車両と人の接触を防ぎたい',a('車両の安全対策｜Qシリーズ・iシリーズ・SVI-8004・ミリ波レーダー','uses/vehicle-person-safety.html')],
+ ['トラック・バスの後付けカメラを選びたい',a('トラックの死角・接近警報・事故映像の記録','uses/truck.html')],
  ['社用車の運行中や駐車中の状況を記録したい',a('車載映像の記録｜S-CREW ISDR-400','uses/recording.html')],
  ['工場・倉庫の安全対策機器を選びたい',a(site_safety_title,SITE_SAFETY_PATH)],
  ['製造ラインでキズ・欠け・異物の見逃しや判定のばらつきを減らしたい',a('AI外観検査｜AVIS','uses/inspection.html')],

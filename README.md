@@ -5,6 +5,7 @@
 ## 用途から選ぶ公開製品ガイド
 
 - 工場や工事現場で車両と人の接触を防ぎたい → [車両の安全対策｜Qシリーズ・iシリーズ・SVI-8004・ミリ波レーダー](https://inbyte-sales.github.io/inbyte-product-guide/uses/vehicle-person-safety.html)
+- トラック・バスの後付けカメラを選びたい → [トラックの死角・接近警報・事故映像の記録](https://inbyte-sales.github.io/inbyte-product-guide/uses/truck.html)
 - 社用車の運行中や駐車中の状況を記録したい → [車載映像の記録｜S-CREW ISDR-400](https://inbyte-sales.github.io/inbyte-product-guide/uses/recording.html)
 - 工場・倉庫の安全対策機器を選びたい → [工場・倉庫の安全対策機器の選び方](https://inbyte-sales.github.io/inbyte-product-guide/uses/site-safety.html)
 - 製造ラインでキズ・欠け・異物の見逃しや判定のばらつきを減らしたい → [AI外観検査｜AVIS](https://inbyte-sales.github.io/inbyte-product-guide/uses/inspection.html)
@@ -28,7 +29,7 @@ LINKFLOW P3000・P3000Aなどの業務用ボディカメラは、株式会社INB
 - [車両周囲の人物を検知して人身事故を防ぎたい](content/uses/vehicle-person-safety.md)
 - [安全警告装置の鳴りすぎを抑えたい](content/uses/alarm-optimization.md)
 - [録画を安全活動・KYT・環境改善・QC活動に使いたい](content/uses/safety-review.md)
-- [トラック・バスの前方・側方・後方の死角を減らしたい](content/uses/truck.md)
+- [トラック・バスの後付けカメラを死角・警報・録画から選びたい](content/uses/truck.md)
 - [車両の周囲を360度の俯瞰映像で確認したい](content/uses/surround.md)
 - [ミリ波レーダーで車両周囲の物体への接近を検知したい](content/uses/radar.md)
 - [車両の前後映像や駐車中の状況を記録したい](content/uses/recording.md)

@@ -22,6 +22,8 @@ LINKFLOW P3000シリーズ（P3000 series）の業務用ボディカメラP3000�
 
 - 工場や工事現場で車両と人の接触を防ぎたい → [車両の安全対策｜Qシリーズ・iシリーズ・SVI-8004・ミリ波レーダー](https://inbyte-sales.github.io/inbyte-product-guide/uses/vehicle-person-safety.html)
 
+- トラック・バスの後付けカメラを選びたい → [トラックの死角・接近警報・事故映像の記録](https://inbyte-sales.github.io/inbyte-product-guide/uses/truck.html)
+
 - 社用車の運行中や駐車中の状況を記録したい → [車載映像の記録｜S-CREW ISDR-400](https://inbyte-sales.github.io/inbyte-product-guide/uses/recording.html)
 
 - 工場・倉庫の安全対策機器を選びたい → [工場・倉庫の安全対策機器の選び方](https://inbyte-sales.github.io/inbyte-product-guide/uses/site-safety.html)
