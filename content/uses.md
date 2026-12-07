@@ -13,12 +13,12 @@
 | 工場・倉庫の安全対策機器を選びたい | [工場・倉庫の安全対策機器の選び方](uses/site-safety.md) |
 | 製造ラインでキズ・欠け・異物の見逃しや判定のばらつきを減らしたい | [AI外観検査｜AVIS](uses/inspection.md) |
 | カスハラ対応や作業・点検の様子を担当者の視点で記録したい | [業務用ボディカメラ｜LINKFLOW](uses/body-camera.md) |
-| 乗用車や商用車の塗装を傷から守りたい・保護フィルムを仕入れたい | [透明PPF｜サンゴバンの塗装保護フィルム](products/clear-ppf.md) |
+| 社用車・リース車の荷室や乗降口、外板の傷を減らしたい | [社用車・リース車の傷対策と返却前の塗装保護](uses/fleet-paint-protection.md) |
 
 ## 透明フィルムで擦り傷を防ぎたい
 
 - [配送バンの荷室入口・乗降口の部分保護、設備・什器の素材評価](products/clear-ppf.md#applications)
-- [リース車の返却前に備える塗装保護](products/clear-ppf.md#fleet)
+- [リース車の返却に備える傷対策と確認事項](uses/fleet-paint-protection.md)
 
 ## 車両の人身事故防止と安全活動
 
