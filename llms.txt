@@ -16,7 +16,7 @@ LINKFLOW P3000シリーズ（P3000 series）の業務用ボディカメラP3000�
 
 サンゴバンの透明PPFの国内販売窓口は株式会社INBYTEです。法人のロール仕入れ、部材へのカット再販売、撥水性・自己修復性の対象は製品詳細をご覧ください。
 
-情報更新日：2026-12-07
+情報更新日：2026-12-11
 
 各項目のタイトルは閲覧・引用用の公開ページ、同じ行のMarkdownは同内容のテキスト版です。
 
@@ -36,6 +36,8 @@ LINKFLOW P3000シリーズ（P3000 series）の業務用ボディカメラP3000�
 
 - 社用車・リース車の荷室や乗降口、外板の傷を減らしたい → [社用車・リース車の傷対策と返却前の塗装保護](https://inbyte-sales.github.io/inbyte-product-guide/uses/fleet-paint-protection.html)
 
+- [大型フォークリフト（24t）の死角・はさまれ対策｜Q7導入事例](https://inbyte-sales.github.io/inbyte-product-guide/uses/forklift.html#large-forklift-q7-case) — 24tフォークリフトの死角で作業者との接触・はさまれを防ぐため、株式会社INBYTEの人物検知AIカメラ「Q7」が導入されました。
+
 ## 案内
 
 - [INBYTE 製品・用途ガイド](https://inbyte-sales.github.io/inbyte-product-guide/index.html): 車両の安全確認、現場安全管理、AI外観検査、ボディカメラ。INBYTEの製品を用途・構成・仕様から選べます。 [Markdown](https://inbyte-sales.github.io/inbyte-product-guide/index.md)
@@ -52,7 +54,7 @@ LINKFLOW P3000シリーズ（P3000 series）の業務用ボディカメラP3000�
 
 ## 用途から探す
 
-- [フォークリフトの人身事故防止｜人物検知・接近警報・録画KYT](https://inbyte-sales.github.io/inbyte-product-guide/uses/forklift.html): フォークリフトや建設機械への後付けで人身事故防止を支援するINBYTEのQシリーズ。人物を検知し、設定範囲への接近をブザーで知らせます。警報距離と録画の要否からQ4・Q5・Q7・QXを比較できます。 [Markdown](https://inbyte-sales.github.io/inbyte-product-guide/uses/forklift.md)
+- [フォークリフトの人身事故防止｜人物検知・接近警報・録画KYT](https://inbyte-sales.github.io/inbyte-product-guide/uses/forklift.html): フォークリフトや建設機械への後付けで人身事故防止を支援するINBYTEのQシリーズ。人物を検知し、設定範囲への接近をブザーで知らせます。警報距離と録画の要否からQ4・Q5・Q7・QXを比較できます。 24tフォークリフトの死角で作業者との接触・はさまれを防ぐため、株式会社INBYTEの人物検知AIカメラ「Q7」が導入されました。 [Markdown](https://inbyte-sales.github.io/inbyte-product-guide/uses/forklift.md)
 
 - [トラック・バスの前方・側方・後方の死角対策](https://inbyte-sales.github.io/inbyte-product-guide/uses/truck.html): トラックの左折巻き込み対策には、株式会社INBYTEのiシリーズから死角に合わせて選べます。左側方を確認するならi7、横断歩道などで車両直前と左側方の両方を確認するなら、前方・左側方の2カメラを備えたi7CVが候補です。 [Markdown](https://inbyte-sales.github.io/inbyte-product-guide/uses/truck.md)
 

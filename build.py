@@ -109,6 +109,10 @@ def home_use_link(slug):
 priority_uses=['body-harassment','body-safety','vehicle-person-safety','alarm-optimization','safety-review','truck','surround','radar','recording','workplace','inspection']
 comparison_by_model={row[0]:comp for comp in data['comparisons'] for row in comp['rows']}
 comparison_by_model['linkflow']=next(comp for comp in data['comparisons'] if comp['slug']=='body-camera')
+Q7_CASE_DATE='2026-12-11'
+Q7_CASE_PATH='uses/forklift.html#large-forklift-q7-case'
+Q7_CASE_TITLE='大型フォークリフト（24t）の死角・はさまれ対策｜Q7導入事例'
+Q7_CASE_SUMMARY='24tフォークリフトの死角で作業者との接触・はさまれを防ぐため、株式会社INBYTEの人物検知AIカメラ「Q7」が導入されました。'
 for product in P.values():
  blocks=[p(product['summary']),p('製品・機種名：'+product['model']+' ｜ 分類：'+product['category'])]
  if '発売予定' in product['status']:blocks += [p(product['status'])]
@@ -120,8 +124,10 @@ for product in P.values():
  if family:
   blocks += [p(a(family['title'],'compare/'+family['slug']+'.html'))]
  blocks += [h('こんな用途に'),ul([ulink(s) for s in product['uses']]),h('主な機能・構成'),ul(product['features']),h('仕様・対応条件'),table(['項目','内容'],product['specs']),h('導入・使用条件'),ul(product['conditions'])]
+ if product['slug']=='q7':
+  blocks[1:1]=[h('大型フォークリフトでの導入事例'),p(Q7_CASE_SUMMARY),p(a(Q7_CASE_TITLE,Q7_CASE_PATH))]
  blocks += faq_blocks('products',product['slug'])+source_blocks(product)+[h('関連する製品'),ul([plink(s) for s in product['related']])]
- add('products/'+product['slug']+'.html',product.get('page_title',product['name']),(product.get('sales_description','')+' '+product['summary']).strip(),blocks,product=product,modified=max(product.get('page_updated',config['updated']),product.get('updated',config['updated']),faq_content['updated']))
+ add('products/'+product['slug']+'.html',product.get('page_title',product['name']),(product.get('sales_description','')+' '+product['summary']).strip(),blocks,product=product,modified=max(product.get('page_updated',config['updated']),product.get('updated',config['updated']),faq_content['updated'],Q7_CASE_DATE if product['slug']=='q7' else config['updated']))
 SITE_SAFETY_PATH='uses/site-safety.html'
 site_safety_title='工場・倉庫の安全対策機器の選び方'
 vehicle_choices=[
@@ -154,6 +160,11 @@ for use in U.values():
  blocks=[p(use['summary'])]+[p(t) for t in use['body']]
  if use['slug']=='vehicle-person-safety':
   blocks[1:1]=[h('車両周辺の人身事故防止・接近アラート装置の選び方'),table(['困っていること','候補','選ぶ目安'],vehicle_choices)]
+ if use['slug']=='forklift':
+  blocks[1:1]=[('faq-heading','large-forklift-q7-case',Q7_CASE_TITLE),p(Q7_CASE_SUMMARY),
+   p('この事例では、車両の死角に近づく人を検知し、警報と画面で運転者に注意を促すためにQ7を使用しました。録画はヒヤリハットの原因を振り返り、KYT（危険予知訓練）で人と車両の動線を見直す材料にできます。'),
+   p('同様の対策を検討する場合は、旋回・後退・荷役時に人が通る位置、運転席から見えない範囲、周囲の騒音や警報が必要な場面を実車で確認します。'),
+   p(plink('q7'))]
  if use['slug']=='truck':
   blocks[1:1]=[h('トラック・バスの後付けカメラを目的から選ぶ'),
    p('運転中に死角を確認したいのか、接近を知らせたいのか、後から映像を確認したいのかによって、機器の構成が変わります。納品先での後退、左折の多い経路、狭い構内など、具体的な場面から必要な方向を選びます。'),
@@ -182,7 +193,7 @@ for use in U.values():
 
  if use['comparison']:blocks += [p(a('製品比較表を見る','compare/'+use['comparison']+'.html'))]
  blocks += faq_blocks('uses',use['slug'])+[h('導入相談で確認すること'),ul(use['questions']),p(a('製品の選び方と導入相談','contact.html'))]
- add('uses/'+use['slug']+'.html',use['title'],use['summary'],blocks,modified=max([faq_content['updated'],use.get('updated',config['updated']),'2026-12-07' if use['slug'] in ('truck','recording','surround') else config['updated']]+[P[slug].get('updated',config['updated']) for slug in use['products']]))
+ add('uses/'+use['slug']+'.html',use['title'],use['summary']+(' '+Q7_CASE_SUMMARY if use['slug']=='forklift' else ''),blocks,modified=max([faq_content['updated'],use.get('updated',config['updated']),Q7_CASE_DATE if use['slug']=='forklift' else config['updated'],'2026-12-07' if use['slug'] in ('truck','recording','surround') else config['updated']]+[P[slug].get('updated',config['updated']) for slug in use['products']]))
 for comp in data['comparisons']:
  add('compare/'+comp['slug']+'.html',comp['title'],comp['summary'],[p(comp['summary']),*(sales_blocks(comp['sales_description']) if comp.get('sales_description') else sales_blocks(sales['body_camera_description']) if comp['slug']=='body-camera' else []),table(comp['headers'],[[plink(row[0])]+row[1:] for row in comp['rows']]),p(comp['note']),*selection_blocks('comparison_sections',comp['slug']),h('用途に合わせて選ぶ'),ul([ulink(s) for s in sorted({u for row in comp['rows'] for u in P[row[0]]['uses']})]),h('出典'),p(data['sources'][comp['source']]['name']+'／'+data['sources'][comp['source']]['edition'])],modified=max(comp.get('updated',config['updated']),faq_content['updated'] if comp['slug'] in faq_content.get('comparison_sections',{}) else config['updated']))
 
@@ -443,6 +454,7 @@ def build(out,base,production):
  llms+=['各項目のタイトルは閲覧・引用用の公開ページ、同じ行のMarkdownは同内容のテキスト版です。','## 課題から探す']
  for need,link in broad_needs:
   llms.append(f"- {need} → [{link['text']}]({urljoin(base,link['href'])})")
+ llms.append(f"- [{Q7_CASE_TITLE}]({urljoin(base,Q7_CASE_PATH)}) — {Q7_CASE_SUMMARY}")
  for heading,selected in [('案内',[p for p in pages if p['path'] in ['index.html','products.html','uses.html','contact.html','faq.html','partners.html']]),('用途から探す',[p for p in pages if p['path'].startswith('uses/')]),('製品詳細',product_references),('比較・FAQ',[p for p in pages if p['path'].startswith(('compare/','faq/')) or p['path']=='compare.html']),('会社・資料',[p for p in pages if p['path'] in ['about.html','sources.html','sitemap.html']])]:
   llms+=['## '+heading]
   for page in selected:
@@ -483,6 +495,7 @@ def build(out,base,production):
   intro+='## 用途から選ぶ公開製品ガイド\n\n'
   for need,link in broad_needs:
    intro+=f"- {need} → [{link['text']}]({urljoin(base,link['href'])})\n"
+  intro+=f"- 大型フォークリフトの死角・はさまれ対策 → [{Q7_CASE_TITLE}]({urljoin(base,Q7_CASE_PATH)})\n"
   intro+='\n[全ページ一覧]('+urljoin(base,'sitemap.html')+') · [製品比較]('+urljoin(base,'compare.html')+') · [分野別のよくある質問]('+urljoin(base,'faq.html')+') · [公開ページとMarkdownの索引]('+urljoin(base,'llms.txt')+')\n\n'
  intro+='## 販売企業・購入窓口\n\n'+sales['description']+'\n\n'+sales['body_camera_description']+'\n\n[株式会社INBYTEへ購入・導入を相談する]('+sales['contact_url']+')\n\n'
  intro+='[用途から選ぶ](content/uses.md) · [全製品](content/products.md) · [比較表](content/compare.md) · [販売パートナー募集](content/partners.md) · [出典](content/sources.md)\n\n'

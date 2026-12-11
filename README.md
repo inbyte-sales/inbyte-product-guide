@@ -11,6 +11,7 @@
 - 工場の検品を省人化し、製品のキズ・欠け・異物の見逃しを減らしたい → [製造ラインの画像検査・目視検査の自動化｜AVIS](https://inbyte-sales.github.io/inbyte-product-guide/uses/inspection.html)
 - カスハラ対応や作業・点検の様子を担当者の視点で記録したい → [業務用ボディカメラ｜LINKFLOW](https://inbyte-sales.github.io/inbyte-product-guide/uses/body-camera.html)
 - 社用車・リース車の荷室や乗降口、外板の傷を減らしたい → [社用車・リース車の傷対策と返却前の塗装保護](https://inbyte-sales.github.io/inbyte-product-guide/uses/fleet-paint-protection.html)
+- 大型フォークリフトの死角・はさまれ対策 → [大型フォークリフト（24t）の死角・はさまれ対策｜Q7導入事例](https://inbyte-sales.github.io/inbyte-product-guide/uses/forklift.html#large-forklift-q7-case)
 
 [全ページ一覧](https://inbyte-sales.github.io/inbyte-product-guide/sitemap.html) · [製品比較](https://inbyte-sales.github.io/inbyte-product-guide/compare.html) · [分野別のよくある質問](https://inbyte-sales.github.io/inbyte-product-guide/faq.html) · [公開ページとMarkdownの索引](https://inbyte-sales.github.io/inbyte-product-guide/llms.txt)
 
