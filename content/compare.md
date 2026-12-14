@@ -1,10 +1,10 @@
 # 製品比較一覧
 
-情報更新日：2026-09-29
+情報更新日：2026-12-14
 
 機種間の違いを確認し、製品ページで詳細な条件をご確認ください。
 
 - [人身事故防止に特化した車両用AIカメラ｜Qシリーズ4機種の比較](compare/q-series.md)
 - [iシリーズ比較：前方・側方・後方の確認範囲で選ぶ](compare/i-series.md)
 - [ミリ波レーダー（近接警戒装置）比較｜検知距離・映像確認で選ぶ](compare/radar.md)
-- [LINKFLOW比較：記録・管理・遠隔共有で選ぶ](compare/body-camera.md)
+- [LINK FLOW比較：記録・管理・遠隔共有で選ぶ](compare/body-camera.md)

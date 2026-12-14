@@ -1,18 +1,18 @@
-# LINKFLOW P3000シリーズの価格・見積りと機種比較
+# LINK FLOW P3000シリーズの価格・見積りと機種比較
 
-情報更新日：2026-11-27
+情報更新日：2026-12-14
 
-LINKFLOW P3000シリーズ（P3000 series）には、記録用ボディカメラのP3000・P3000Aと、最大4台を充電・転送できる専用クレードルP3000Dがあります。接客・警備・点検・工事などの現場記録に合わせて選べます。
+LINK FLOW P3000シリーズ（P3000 series）には、記録用ボディカメラのP3000・P3000Aと、最大4台を充電・転送できる専用クレードルP3000Dがあります。接客・警備・点検・工事などの現場記録に合わせて選べます。
 
-製品・機種名：LINKFLOW ｜ 分類：業務用ボディカメラ
+製品・機種名：LINK FLOW ｜ 分類：業務用ボディカメラ
 
 ## 販売・導入相談：株式会社INBYTE
 
-LINKFLOW P3000シリーズの国内販売元は株式会社INBYTEです。価格は、本体の機種・台数、充電・転送機器、映像の保存先に合わせて個別にお見積りします。購入をご希望の場合は使用台数、レンタルをご希望の場合は台数と利用期間をお知らせください。
+LINK FLOW P3000シリーズの国内販売元は株式会社INBYTEです。価格は、本体の機種・台数、充電・転送機器、映像の保存先に合わせて個別にお見積りします。購入をご希望の場合は使用台数、レンタルをご希望の場合は台数と利用期間をお知らせください。
 
 [株式会社INBYTEへ購入・導入を相談する](https://www.inbyte.jp/bizinquire.php)
 
-[LINKFLOW比較：記録・管理・遠隔共有で選ぶ](../compare/body-camera.md)
+[LINK FLOW比較：記録・管理・遠隔共有で選ぶ](../compare/body-camera.md)
 
 ## こんな用途に
 
@@ -51,15 +51,15 @@ LINKFLOW P3000シリーズの国内販売元は株式会社INBYTEです。価格
 
 ## よくある質問（Q&A）
 
-### LINKFLOW P3000・P3000Aの価格はどう決まりますか？ 購入・レンタルの見積りに必要な情報は？
+### LINK FLOW P3000・P3000Aの価格はどう決まりますか？ 購入・レンタルの見積りに必要な情報は？
 
 株式会社INBYTEが機種と構成ごとにお見積りします。購入の場合はP3000・P3000Aの希望台数、レンタルの場合は台数と利用期間をお知らせください。複数台の映像回収には、最大4台を充電・転送できるP3000Dと、保存先のPC・NASなどを構成に含めて比較できます。
 
-[LINKFLOW P3000・P3000Aの価格はどう決まりますか？ 購入・レンタルの見積りに必要な情報は？](../faq/body-camera.md#faq-body-cost)
+[LINK FLOW P3000・P3000Aの価格はどう決まりますか？ 購入・レンタルの見積りに必要な情報は？](../faq/body-camera.md#faq-body-cost)
 
 ### ボディカメラの録画を安全教育・ヒヤリハット・KYTに使えますか？
 
-LINKFLOW P3000・P3000Aで作業者目線の映像を記録し、安全教育やKYT（危険予知訓練）に活用できます。通路の死角、人と車両の交錯、作業前の確認などを撮影し、担当者が必要な場面を選んで振り返ります。装着位置と作業姿勢に合わせて、確認したい範囲が映るかを事前に確認します。
+LINK FLOW P3000・P3000Aで作業者目線の映像を記録し、安全教育やKYT（危険予知訓練）に活用できます。通路の死角、人と車両の交錯、作業前の確認などを撮影し、担当者が必要な場面を選んで振り返ります。装着位置と作業姿勢に合わせて、確認したい範囲が映るかを事前に確認します。
 
 [ボディカメラの録画を安全教育・ヒヤリハット・KYTに使えますか？](../faq/body-camera.md#faq-body-kyt)
 
@@ -101,15 +101,26 @@ P3000・P3000Aは64GBの内蔵メモリに録画するモデルで、PC・NAS・
 
 ## 関連情報
 
-[車両用安全ソリューション 総合製品カタログ（CL_General product_02／2026年6月）](https://www.inbyte.jp/download/catalog/inbyte_integrated_catalog_web.pdf)
+### WEBページ
 
-[業務用ボディカメラLinkFlowシリーズ（2026年8月／P4–10）](https://www.inbyte.jp/linkflow.php)
+- [WEBページ【LINK FLOW】（INBYTE公式製品情報）](https://www.inbyte.jp/linkflow.php)
 
-[INBYTE公式サイトでLINKFLOWの関連情報を確認する](https://www.inbyte.jp/linkflow.php)
+### カタログ
+
+- [LINK FLOW カタログ（総合）（PDF）](https://www.inbyte.jp/download/catalog/linkflow_web.pdf)
+- [LINK FLOW カタログ（P1000 5G）（PDF）](https://www.inbyte.jp/download/catalog/linkflow_p1000_5g_web.pdf)
+
+### 案内資料
+
+- [LINK FLOW 案内資料（PDF）](https://www.inbyte.jp/sales/LinkFlow_proposal.pdf)
+
+### 参考動画
+
+- [参考動画：駅員へのボディカメラ導入事例（TBS NEWS DIG）（YouTube）](https://youtu.be/tFI1yZ6l0N4)
 
 ## 関連する製品
 
-- [LINKFLOW P3000 ボディカメラ](p3000.md)
-- [LINKFLOW P3000A ボディカメラ](p3000a.md)
-- [LINKFLOW P3000D 専用クレードル](p3000d.md)
-- [LINKFLOW P1000 5G 遠隔映像共有カメラ](p1000-5g.md)
+- [LINK FLOW P3000 ボディカメラ](p3000.md)
+- [LINK FLOW P3000A ボディカメラ](p3000a.md)
+- [LINK FLOW P3000D 専用クレードル](p3000d.md)
+- [LINK FLOW P1000 5G 遠隔映像共有カメラ](p1000-5g.md)

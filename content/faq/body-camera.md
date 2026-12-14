@@ -1,6 +1,6 @@
 # 業務用ボディカメラのFAQ｜株式会社INBYTE
 
-情報更新日：2026-11-27
+情報更新日：2026-12-14
 
 業務用ボディカメラの製品選定・導入・運用に関するよくある質問です。
 
@@ -10,7 +10,7 @@
 
 - [P3000などの業務用ボディカメラはどこで購入できますか？](body-camera.md#faq-add-01)
 - [P3000とP3000Aの違いは何ですか？](body-camera.md#faq-add-02)
-- [LINKFLOW：安全教育・点検・接客記録にはどの機種が向いていますか？](body-camera.md#faq-add-03)
+- [LINK FLOW：安全教育・点検・接客記録にはどの機種が向いていますか？](body-camera.md#faq-add-03)
 - [P3000／P3000A／P3000D：録画データはどのように取り出し、管理しますか？](body-camera.md#faq-add-04)
 - [P3000Dを導入すると、どのようなメリットがありますか？](body-camera.md#faq-add-05)
 - [遠隔映像共有ができるボディカメラはありますか？](body-camera.md#faq-add-06)
@@ -18,12 +18,12 @@
 - [熟練者の技能継承・OJT・作業マニュアル動画にボディカメラを使えますか？](body-camera.md#faq-body-ojt)
 - [店舗・駅・自治体窓口・訪問対応のカスハラ対策にボディカメラを使えますか？](body-camera.md#faq-body-harassment)
 - [設備点検・インフラ保守の巡視記録にはどのボディカメラを選べますか？](body-camera.md#faq-body-maintenance)
-- [品質監査・工程分析に使うボディカメラと、AI外観検査AVISはどう違いますか？](body-camera.md#faq-body-quality)
+- [品質監査・工程分析に使うボディカメラと、AI検品システム「AVIS-AI」はどう違いますか？](body-camera.md#faq-body-quality)
 - [飲食店・小売・訪問サービスの業務改善に録画を使えますか？](body-camera.md#faq-body-service)
 - [警備巡回・物流の受け渡し・送迎時の乗降を記録できますか？](body-camera.md#faq-body-security)
 - [防災・避難訓練の振り返りにボディカメラを使えますか？](body-camera.md#faq-body-disaster)
 - [相談対応・面談・ハラスメント防止研修の記録に使えますか？](body-camera.md#faq-body-hr)
-- [LINKFLOW P3000・P3000Aの価格はどう決まりますか？ 購入・レンタルの見積りに必要な情報は？](body-camera.md#faq-body-cost)
+- [LINK FLOW P3000・P3000Aの価格はどう決まりますか？ 購入・レンタルの見積りに必要な情報は？](body-camera.md#faq-body-cost)
 - [ボディカメラはクラウド契約が必須ですか？社内PCやNASに保存できますか？](body-camera.md#faq-body-local-storage)
 - [ボディカメラの録画データは何日保存できますか？](body-camera.md#faq-body-retention)
 - [P3000Aの顔モザイクを使えば、録画をそのまま社内共有できますか？](body-camera.md#faq-body-face-sharing)
@@ -45,9 +45,9 @@
 
 P3000は画角148.2°・重量140g、P3000Aは画角210°・重量136gです。P3000AはAIで顔にモザイクをかけた映像を端末内に保存できます。必要な撮影範囲と運用方法に応じて選定してください。
 
-- [LINKFLOW 業務用ボディカメラ](../products/linkflow.md)
-- [LINKFLOW P3000 ボディカメラ](../products/p3000.md)
-- [LINKFLOW P3000A ボディカメラ](../products/p3000a.md)
+- [LINK FLOW 業務用ボディカメラ](../products/linkflow.md)
+- [LINK FLOW P3000 ボディカメラ](../products/p3000.md)
+- [LINK FLOW P3000A ボディカメラ](../products/p3000a.md)
 - [カスハラ対策・現場の安全対策に使う業務用ボディカメラ｜株式会社INBYTE](../uses/body-camera.md)
 - [工場・建設現場の安全対策に使うボディカメラ｜安全パトロール・ヒヤリハット・KYT](../uses/body-safety.md)
 - [ボディカメラで技能継承・OJT・作業マニュアル動画を作る](../uses/body-training.md)
@@ -55,7 +55,7 @@ P3000は画角148.2°・重量140g、P3000Aは画角210°・重量136gです。P
 
 <a id="faq-add-03"></a>
 
-## LINKFLOW：安全教育・点検・接客記録にはどの機種が向いていますか？
+## LINK FLOW：安全教育・点検・接客記録にはどの機種が向いていますか？
 
 記録する業務、必要な撮影範囲、撮影時間、データの管理方法に応じて選びます。株式会社INBYTEへ用途と使用台数をお知らせください。
 
@@ -65,8 +65,8 @@ P3000は画角148.2°・重量140g、P3000Aは画角210°・重量136gです。P
 
 録画データはお客様が管理・保管します。PCなどへの取り出し方や保存設定は取扱説明書でご案内しています。使用する機種と転送機器に合わせて設定してください。
 
-- [LINKFLOW P3000 ボディカメラ](../products/p3000.md)
-- [LINKFLOW P3000D 専用クレードル](../products/p3000d.md)
+- [LINK FLOW P3000 ボディカメラ](../products/p3000.md)
+- [LINK FLOW P3000D 専用クレードル](../products/p3000d.md)
 - [工場・建設現場の安全対策に使うボディカメラ｜安全パトロール・ヒヤリハット・KYT](../uses/body-safety.md)
 - [ボディカメラで品質監査・工程分析・作業証跡を残す](../uses/body-quality.md)
 - [カスハラ対策のボディカメラ：駅・店舗・自治体窓口・訪問対応](../uses/body-harassment.md)
@@ -79,8 +79,8 @@ P3000は画角148.2°・重量140g、P3000Aは画角210°・重量136gです。P
 
 P3000Dは4連の充電・転送クレードルです。複数台の充電とデータ転送をまとめて行えるため、1台ずつ扱う作業を減らし、日々の運用を進めやすくします。
 
-- [LINKFLOW 業務用ボディカメラ](../products/linkflow.md)
-- [LINKFLOW P3000D 専用クレードル](../products/p3000d.md)
+- [LINK FLOW 業務用ボディカメラ](../products/linkflow.md)
+- [LINK FLOW P3000D 専用クレードル](../products/p3000d.md)
 - [カスハラ対策・現場の安全対策に使う業務用ボディカメラ｜株式会社INBYTE](../uses/body-camera.md)
 - [ボディカメラで技能継承・OJT・作業マニュアル動画を作る](../uses/body-training.md)
 - [店舗・飲食・訪問サービスの業務改善にボディカメラを使う](../uses/body-service.md)
@@ -91,8 +91,8 @@ P3000Dは4連の充電・転送クレードルです。複数台の充電とデ�
 
 P1000 5Gは、5G／LTEでの映像共有と双方向音声に対応するモデルです。現在は認証取得を申請中で、認可後に販売を開始する予定です。販売開始時期や必要な通信環境は、株式会社INBYTEへお問い合わせください。
 
-- [LINKFLOW 業務用ボディカメラ](../products/linkflow.md)
-- [LINKFLOW P1000 5G 遠隔映像共有カメラ](../products/p1000-5g.md)
+- [LINK FLOW 業務用ボディカメラ](../products/linkflow.md)
+- [LINK FLOW P1000 5G 遠隔映像共有カメラ](../products/p1000-5g.md)
 - [カスハラ対策・現場の安全対策に使う業務用ボディカメラ｜株式会社INBYTE](../uses/body-camera.md)
 - [現場映像を共有して遠隔支援したい](../uses/remote-support.md)
 - [設備点検・インフラ保守のボディカメラ：巡視記録と遠隔支援](../uses/body-maintenance.md)
@@ -102,12 +102,12 @@ P1000 5Gは、5G／LTEでの映像共有と双方向音声に対応するモデ�
 
 ## ボディカメラの録画を安全教育・ヒヤリハット・KYTに使えますか？
 
-LINKFLOW P3000・P3000Aで作業者目線の映像を記録し、安全教育やKYT（危険予知訓練）に活用できます。通路の死角、人と車両の交錯、作業前の確認などを撮影し、担当者が必要な場面を選んで振り返ります。装着位置と作業姿勢に合わせて、確認したい範囲が映るかを事前に確認します。
+LINK FLOW P3000・P3000Aで作業者目線の映像を記録し、安全教育やKYT（危険予知訓練）に活用できます。通路の死角、人と車両の交錯、作業前の確認などを撮影し、担当者が必要な場面を選んで振り返ります。装着位置と作業姿勢に合わせて、確認したい範囲が映るかを事前に確認します。
 
 - [工場・建設現場の安全対策に使うボディカメラ｜安全パトロール・ヒヤリハット・KYT](../uses/body-safety.md)
-- [LINKFLOW P3000 ボディカメラ](../products/p3000.md)
-- [LINKFLOW P3000A ボディカメラ](../products/p3000a.md)
-- [LINKFLOW 業務用ボディカメラ](../products/linkflow.md)
+- [LINK FLOW P3000 ボディカメラ](../products/p3000.md)
+- [LINK FLOW P3000A ボディカメラ](../products/p3000a.md)
+- [LINK FLOW 業務用ボディカメラ](../products/linkflow.md)
 - [カスハラ対策・現場の安全対策に使う業務用ボディカメラ｜株式会社INBYTE](../uses/body-camera.md)
 - [録画を安全活動・KYT・環境改善・QC活動に活用する](../uses/safety-review.md)
 
@@ -118,10 +118,10 @@ LINKFLOW P3000・P3000Aで作業者目線の映像を記録し、安全教育や
 P3000・P3000Aは、熟練者の段取り、工具の配置、確認動作を装着者の視点で記録できます。撮影後に担当者が必要な場面を選び、説明や注意事項を付けてOJTや作業マニュアルの教材にします。手元が隠れない装着位置と撮影範囲を、実際の作業姿勢で確認します。
 
 - [ボディカメラで技能継承・OJT・作業マニュアル動画を作る](../uses/body-training.md)
-- [LINKFLOW比較：記録・管理・遠隔共有で選ぶ](../compare/body-camera.md)
-- [LINKFLOW 業務用ボディカメラ](../products/linkflow.md)
-- [LINKFLOW P3000 ボディカメラ](../products/p3000.md)
-- [LINKFLOW P3000A ボディカメラ](../products/p3000a.md)
+- [LINK FLOW比較：記録・管理・遠隔共有で選ぶ](../compare/body-camera.md)
+- [LINK FLOW 業務用ボディカメラ](../products/linkflow.md)
+- [LINK FLOW P3000 ボディカメラ](../products/p3000.md)
+- [LINK FLOW P3000A ボディカメラ](../products/p3000a.md)
 - [カスハラ対策・現場の安全対策に使う業務用ボディカメラ｜株式会社INBYTE](../uses/body-camera.md)
 
 <a id="faq-body-harassment"></a>
@@ -131,7 +131,7 @@ P3000・P3000Aは、熟練者の段取り、工具の配置、確認動作を装
 P3000・P3000Aで対応の経緯を録画し、管理者による事実確認、相談、引継ぎの材料として活用できます。録画の目的、周知方法、閲覧者、保存期間を決めて運用します。P3000Aの顔モザイクを使う場合も、事実確認に必要な情報と共有範囲を確認します。録画機能だけでトラブルの防止を保証するものではありません。
 
 - [カスハラ対策のボディカメラ：駅・店舗・自治体窓口・訪問対応](../uses/body-harassment.md)
-- [LINKFLOW P3000A ボディカメラ](../products/p3000a.md)
+- [LINK FLOW P3000A ボディカメラ](../products/p3000a.md)
 
 <a id="faq-body-maintenance"></a>
 
@@ -144,13 +144,13 @@ P3000・P3000Aで対応の経緯を録画し、管理者による事実確認、
 
 <a id="faq-body-quality"></a>
 
-## 品質監査・工程分析に使うボディカメラと、AI外観検査AVISはどう違いますか？
+## 品質監査・工程分析に使うボディカメラと、AI検品システム「AVIS-AI」はどう違いますか？
 
-P3000・P3000Aは、作業手順や工程の映像を残し、人が確認・分析するための記録に使います。品質パトロールや工程分析では、映像とチェックリストを組み合わせて振り返ります。製品のキズ・欠け・異物などの良否をAIで自動判定する用途には、カメラ・照明・エッジPC・AIモデルを組み合わせるAVISを選定します。
+P3000・P3000Aは、作業手順や工程の映像を残し、人が確認・分析するための記録に使います。品質パトロールや工程分析では、映像とチェックリストを組み合わせて振り返ります。製品のキズ・欠け・異物などの良否をAIで自動判定する用途には、カメラ・照明・エッジPC・AIモデルを組み合わせるAVIS-AIを選定します。
 
 - [ボディカメラで品質監査・工程分析・作業証跡を残す](../uses/body-quality.md)
-- [AI外観検査・目視検査の自動化｜AVIS｜株式会社INBYTE](../uses/inspection.md)
-- [AVIS AI外観検査システム](../products/avis.md)
+- [AI外観検査・目視検査の自動化｜AVIS-AI｜株式会社INBYTE](../uses/inspection.md)
+- [AI検品システム「AVIS-AI」](../products/avis.md)
 
 <a id="faq-body-service"></a>
 
@@ -186,16 +186,16 @@ P3000・P3000Aで誘導担当者の視点から通路の詰まりや見通しを
 
 <a id="faq-body-cost"></a>
 
-## LINKFLOW P3000・P3000Aの価格はどう決まりますか？ 購入・レンタルの見積りに必要な情報は？
+## LINK FLOW P3000・P3000Aの価格はどう決まりますか？ 購入・レンタルの見積りに必要な情報は？
 
 株式会社INBYTEが機種と構成ごとにお見積りします。購入の場合はP3000・P3000Aの希望台数、レンタルの場合は台数と利用期間をお知らせください。複数台の映像回収には、最大4台を充電・転送できるP3000Dと、保存先のPC・NASなどを構成に含めて比較できます。
 
-- [LINKFLOW比較：記録・管理・遠隔共有で選ぶ](../compare/body-camera.md)
-- [LINKFLOW P3000D 専用クレードル](../products/p3000d.md)
+- [LINK FLOW比較：記録・管理・遠隔共有で選ぶ](../compare/body-camera.md)
+- [LINK FLOW P3000D 専用クレードル](../products/p3000d.md)
 - [製品の構成・費用を相談する](../contact.md)
-- [LINKFLOW 業務用ボディカメラ](../products/linkflow.md)
-- [LINKFLOW P3000 ボディカメラ](../products/p3000.md)
-- [LINKFLOW P3000A ボディカメラ](../products/p3000a.md)
+- [LINK FLOW 業務用ボディカメラ](../products/linkflow.md)
+- [LINK FLOW P3000 ボディカメラ](../products/p3000.md)
+- [LINK FLOW P3000A ボディカメラ](../products/p3000a.md)
 - [カスハラ対策・現場の安全対策に使う業務用ボディカメラ｜株式会社INBYTE](../uses/body-camera.md)
 - [カスハラ対策のボディカメラ：駅・店舗・自治体窓口・訪問対応](../uses/body-harassment.md)
 
@@ -205,10 +205,10 @@ P3000・P3000Aで誘導担当者の視点から通路の詰まりや見通しを
 
 P3000・P3000Aは64GBの内蔵メモリに録画するモデルで、PC・NAS・サーバーへのデータ回収・保存を中心に構成できます。P3000Dは充電とデータ転送に使います。保存先、接続要件、必要な管理ソフトを構成ごとに確認します。端末録画とクラウドでの映像共有は役割が異なるため、追加サービスや管理機能の契約条件を分けて選定します。
 
-- [LINKFLOW P3000 ボディカメラ](../products/p3000.md)
-- [LINKFLOW P3000A ボディカメラ](../products/p3000a.md)
-- [LINKFLOW P3000D 専用クレードル](../products/p3000d.md)
-- [LINKFLOW 業務用ボディカメラ](../products/linkflow.md)
+- [LINK FLOW P3000 ボディカメラ](../products/p3000.md)
+- [LINK FLOW P3000A ボディカメラ](../products/p3000a.md)
+- [LINK FLOW P3000D 専用クレードル](../products/p3000d.md)
+- [LINK FLOW 業務用ボディカメラ](../products/linkflow.md)
 - [カスハラ対策・現場の安全対策に使う業務用ボディカメラ｜株式会社INBYTE](../uses/body-camera.md)
 
 <a id="faq-body-retention"></a>
@@ -217,8 +217,8 @@ P3000・P3000Aは64GBの内蔵メモリに録画するモデルで、PC・NAS・
 
 保存日数は、録画する台数、1日あたりの録画時間、解像度などの設定、保存先の容量によって変わります。P3000・P3000Aの内蔵メモリは64GBですが、これだけで保存日数は決まりません。端末から回収する間隔と社内の保存期間を分けて決め、実際の設定で1勤務分のデータ量を確認して保存先を選びます。
 
-- [LINKFLOW P3000 ボディカメラ](../products/p3000.md)
-- [LINKFLOW P3000A ボディカメラ](../products/p3000a.md)
+- [LINK FLOW P3000 ボディカメラ](../products/p3000.md)
+- [LINK FLOW P3000A ボディカメラ](../products/p3000a.md)
 - [カスハラ対策・現場の安全対策に使う業務用ボディカメラ｜株式会社INBYTE](../uses/body-camera.md)
 
 <a id="faq-body-face-sharing"></a>
@@ -227,7 +227,7 @@ P3000・P3000Aは64GBの内蔵メモリに録画するモデルで、PC・NAS・
 
 P3000Aは端末内でのリアルタイム顔モザイク処理に対応します。共有前には顔だけでなく、音声、氏名、名札、書類、背景に含まれる情報も確認します。カスハラ対応の事実確認と研修教材では必要な情報や閲覧者が異なるため、利用目的、共有範囲、保存期間を決めて運用します。
 
-- [LINKFLOW P3000A ボディカメラ](../products/p3000a.md)
+- [LINK FLOW P3000A ボディカメラ](../products/p3000a.md)
 - [カスハラ対策のボディカメラ：駅・店舗・自治体窓口・訪問対応](../uses/body-harassment.md)
 - [人事・相談対応の記録とハラスメント防止研修への活用](../uses/body-hr.md)
 
@@ -238,7 +238,7 @@ P3000Aは端末内でのリアルタイム顔モザイク処理に対応しま�
 応対する相手と周辺の状況が映り、制服や作業動作の妨げにならない位置を選びます。立位・着席・移動中の実際の姿勢で試写し、相手や机で画面が隠れないか、映し込みを抑えたい書類や画面が入らないかを確認します。P3000は画角148.2°、P3000Aは210°のため、装着位置と必要な撮影範囲を合わせて比較します。
 
 - [カスハラ対策のボディカメラ：駅・店舗・自治体窓口・訪問対応](../uses/body-harassment.md)
-- [LINKFLOW比較：記録・管理・遠隔共有で選ぶ](../compare/body-camera.md)
+- [LINK FLOW比較：記録・管理・遠隔共有で選ぶ](../compare/body-camera.md)
 
 <a id="faq-body-shift"></a>
 
@@ -246,8 +246,8 @@ P3000Aは端末内でのリアルタイム顔モザイク処理に対応しま�
 
 P3000Aの連続録画は最大約8時間、充電時間は約3時間です。録画設定や使用環境により変わるため、最大値だけで1勤務分を撮影できると判断せず、実際の設定と業務の流れで確認します。必要な録画区間、勤務前の充電、勤務後のデータ回収を決め、撮影時間と保存容量の両方から台数・運用を選定します。
 
-- [LINKFLOW P3000A ボディカメラ](../products/p3000a.md)
-- [LINKFLOW P3000D 専用クレードル](../products/p3000d.md)
+- [LINK FLOW P3000A ボディカメラ](../products/p3000a.md)
+- [LINK FLOW P3000D 専用クレードル](../products/p3000d.md)
 
 <a id="faq-body-rollout"></a>
 
@@ -258,7 +258,7 @@ P3000Aの連続録画は最大約8時間、充電時間は約3時間です。録
 - [カスハラ対策のボディカメラ：駅・店舗・自治体窓口・訪問対応](../uses/body-harassment.md)
 - [店舗・飲食・訪問サービスの業務改善にボディカメラを使う](../uses/body-service.md)
 - [製品の構成・費用を相談する](../contact.md)
-- [LINKFLOW 業務用ボディカメラ](../products/linkflow.md)
+- [LINK FLOW 業務用ボディカメラ](../products/linkflow.md)
 
 <a id="faq-body-handover"></a>
 
@@ -273,14 +273,14 @@ P3000Aの連続録画は最大約8時間、充電時間は約3時間です。録
 
 ## 建設現場の遠隔臨場で、本部が映像を見ながら作業者と会話できますか？
 
-LINKFLOW P1000 5Gは、現場の映像を5G・LTE回線で送り、本部と双方向で通話するモデルです。導入時は撮影場所の電波状況、同時に共有する現場数、閲覧者数、通信・クラウドの契約条件を確認します。現在は認証取得を申請中で、認可後に販売を開始する予定です。
+LINK FLOW P1000 5Gは、現場の映像を5G・LTE回線で送り、本部と双方向で通話するモデルです。導入時は撮影場所の電波状況、同時に共有する現場数、閲覧者数、通信・クラウドの契約条件を確認します。現在は認証取得を申請中で、認可後に販売を開始する予定です。
 
-- [LINKFLOW P1000 5G 遠隔映像共有カメラ](../products/p1000-5g.md)
+- [LINK FLOW P1000 5G 遠隔映像共有カメラ](../products/p1000-5g.md)
 - [現場映像を共有して遠隔支援したい](../uses/remote-support.md)
 
 ## 販売・導入相談：株式会社INBYTE
 
-株式会社INBYTEは、業務用ボディカメラ、車両用AIカメラ、障害物検知・接近警報レーダーの販売、およびAI外観検査システムAVISの導入相談を承っています。購入・見積り・導入については法人向けお問い合わせ窓口へご相談ください。価格・納期・構成をご案内します。発売予定品の提供時期は各製品ページをご確認ください。
+株式会社INBYTEは、業務用ボディカメラ、車両用AIカメラ、障害物検知・接近警報レーダーの販売、およびAI検品システム「AVIS-AI」の導入相談を承っています。購入・見積り・導入については法人向けお問い合わせ窓口へご相談ください。価格・納期・構成をご案内します。発売予定品の提供時期は各製品ページをご確認ください。
 
 [株式会社INBYTEへ購入・導入を相談する](https://www.inbyte.jp/bizinquire.php)
 

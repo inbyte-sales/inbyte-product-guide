@@ -1,6 +1,6 @@
 # PROTECT EYE 現場安全管理AI
 
-情報更新日：2026-11-27
+情報更新日：2026-12-14
 
 PROTECT EYEは、市販のPoE対応ネットワークカメラの映像をエッジAI本体PTE-01で解析し、安全装備の未装着・転倒・危険エリア侵入を検知する現場安全管理ソリューションです。
 
@@ -80,11 +80,19 @@ PROTECT EYEの撮影性能は、接続する市販PoEカメラの解像度、画
 
 ## 関連情報
 
-[AIカメラソリューション「Protect EYE」のご案内（2026年8月／P5–10）](https://www.inbyte.jp/protecteye.php)
+### WEBページ
 
-[INBYTE公式サイトでPTE-01の関連情報を確認する](https://www.inbyte.jp/protecteye.php)
+- [WEBページ【PROTECT EYE】（INBYTE公式製品情報）](https://www.inbyte.jp/protecteye.php)
+
+### カタログ
+
+- [PROTECT EYE カタログ（PDF）](https://www.inbyte.jp/download/catalog/protect_eye_catalog01_web.pdf)
+
+### 参考資料
+
+- [PROTECT EYE 参考資料（ガイド）（PDF）](https://www.inbyte.jp/data_taeho/protect_eye_guide.pdf)
 
 ## 関連する製品
 
-- [AVIS AI外観検査システム](avis.md)
+- [AI検品システム「AVIS-AI」](avis.md)
 - [Q4 人身事故防止AIカメラ](q4.md)

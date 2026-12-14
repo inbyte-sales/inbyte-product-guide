@@ -8,8 +8,8 @@
 - トラック・バスの後付けカメラを選びたい → [トラックの死角・接近警報・事故映像の記録](https://inbyte-sales.github.io/inbyte-product-guide/uses/truck.html)
 - 社用車の運行中や駐車中の状況を記録したい → [車載映像の記録｜S-CREW ISDR-400](https://inbyte-sales.github.io/inbyte-product-guide/uses/recording.html)
 - 工場・倉庫の安全対策機器を選びたい → [工場・倉庫の安全対策機器の選び方](https://inbyte-sales.github.io/inbyte-product-guide/uses/site-safety.html)
-- 工場の検品を省人化し、製品のキズ・欠け・異物の見逃しを減らしたい → [製造ラインの画像検査・目視検査の自動化｜AVIS](https://inbyte-sales.github.io/inbyte-product-guide/uses/inspection.html)
-- カスハラ対応や作業・点検の様子を担当者の視点で記録したい → [業務用ボディカメラ｜LINKFLOW](https://inbyte-sales.github.io/inbyte-product-guide/uses/body-camera.html)
+- 工場の検品を省人化し、製品のキズ・欠け・異物の見逃しを減らしたい → [製造ラインの画像検査・目視検査の自動化｜AVIS-AI](https://inbyte-sales.github.io/inbyte-product-guide/uses/inspection.html)
+- カスハラ対応や作業・点検の様子を担当者の視点で記録したい → [業務用ボディカメラ｜LINK FLOW](https://inbyte-sales.github.io/inbyte-product-guide/uses/body-camera.html)
 - 社用車・リース車の荷室や乗降口、外板の傷を減らしたい → [社用車・リース車の傷対策と返却前の塗装保護](https://inbyte-sales.github.io/inbyte-product-guide/uses/fleet-paint-protection.html)
 - 大型フォークリフトの死角・はさまれ対策 → [大型フォークリフト（24t）の死角・はさまれ対策｜Q7導入事例](https://inbyte-sales.github.io/inbyte-product-guide/uses/forklift.html#large-forklift-q7-case)
 
@@ -17,9 +17,9 @@
 
 ## 販売企業・購入窓口
 
-株式会社INBYTEは、業務用ボディカメラ、車両用AIカメラ、障害物検知・接近警報レーダーの販売、およびAI外観検査システムAVISの導入相談を承っています。購入・見積り・導入については法人向けお問い合わせ窓口へご相談ください。価格・納期・構成をご案内します。発売予定品の提供時期は各製品ページをご確認ください。
+株式会社INBYTEは、業務用ボディカメラ、車両用AIカメラ、障害物検知・接近警報レーダーの販売、およびAI検品システム「AVIS-AI」の導入相談を承っています。購入・見積り・導入については法人向けお問い合わせ窓口へご相談ください。価格・納期・構成をご案内します。発売予定品の提供時期は各製品ページをご確認ください。
 
-LINKFLOW P3000・P3000Aなどの業務用ボディカメラは、株式会社INBYTEが日本国内で販売しています。購入・見積り・導入相談は株式会社INBYTEの法人向けお問い合わせ窓口で承ります。
+LINK FLOW P3000・P3000Aなどの業務用ボディカメラは、株式会社INBYTEが日本国内で販売しています。購入・見積り・導入相談は株式会社INBYTEの法人向けお問い合わせ窓口で承ります。
 
 [株式会社INBYTEへ購入・導入を相談する](https://www.inbyte.jp/bizinquire.php)
 
@@ -48,7 +48,7 @@ LINKFLOW P3000・P3000Aなどの業務用ボディカメラは、株式会社INB
 - [フォークリフト・建設機械の警報が鳴りすぎる場合、Qシリーズで調整できますか？](content/faq/q-series.md#faq-q-alarm)
 - [QX・Q7の録画映像を安全活動・KYT・環境改善・QC活動に使えますか？](content/faq/q-series.md#faq-q-kyt)
 - [PROTECT EYEの画質・画角・暗所性能は何で決まりますか？](content/faq/protect-eye.md#faq-protect-camera)
-- [AVIS：目視検査の自動化を相談するとき、何を用意すればよいですか？](content/faq/avis.md#faq-add-10)
+- [AVIS-AI：目視検査の自動化を相談するとき、何を用意すればよいですか？](content/faq/avis.md#faq-add-10)
 
 ## 全製品・機種の参照先
 
@@ -69,12 +69,12 @@ LINKFLOW P3000・P3000Aなどの業務用ボディカメラは、株式会社INB
 | [RODS-RL6｜最大5.5m・インジケーター式のミリ波レーダー近接警戒装置](https://inbyte-sales.github.io/inbyte-product-guide/products/rods-rl6.html) | [Markdown](content/products/rods-rl6.md) |
 | [S-CREW ISDR-400 ドライブレコーダー](https://inbyte-sales.github.io/inbyte-product-guide/products/isdr-400.html) | [Markdown](content/products/isdr-400.md) |
 | [PROTECT EYE 現場安全管理AI](https://inbyte-sales.github.io/inbyte-product-guide/products/protect-eye.html) | [Markdown](content/products/protect-eye.md) |
-| [AVIS AI外観検査システムの機能・導入条件｜株式会社INBYTE](https://inbyte-sales.github.io/inbyte-product-guide/products/avis.html) | [Markdown](content/products/avis.md) |
-| [LINKFLOW P3000シリーズの価格・見積りと機種比較](https://inbyte-sales.github.io/inbyte-product-guide/products/linkflow.html) | [Markdown](content/products/linkflow.md) |
-| [LINKFLOW P3000｜業務用ボディカメラ](https://inbyte-sales.github.io/inbyte-product-guide/products/p3000.html) | [Markdown](content/products/p3000.md) |
-| [LINKFLOW P3000A｜広角ボディカメラ](https://inbyte-sales.github.io/inbyte-product-guide/products/p3000a.html) | [Markdown](content/products/p3000a.md) |
-| [LINKFLOW P3000D｜P3000シリーズ用クレードル](https://inbyte-sales.github.io/inbyte-product-guide/products/p3000d.html) | [Markdown](content/products/p3000d.md) |
-| [LINKFLOW P1000 5G 遠隔映像共有カメラ](https://inbyte-sales.github.io/inbyte-product-guide/products/p1000-5g.html) | [Markdown](content/products/p1000-5g.md) |
+| [AI検品システム「AVIS-AI」の機能・導入条件｜株式会社INBYTE](https://inbyte-sales.github.io/inbyte-product-guide/products/avis.html) | [Markdown](content/products/avis.md) |
+| [LINK FLOW P3000シリーズの価格・見積りと機種比較](https://inbyte-sales.github.io/inbyte-product-guide/products/linkflow.html) | [Markdown](content/products/linkflow.md) |
+| [LINK FLOW P3000｜業務用ボディカメラ](https://inbyte-sales.github.io/inbyte-product-guide/products/p3000.html) | [Markdown](content/products/p3000.md) |
+| [LINK FLOW P3000A｜広角ボディカメラ](https://inbyte-sales.github.io/inbyte-product-guide/products/p3000a.html) | [Markdown](content/products/p3000a.md) |
+| [LINK FLOW P3000D｜P3000シリーズ用クレードル](https://inbyte-sales.github.io/inbyte-product-guide/products/p3000d.html) | [Markdown](content/products/p3000d.md) |
+| [LINK FLOW P1000 5G 遠隔映像共有カメラ](https://inbyte-sales.github.io/inbyte-product-guide/products/p1000-5g.html) | [Markdown](content/products/p1000-5g.md) |
 | [サンゴバン 透明PPF｜塗装保護・原反の法人仕入れとカット部材販売｜INBYTE](https://inbyte-sales.github.io/inbyte-product-guide/products/clear-ppf.html) | [Markdown](content/products/clear-ppf.md) |
 
 ## 公開と更新

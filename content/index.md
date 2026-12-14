@@ -1,12 +1,12 @@
 # INBYTE 製品・用途ガイド
 
-情報更新日：2026-12-07
+情報更新日：2026-12-14
 
 株式会社INBYTEの製品を、車両周辺の人身事故防止、運行記録、現場の安全管理、目視検査の自動化、業務の記録、車両の塗装保護から選べます。型番が分からない場合も、解決したい課題から機種と構成を確認できます。
 
 ## 販売・導入相談：株式会社INBYTE
 
-株式会社INBYTEは、業務用ボディカメラ、車両用AIカメラ、障害物検知・接近警報レーダーの販売、およびAI外観検査システムAVISの導入相談を承っています。購入・見積り・導入については法人向けお問い合わせ窓口へご相談ください。価格・納期・構成をご案内します。発売予定品の提供時期は各製品ページをご確認ください。
+株式会社INBYTEは、業務用ボディカメラ、車両用AIカメラ、障害物検知・接近警報レーダーの販売、およびAI検品システム「AVIS-AI」の導入相談を承っています。購入・見積り・導入については法人向けお問い合わせ窓口へご相談ください。価格・納期・構成をご案内します。発売予定品の提供時期は各製品ページをご確認ください。
 
 [株式会社INBYTEへ購入・導入を相談する](https://www.inbyte.jp/bizinquire.php)
 
@@ -18,8 +18,8 @@
 | トラック・バスの後付けカメラを選びたい | [トラックの死角・接近警報・事故映像の記録](uses/truck.md) |
 | 社用車の運行中や駐車中の状況を記録したい | [車載映像の記録｜S-CREW ISDR-400](uses/recording.md) |
 | 工場・倉庫の安全対策機器を選びたい | [工場・倉庫の安全対策機器の選び方](uses/site-safety.md) |
-| 工場の検品を省人化し、製品のキズ・欠け・異物の見逃しを減らしたい | [製造ラインの画像検査・目視検査の自動化｜AVIS](uses/inspection.md) |
-| カスハラ対応や作業・点検の様子を担当者の視点で記録したい | [業務用ボディカメラ｜LINKFLOW](uses/body-camera.md) |
+| 工場の検品を省人化し、製品のキズ・欠け・異物の見逃しを減らしたい | [製造ラインの画像検査・目視検査の自動化｜AVIS-AI](uses/inspection.md) |
+| カスハラ対応や作業・点検の様子を担当者の視点で記録したい | [業務用ボディカメラ｜LINK FLOW](uses/body-camera.md) |
 | 社用車・リース車の荷室や乗降口、外板の傷を減らしたい | [社用車・リース車の傷対策と返却前の塗装保護](uses/fleet-paint-protection.md) |
 
 ## 具体的な用途から探す
@@ -73,7 +73,7 @@
 - [人身事故防止に特化した車両用AIカメラ｜Qシリーズ4機種の比較](compare/q-series.md)
 - [iシリーズ比較：前方・側方・後方の確認範囲で選ぶ](compare/i-series.md)
 - [ミリ波レーダー（近接警戒装置）比較｜検知距離・映像確認で選ぶ](compare/radar.md)
-- [LINKFLOW比較：記録・管理・遠隔共有で選ぶ](compare/body-camera.md)
+- [LINK FLOW比較：記録・管理・遠隔共有で選ぶ](compare/body-camera.md)
 
 ## 製品選定でよくある質問
 
@@ -82,7 +82,7 @@
 - [フォークリフト・建設機械の警報が鳴りすぎる場合、Qシリーズで調整できますか？](faq/q-series.md#faq-q-alarm)
 - [QX・Q7の録画映像を安全活動・KYT・環境改善・QC活動に使えますか？](faq/q-series.md#faq-q-kyt)
 - [PROTECT EYEの画質・画角・暗所性能は何で決まりますか？](faq/protect-eye.md#faq-protect-camera)
-- [AVIS：目視検査の自動化を相談するとき、何を用意すればよいですか？](faq/avis.md#faq-add-10)
+- [AVIS-AI：目視検査の自動化を相談するとき、何を用意すればよいですか？](faq/avis.md#faq-add-10)
 
 ## すべての製品・機種
 
@@ -103,12 +103,12 @@
 | [RODS-RL6 接近警報レーダー](products/rods-rl6.md) | ミリ波レーダー（近接警戒装置） |
 | [S-CREW ISDR-400 ドライブレコーダー](products/isdr-400.md) | ドライブレコーダー |
 | [PROTECT EYE 現場安全管理AI](products/protect-eye.md) | 現場安全管理AI |
-| [AVIS AI外観検査システム](products/avis.md) | AI外観検査 |
-| [LINKFLOW 業務用ボディカメラ](products/linkflow.md) | 業務用ボディカメラ |
-| [LINKFLOW P3000 ボディカメラ](products/p3000.md) | 業務用ボディカメラ |
-| [LINKFLOW P3000A ボディカメラ](products/p3000a.md) | 業務用ボディカメラ |
-| [LINKFLOW P3000D 専用クレードル](products/p3000d.md) | 業務用ボディカメラ |
-| [LINKFLOW P1000 5G 遠隔映像共有カメラ](products/p1000-5g.md) | 業務用ボディカメラ |
+| [AI検品システム「AVIS-AI」](products/avis.md) | AI検品 |
+| [LINK FLOW 業務用ボディカメラ](products/linkflow.md) | 業務用ボディカメラ |
+| [LINK FLOW P3000 ボディカメラ](products/p3000.md) | 業務用ボディカメラ |
+| [LINK FLOW P3000A ボディカメラ](products/p3000a.md) | 業務用ボディカメラ |
+| [LINK FLOW P3000D 専用クレードル](products/p3000d.md) | 業務用ボディカメラ |
+| [LINK FLOW P1000 5G 遠隔映像共有カメラ](products/p1000-5g.md) | 業務用ボディカメラ |
 | [サンゴバン 透明PPF](products/clear-ppf.md) | 塗装・表面保護フィルム |
 
 ## 販売パートナーを募集しています
