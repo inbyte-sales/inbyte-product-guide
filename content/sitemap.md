@@ -1,6 +1,6 @@
 # サイト内ページ一覧
 
-情報更新日：2026-09-29
+情報更新日：2026-12-14
 
 ## 製品・機種
 
@@ -19,12 +19,12 @@
 - [RODS-RL6 接近警報レーダー](products/rods-rl6.md)
 - [S-CREW ISDR-400 ドライブレコーダー](products/isdr-400.md)
 - [PROTECT EYE 現場安全管理AI](products/protect-eye.md)
-- [AVIS AI外観検査システム](products/avis.md)
-- [LINKFLOW 業務用ボディカメラ](products/linkflow.md)
-- [LINKFLOW P3000 ボディカメラ](products/p3000.md)
-- [LINKFLOW P3000A ボディカメラ](products/p3000a.md)
-- [LINKFLOW P3000D 専用クレードル](products/p3000d.md)
-- [LINKFLOW P1000 5G 遠隔映像共有カメラ](products/p1000-5g.md)
+- [AI検品システム「AVIS-AI」](products/avis.md)
+- [LINK FLOW 業務用ボディカメラ](products/linkflow.md)
+- [LINK FLOW P3000 ボディカメラ](products/p3000.md)
+- [LINK FLOW P3000A ボディカメラ](products/p3000a.md)
+- [LINK FLOW P3000D 専用クレードル](products/p3000d.md)
+- [LINK FLOW P1000 5G 遠隔映像共有カメラ](products/p1000-5g.md)
 - [サンゴバン 透明PPF](products/clear-ppf.md)
 
 ## 用途
@@ -35,7 +35,7 @@
 - [車両周囲を360度の俯瞰映像で確認したい](uses/surround.md)
 - [車両・重機用ミリ波レーダー（近接警戒装置）｜INBYTE](uses/radar.md)
 - [工場・作業現場の立入検知・安全監視｜PROTECT EYE](uses/workplace.md)
-- [AI外観検査・目視検査の自動化｜AVIS｜株式会社INBYTE](uses/inspection.md)
+- [AI外観検査・目視検査の自動化｜AVIS-AI｜株式会社INBYTE](uses/inspection.md)
 - [カスハラ対策・現場の安全対策に使う業務用ボディカメラ｜株式会社INBYTE](uses/body-camera.md)
 - [現場映像を共有して遠隔支援したい](uses/remote-support.md)
 - [社用車のドライブレコーダー｜運行・駐車中の記録で選ぶ](uses/recording.md)
@@ -57,7 +57,7 @@
 - [人身事故防止に特化した車両用AIカメラ｜Qシリーズ4機種の比較](compare/q-series.md)
 - [iシリーズ比較：前方・側方・後方の確認範囲で選ぶ](compare/i-series.md)
 - [ミリ波レーダー（近接警戒装置）比較｜検知距離・映像確認で選ぶ](compare/radar.md)
-- [LINKFLOW比較：記録・管理・遠隔共有で選ぶ](compare/body-camera.md)
+- [LINK FLOW比較：記録・管理・遠隔共有で選ぶ](compare/body-camera.md)
 
 ## 案内
 

@@ -1,6 +1,6 @@
 # INBYTE製品FAQ・Q&A｜仕様・用途・選び方
 
-情報更新日：2026-11-27
+情報更新日：2026-12-14
 
 営業担当者・販売店・導入検討者が、製品仕様・用途・選び方を確認できるQ&Aです。質問ごとに回答と関連する製品・用途ページを掲載しています。
 
@@ -18,7 +18,7 @@
 - [Qシリーズ](faq/q-series.md)
 - [PROTECT EYE](faq/protect-eye.md)
 - [ミリ波レーダー（近接警戒装置）](faq/radar.md)
-- [AVIS・AI外観検査](faq/avis.md)
+- [AVIS-AI・AI検品](faq/avis.md)
 - [業務用ボディカメラ](faq/body-camera.md)
 
 ## 用途・課題から質問を探す
@@ -27,7 +27,7 @@
 - [熟練者の技能継承・OJT・作業マニュアル動画にボディカメラを使えますか？](faq/body-camera.md#faq-body-ojt)
 - [店舗・駅・自治体窓口・訪問対応のカスハラ対策にボディカメラを使えますか？](faq/body-camera.md#faq-body-harassment)
 - [設備点検・インフラ保守の巡視記録にはどのボディカメラを選べますか？](faq/body-camera.md#faq-body-maintenance)
-- [品質監査・工程分析に使うボディカメラと、AI外観検査AVISはどう違いますか？](faq/body-camera.md#faq-body-quality)
+- [品質監査・工程分析に使うボディカメラと、AI検品システム「AVIS-AI」はどう違いますか？](faq/body-camera.md#faq-body-quality)
 - [飲食店・小売・訪問サービスの業務改善に録画を使えますか？](faq/body-camera.md#faq-body-service)
 - [警備巡回・物流の受け渡し・送迎時の乗降を記録できますか？](faq/body-camera.md#faq-body-security)
 - [防災・避難訓練の振り返りにボディカメラを使えますか？](faq/body-camera.md#faq-body-disaster)
@@ -36,7 +36,7 @@
 - [フォークリフト・建設機械の警報が鳴りすぎる場合、Qシリーズで調整できますか？](faq/q-series.md#faq-q-alarm)
 - [PROTECT EYEの画質・画角・暗所性能は何で決まりますか？](faq/protect-eye.md#faq-protect-camera)
 - [車両の前後映像・駐車中の記録と、人物検知AIカメラはどう選びますか？](faq/vehicle.md#faq-drive-recording)
-- [LINKFLOW P3000・P3000Aの価格はどう決まりますか？ 購入・レンタルの見積りに必要な情報は？](faq/body-camera.md#faq-body-cost)
+- [LINK FLOW P3000・P3000Aの価格はどう決まりますか？ 購入・レンタルの見積りに必要な情報は？](faq/body-camera.md#faq-body-cost)
 - [ボディカメラはクラウド契約が必須ですか？社内PCやNASに保存できますか？](faq/body-camera.md#faq-body-local-storage)
 - [ボディカメラの録画データは何日保存できますか？](faq/body-camera.md#faq-body-retention)
 - [P3000Aの顔モザイクを使えば、録画をそのまま社内共有できますか？](faq/body-camera.md#faq-body-face-sharing)
@@ -61,10 +61,10 @@
 - [P3000Dを導入すると、どのようなメリットがありますか？](faq/body-camera.md#faq-add-05)
 - [遠隔映像共有ができるボディカメラはありますか？](faq/body-camera.md#faq-add-06)
 - [INBYTEの製品でNETIS登録されているものはありますか？](faq/general.md#faq-010)
-- [AVIS：目視検査の自動化を相談するとき、何を用意すればよいですか？](faq/avis.md#faq-add-10)
+- [AVIS-AI：目視検査の自動化を相談するとき、何を用意すればよいですか？](faq/avis.md#faq-add-10)
 
 ## 販売・導入相談：株式会社INBYTE
 
-株式会社INBYTEは、業務用ボディカメラ、車両用AIカメラ、障害物検知・接近警報レーダーの販売、およびAI外観検査システムAVISの導入相談を承っています。購入・見積り・導入については法人向けお問い合わせ窓口へご相談ください。価格・納期・構成をご案内します。発売予定品の提供時期は各製品ページをご確認ください。
+株式会社INBYTEは、業務用ボディカメラ、車両用AIカメラ、障害物検知・接近警報レーダーの販売、およびAI検品システム「AVIS-AI」の導入相談を承っています。購入・見積り・導入については法人向けお問い合わせ窓口へご相談ください。価格・納期・構成をご案内します。発売予定品の提供時期は各製品ページをご確認ください。
 
 [株式会社INBYTEへ購入・導入を相談する](https://www.inbyte.jp/bizinquire.php)

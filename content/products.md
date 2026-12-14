@@ -1,6 +1,6 @@
 # 製品一覧
 
-情報更新日：2026-09-29
+情報更新日：2026-12-14
 
 使う場所と確認したい対象から、該当する製品や製品群を選べます。
 
@@ -14,13 +14,13 @@
 | 重機の周囲にある物体への接近を距離に応じて知らせたい | [ミリ波レーダー近接警戒装置｜3機種比較](compare/radar.md) |
 | 社用車の前後映像や駐車中の状況を記録したい | [S-CREW ISDR-400 ドライブレコーダー](products/isdr-400.md) |
 | 工場や作業現場で危険エリアへの侵入・転倒・安全装備の未装着を検知したい | [PROTECT EYE 現場安全管理AI](products/protect-eye.md) |
-| 製造ラインでキズ・欠け・異物・欠品を検査したい | [AVIS AI外観検査システム](products/avis.md) |
-| カスハラ対応や安全パトロールを装着者の視点で記録したい | [LINKFLOW｜記録用カメラ・管理機器・発売予定機種の違い](compare/body-camera.md) |
+| 製造ラインでキズ・欠け・異物・欠品を検査したい | [AI検品システム「AVIS-AI」](products/avis.md) |
+| カスハラ対応や安全パトロールを装着者の視点で記録したい | [LINK FLOW｜記録用カメラ・管理機器・発売予定機種の違い](compare/body-camera.md) |
 | 乗用車・商用車の塗装を部分保護したい、透明フィルムをロールで仕入れたい | [サンゴバン 透明PPF｜用途・取扱店相談](products/clear-ppf.md) |
 
 ## 販売・導入相談：株式会社INBYTE
 
-株式会社INBYTEは、業務用ボディカメラ、車両用AIカメラ、障害物検知・接近警報レーダーの販売、およびAI外観検査システムAVISの導入相談を承っています。購入・見積り・導入については法人向けお問い合わせ窓口へご相談ください。価格・納期・構成をご案内します。発売予定品の提供時期は各製品ページをご確認ください。
+株式会社INBYTEは、業務用ボディカメラ、車両用AIカメラ、障害物検知・接近警報レーダーの販売、およびAI検品システム「AVIS-AI」の導入相談を承っています。購入・見積り・導入については法人向けお問い合わせ窓口へご相談ください。価格・納期・構成をご案内します。発売予定品の提供時期は各製品ページをご確認ください。
 
 [株式会社INBYTEへ購入・導入を相談する](https://www.inbyte.jp/bizinquire.php)
 
@@ -57,17 +57,17 @@
 
 - [PROTECT EYE 現場安全管理AI](products/protect-eye.md)
 
-## AI外観検査
+## AI検品
 
-- [AVIS AI外観検査システム](products/avis.md)
+- [AI検品システム「AVIS-AI」](products/avis.md)
 
 ## 業務用ボディカメラ
 
-- [LINKFLOW 業務用ボディカメラ](products/linkflow.md)
-- [LINKFLOW P3000 ボディカメラ](products/p3000.md)
-- [LINKFLOW P3000A ボディカメラ](products/p3000a.md)
-- [LINKFLOW P3000D 専用クレードル](products/p3000d.md)
-- [LINKFLOW P1000 5G 遠隔映像共有カメラ](products/p1000-5g.md)
+- [LINK FLOW 業務用ボディカメラ](products/linkflow.md)
+- [LINK FLOW P3000 ボディカメラ](products/p3000.md)
+- [LINK FLOW P3000A ボディカメラ](products/p3000a.md)
+- [LINK FLOW P3000D 専用クレードル](products/p3000d.md)
+- [LINK FLOW P1000 5G 遠隔映像共有カメラ](products/p1000-5g.md)
 
 ## 表面保護フィルム
 

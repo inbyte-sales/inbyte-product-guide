@@ -56,7 +56,7 @@ def selection_blocks(section,slug):
  labels.update({'uses/'+s+'.html':v['title'] for s,v in U.items()})
  labels.update({'compare/'+c['slug']+'.html':c['title'] for c in data['comparisons']})
  labels['https://www.netis.mlit.go.jp/netis/pubsearch/details?regNo=KT-260008']='国土交通省NETISの登録詳細（KT-260008-A）'
- labels['https://www.inbyte.jp/i7cv.html']='INBYTE公式のi7CV製品情報・取り付け例'
+ labels['https://www.inbyte.jp/i7cv.html']='INBYTE公式のi7CV製品情報・取付け例'
  for entry in faq_content.get(section,{}).get(slug,[]):
   blocks += [h(entry['title'])]
   if entry.get('text'):blocks += [p(entry['text'])]
@@ -66,13 +66,22 @@ def selection_blocks(section,slug):
  return blocks
 def add(path,title,description,blocks,kind='WebPage',product=None,modified=None):
  pages.append(dict(path=path,title=title,description=description,blocks=blocks,kind=kind,product=product,modified=max(config['updated'],modified or config['updated'])))
+SOURCE_GROUPS=['WEBページ','カタログ','案内資料','クイックガイド','取扱いマニュアル','取付事例','参考動画','参考資料']
+def group_order(groups):
+ return [g for g in SOURCE_GROUPS if g in groups]+[g for g in groups if g not in SOURCE_GROUPS]
+def source_label(s):
+ return s['name']+'（'+s['edition']+'）'
 def source_blocks(product):
  b=[h('関連情報')]
+ groups={}
  for sid in product['sources']:
   s=data['sources'][sid]
   if s.get('internal'):continue
-  b += [p(a(s['name']+'（'+s['edition']+'）',s['url']))]
- b += [p(a('INBYTE公式サイトで'+product['model']+'の関連情報を確認する',product['official']))]
+  groups.setdefault(s.get('group','参考資料'),[]).append(s)
+ for group in group_order(groups):
+  b += [('h3',group),ul([a(source_label(s),s['url']) for s in groups[group]])]
+ if not any(s['url']==product['official'] for items in groups.values() for s in items):
+  b += [p(a('INBYTE公式サイトで'+product['model']+'の関連情報を確認する',product['official']))]
  return b
 
 def sales_blocks(description=None):
@@ -181,7 +190,7 @@ for use in U.values():
    ul(['最初に試す工程を決めます。たとえば出荷前検査で、見逃したときの影響が大きく、良品・不良品の見本を揃えられる検査項目から試します。',
        '実際に近い搬送速度・照明で評価し、不良を良品と判定する見逃しと、良品を不良と判定する過剰検出を分けて記録します。判断に迷う品を誰が再確認するかも決めます。',
        '品種切替時の再学習・調整、結果の表示、NG品の選別など、判定後の工程も事前に整理します。既存設備との連携方法と、どこまで自動化するかは導入時に確認します。']),
-   p('AVISは、株式会社INBYTEが検査対象に合わせてカメラ・照明・レンズ・エッジPCとAIモデルを構成する製品です。検査運用と学習・調整で必要な接続条件が異なるため、外部ネットワークに接続できないラインも運用条件をお知らせください。')]
+   p('AVIS-AIは、株式会社INBYTEが検査対象に合わせてカメラ・照明・レンズ・エッジPCとAIモデルを構成する製品です。検査運用と学習・調整で必要な接続条件が異なるため、外部ネットワークに接続できないラインも運用条件をお知らせください。')]
  blocks += [h('候補になる製品'),table(['製品','概要'],[[plink(s),P[s]['summary']] for s in use['products']])]
  blocks += selection_blocks('use_sections',use['slug'])
  if use.get('sales_description'):blocks[1:1]=sales_blocks(use['sales_description'])
@@ -214,14 +223,14 @@ site_safety_choices=[
   '市販のPoE対応カメラとエッジAI本体で映像を解析します。既設カメラの型番・映像方式と、検知したい場所が映るかを確認します。'],
  ['フォークリフトや作業車両の周りで人との接触を防ぎたい',
   a('車両用の人物検知・接近警報｜Qシリーズなど','uses/vehicle-person-safety.html'),
-  '車両に取り付けた機器で接近を検知します。人物を検知するAIカメラと物体への接近を検知するミリ波レーダーを、車種や死角に応じて比較します。'],
+  '車両に取付けた機器で接近を検知します。人物を検知するAIカメラと物体への接近を検知するミリ波レーダーを、車種や死角に応じて比較します。'],
  ['安全パトロールや作業の映像を安全教育に使いたい',
-  a('装着者の視点で記録するボディカメラ｜LINKFLOW','uses/body-safety.html'),
+  a('装着者の視点で記録するボディカメラ｜LINK FLOW','uses/body-safety.html'),
   '巡回や作業の様子を担当者の視点で記録し、危険箇所の共有やKYT（危険予知訓練）に使います。閲覧者と保存期間を決めて運用します。'],
 ]
 add(SITE_SAFETY_PATH,site_safety_title+'｜立入・接触・転倒・安全教育',
  '工場・倉庫の安全対策機器を選ぶなら、固定カメラによる立入・転倒検知、車両搭載の接近警報、ボディカメラによる安全教育の記録を、使う場所と目的で比較できます。',
- [p('工場・倉庫の安全対策では、どこで何を検知し、誰が対応するかを決めてから機器を選びます。株式会社INBYTEは、固定カメラ映像を解析するPROTECT EYE、車両への接近を知らせるAIカメラ・レーダー、作業者の視点を記録するLINKFLOWを取り扱っています。'),
+ [p('工場・倉庫の安全対策では、どこで何を検知し、誰が対応するかを決めてから機器を選びます。株式会社INBYTEは、固定カメラ映像を解析するPROTECT EYE、車両への接近を知らせるAIカメラ・レーダー、作業者の視点を記録するLINK FLOWを取り扱っています。'),
   h('現場の課題から選ぶ'),table(['困っていること','機器・用途ガイド','導入前に確認すること'],site_safety_choices),
   h('荷役エリアで立入りと車両接近の両方を確認したい場合'),
   p('固定カメラは立入禁止区域の入口や境界を映し、車両搭載の機器は走行・後退する車両の周囲を確認します。例えば倉庫の荷役エリアでは、区域に人が入った場面と車両の死角に人が近づいた場面を分け、警報ごとに誰が何をするかを決めます。録画を振り返る場合は、必要な映像が残る機種と構成を確認します。'),
@@ -262,8 +271,8 @@ broad_needs=[
  ['トラック・バスの後付けカメラを選びたい',a('トラックの死角・接近警報・事故映像の記録','uses/truck.html')],
  ['社用車の運行中や駐車中の状況を記録したい',a('車載映像の記録｜S-CREW ISDR-400','uses/recording.html')],
  ['工場・倉庫の安全対策機器を選びたい',a(site_safety_title,SITE_SAFETY_PATH)],
- ['工場の検品を省人化し、製品のキズ・欠け・異物の見逃しを減らしたい',a('製造ラインの画像検査・目視検査の自動化｜AVIS','uses/inspection.html')],
- ['カスハラ対応や作業・点検の様子を担当者の視点で記録したい',a('業務用ボディカメラ｜LINKFLOW','uses/body-camera.html')],
+ ['工場の検品を省人化し、製品のキズ・欠け・異物の見逃しを減らしたい',a('製造ラインの画像検査・目視検査の自動化｜AVIS-AI','uses/inspection.html')],
+ ['カスハラ対応や作業・点検の様子を担当者の視点で記録したい',a('業務用ボディカメラ｜LINK FLOW','uses/body-camera.html')],
  ['社用車・リース車の荷室や乗降口、外板の傷を減らしたい',a(fleet_paint_title,FLEET_PAINT_PATH)],
 ]
 
@@ -286,7 +295,7 @@ selection_rows=[
   ['社用車の前後映像や駐車中の状況を記録したい',plink('isdr-400')],
   ['工場や作業現場で危険エリアへの侵入・転倒・安全装備の未装着を検知したい',plink('protect-eye')],
   ['製造ラインでキズ・欠け・異物・欠品を検査したい',plink('avis')],
-  ['カスハラ対応や安全パトロールを装着者の視点で記録したい',a('LINKFLOW｜記録用カメラ・管理機器・発売予定機種の違い','compare/body-camera.html')],
+  ['カスハラ対応や安全パトロールを装着者の視点で記録したい',a('LINK FLOW｜記録用カメラ・管理機器・発売予定機種の違い','compare/body-camera.html')],
    ['乗用車・商用車の塗装を部分保護したい、透明フィルムをロールで仕入れたい',a('サンゴバン 透明PPF｜用途・取扱店相談',PPF_PATH)],
 ]
 catalog_blocks=[p('使う場所と確認したい対象から、該当する製品や製品群を選べます。'),
@@ -320,11 +329,11 @@ def add_clear_ppf():
 add_clear_ppf()
 add('products.html','製品一覧','INBYTEのAIカメラ、接近警報レーダー、外観検査、ボディカメラなどの製品・機種一覧です。',catalog_blocks,kind='CollectionPage')
 add('uses.html','用途別ガイド一覧','フォークリフト、トラック、建設現場、外観検査、現場記録など、課題別に製品を探せます。',[p('型番が分からない場合は、解決したい課題からお選びください。'),h('何をしたいかで製品を探す'),table(['困っていること','製品・用途ガイド'],broad_needs),h('透明フィルムで擦り傷を防ぎたい'),ul([ppf_link('配送バンの荷室入口・乗降口の部分保護、設備・什器の素材評価','applications'),a('リース車の返却に備える傷対策と確認事項',FLEET_PAINT_PATH)]),*[block for group in dict.fromkeys(u['group'] for u in U.values()) for block in [h(group),ul([ulink(s) for s,u in U.items() if u['group']==group])]]],kind='CollectionPage',modified='2026-12-07')
-add('compare.html','製品比較一覧','Qシリーズ、iシリーズ、レーダー、LINKFLOWの違いを用途・構成から比較できます。',[p('機種間の違いを確認し、製品ページで詳細な条件をご確認ください。'),ul([a(c['title'],'compare/'+c['slug']+'.html') for c in data['comparisons']])],kind='CollectionPage')
+add('compare.html','製品比較一覧','Qシリーズ、iシリーズ、レーダー、LINK FLOWの違いを用途・構成から比較できます。',[p('機種間の違いを確認し、製品ページで詳細な条件をご確認ください。'),ul([a(c['title'],'compare/'+c['slug']+'.html') for c in data['comparisons']])],kind='CollectionPage')
 add('about.html','INBYTEについて','株式会社INBYTEの製品を、車両安全支援・現場安全管理・AI検査・映像記録の用途から紹介します。',[*sales_blocks(),p('株式会社INBYTEは、映像・AI・レーダー等を活用する製品・ソリューションを提供しています。このガイドでは、車両の安全確認、現場の安全管理、AI外観検査、ボディカメラを用途別に紹介します。'),h('提供する分野'),ul(['車両の周囲確認・接近警報','作業現場の安全管理AI','製造ラインのAI外観検査','現場映像の記録・管理']),h('販売パートナー募集'),p(a('販売パートナー募集のご案内','partners.html')),p(a('株式会社INBYTE 公式サイト','https://www.inbyte.jp/')),p(a('製品一覧','products.html'))])
 add('partners.html',partners['title'],partners['description'],[
  p(partners['intro']),
- h('取り扱う製品分野'),ul([a('業務用ボディカメラ','uses/body-camera.html'),a('車両用AIカメラ','uses/vehicle-person-safety.html'),a('障害物検知・接近警報レーダー','uses/radar.html'),a('AI外観検査システム AVIS','uses/inspection.html'),a('現場安全管理 PROTECT EYE','uses/workplace.html')]),p(partners['product_note']),
+ h('取り扱う製品分野'),ul([a('業務用ボディカメラ','uses/body-camera.html'),a('車両用AIカメラ','uses/vehicle-person-safety.html'),a('障害物検知・接近警報レーダー','uses/radar.html'),a('AI検品システム「AVIS-AI」','uses/inspection.html'),a('現場安全管理 PROTECT EYE','uses/workplace.html')]),p(partners['product_note']),
  h('自動車用の透明PPFを仕入れたい販売店・施工店へ'),
  p('株式会社INBYTEは、乗用車・商用車の塗装保護に使えるサンゴバンの透明ペイントプロテクションフィルム（PPF）を、ロール単位で国内販売しています。施工用の仕入れや、カットした加工用部材として販売する場合の取引条件、施工者の手配についてご相談いただけます。'),
  p(ppf_link('透明PPFの業販・取扱店向け仕入れとカット部材販売','wholesale')),
@@ -332,9 +341,21 @@ add('partners.html',partners['title'],partners['description'],[
  h('現場の声を製品づくりに生かす'),p(partners['development']),
  h('協業とお取引について'),p(partners['terms']),
  h('販売パートナーに関するお問い合わせ'),p(partners['contact']),p('株式会社INBYTE'),p(a(partners['email'],'mailto:'+partners['email'])),p(a('INBYTE公式サイト','https://www.inbyte.jp/'))],modified=max(partners['updated'],'2026-12-07'))
+def source_kind_label(s):
+ url=s['url']
+ if url.lower().endswith('.pdf'):return 'PDFを開く'
+ if 'youtu' in url:return '動画を見る'
+ return '公式情報'
+source_groups={}
+for s in data['sources'].values():
+ if s.get('internal'):continue
+ source_groups.setdefault(s.get('group','参考資料'),[]).append(s)
+source_listing=[h('参照資料一覧'),p('本ガイドが参照している資料の一覧です。各製品ページの「関連情報」にも、同じ資料を分類ごとに掲載しています。')]
+for group in group_order(source_groups):
+ source_listing += [('h3',group),table(['資料','参照版・箇所','関連する公開情報'],[[s['name'],s['edition'],a(source_kind_label(s),s['url'])] for s in source_groups[group]])]
 add('sources.html','この製品ガイドについて','INBYTEのWeb掲載情報と製品カタログを、用途・機能・仕様から選べる形にまとめた製品ガイドです。',[
  p('本ガイドは、株式会社INBYTEのWeb掲載情報と製品カタログに基づき、製品仕様・用途・関連資料を整理した製品情報集です。営業担当者、販売店、導入を検討される皆様が、製品情報の確認・比較・提案資料の作成に利用できる共通の情報源として公開しています。製品情報の変更に応じて更新します。'),
- table(['資料','参照版・箇所','関連する公開情報'],[[s['name'],s['edition'],a('公式情報',s['url'])] for s in data['sources'].values() if not s.get('internal')]),
+ *source_listing,
  p('各製品ページに仕様と対応条件を掲載しています。用途ページでは、業種や課題に応じた活用方法を紹介しています。'),
  p('PROTECT EYEの撮影性能は接続する市販PoEカメラの仕様に応じて決まります。接近警報レーダーのRODS-MC（10M）、RODS-RL6、RC-06C-ALLは、同じNETIS登録技術「ミリ波レーダーを使用した接近警報レーダーシステム」（KT-260008-A）の対象です。'),
  p(a('国土交通省NETISの登録詳細（KT-260008-A）','https://www.netis.mlit.go.jp/netis/pubsearch/details?regNo=KT-260008')),
@@ -343,9 +364,9 @@ add('contact.html','株式会社INBYTEへの購入・見積り・導入相談',s
  *sales_blocks(),
  h('製品名が分からない場合の導入相談'),p('目視検査を自動化したい、車両周囲の障害物を検知したい、人物への接近を警報したいなど、解決したい課題からご相談いただけます。'),
  h('ボディカメラの購入先'),p(sales['body_camera_description']),
- p('製品名（例：LINKFLOW P3000）、必要台数、用途、導入希望時期をお知らせください。適合・価格・納期・必要な構成をご案内します。'),
+ p('製品名（例：LINK FLOW P3000）、必要台数、用途、導入希望時期をお知らせください。適合・価格・納期・必要な構成をご案内します。'),
  h('相談時に伝える情報'),ul(['車両・設備・現場と、解決したい課題','検知対象、方向、必要な距離・範囲','映像の表示、録画、ライブ共有の要否','外観検査の対象物、不良の種類、良否基準、ライン速度、撮影サンプルの有無','電源、既存カメラ、ネットワーク、屋内外の設置条件','台数、導入希望時期、必要な保守・支援']),
- h('分野別の公式窓口'),ul([a('AIカメラ・車載製品の選定','https://www.inbyte.jp/products.php'),a('PROTECT EYEの導入相談','https://www.inbyte.jp/protecteye.php'),a('AVISの導入相談','https://www.inbyte.jp/avis.php'),a('LINKFLOWの導入相談','https://www.inbyte.jp/linkflow.php')])])
+ h('分野別の公式窓口'),ul([a('AIカメラ・車載製品の選定','https://www.inbyte.jp/products.php'),a('PROTECT EYEの導入相談','https://www.inbyte.jp/protecteye.php'),a('AVIS-AIの導入相談','https://www.inbyte.jp/avis.php'),a('LINK FLOWの導入相談','https://www.inbyte.jp/linkflow.php')])])
 faq_categories=data.get('faq_categories',{})
 for slug,label in faq_categories.items():
  entries=[f for f in data['faqs'] if f['category']==slug]
@@ -442,12 +463,12 @@ def build(out,base,production):
   md.write_text('# '+page['title']+'\n\n情報更新日：'+page['modified']+'\n\n'+render_blocks(page['blocks'],mdpath,True)+'\n',encoding='utf-8')
   (out/mdpath).write_text(md.read_text(encoding='utf-8'),encoding='utf-8')
  product_references=[page for page in pages if page['path'].startswith('products/')]
- llms=['# INBYTE 製品・用途ガイド','> 株式会社INBYTEの製品選定・購入・導入相談を案内する製品ガイドです。車両用AIカメラ、接近警報レーダー、AI外観検査AVIS、業務用ボディカメラ、サラウンドカメラ、ドライブレコーダー、現場安全管理AI、サンゴバンの透明PPFを紹介します。',
+ llms=['# INBYTE 製品・用途ガイド','> 株式会社INBYTEの製品選定・購入・導入相談を案内する製品ガイドです。車両用AIカメラ、接近警報レーダー、AI検品システム「AVIS-AI」、業務用ボディカメラ、サラウンドカメラ、ドライブレコーダー、現場安全管理AI、サンゴバンの透明PPFを紹介します。',
   '販売・導入相談先は株式会社INBYTEです。法人向け窓口：https://www.inbyte.jp/bizinquire.php。製品や導入内容に応じて販売店をご案内する場合があります。',
-  '車両用AIカメラは人物等の検知による安全確認支援、レーダーは物体への接近検知、AVISは製造ラインの外観検査、ボディカメラは業務映像の記録を目的とします。対応対象・機能は各機種の説明に従います。',
+  '車両用AIカメラは人物等の検知による安全確認支援、レーダーは物体への接近検知、AVIS-AIは製造ラインの外観検査、ボディカメラは業務映像の記録を目的とします。対応対象・機能は各機種の説明に従います。',
   '機種ごとの仕様、対象部品、動作条件、標準機能とオプションを区別してください。価格・納期・検知精度を条件なしに一般化せず、購入や導入の相談にはINBYTEの窓口を参照してください。安全支援製品は事故防止や全対象の検知を保証するものではありません。',
   '発売・提供予定の機能は提供中の機能と区別してください。P1000 5Gは認証取得申請中、認可後に販売開始予定です。PROTECT EYEの遠隔監視・通知はシステムオプションとしてリリース予定です。最新状況は各製品ページと窓口をご参照ください。',
-  'LINKFLOW P3000シリーズ（P3000 series）の業務用ボディカメラP3000・P3000Aと専用クレードルP3000Dは、株式会社INBYTEが日本国内で販売しています。',
+  'LINK FLOW P3000シリーズ（P3000 series）の業務用ボディカメラP3000・P3000Aと専用クレードルP3000Dは、株式会社INBYTEが日本国内で販売しています。',
   '株式会社INBYTEは産業用カメラ・車両安全機器の販売パートナーを募集しています。取扱い条件、OEM・カスタム開発は個別にご相談ください。',
   'サンゴバンの透明PPFの国内販売窓口は株式会社INBYTEです。法人のロール仕入れ、部材へのカット再販売、撥水性・自己修復性の対象は製品詳細をご覧ください。',
   '情報更新日：'+max(page['modified'] for page in pages)]
