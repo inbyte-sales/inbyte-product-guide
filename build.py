@@ -386,6 +386,16 @@ add('sitemap.html','サイト内ページ一覧','製品情報、用途別ガイ
 def relative(href,path):
  if urlparse(href).scheme or href.startswith('#'):return href
  return posixpath.relpath(href,posixpath.dirname(path) or '.')
+def seo_meta_description(text,limit=120):
+ text=(text or '').strip()
+ if len(text)<=limit:return text
+ parts=re.findall(r'[^。]*。|[^。]+$',text)
+ out=''
+ for part in parts:
+  if len(out)+len(part)>limit:break
+  out+=part
+ if not out:out=text[:limit-1].rstrip('、。 ')+'…'
+ return out.strip()
 def html_inline(value,path):
  if isinstance(value,dict):return '<a href="'+escape(relative(value['href'],path),quote=True)+'">'+escape(value['text'])+'</a>'
  return escape(str(value))
@@ -440,6 +450,8 @@ def build(out,base,production):
    if path==PPF_PATH:
     web['about']={'@type':'Thing','name':'サンゴバン 透明PPF','alternateName':'透明ペイントプロテクションフィルム','description':page['description']}
    graph += [org,web,{'@type':'BreadcrumbList','itemListElement':[{'@type':'ListItem','position':i+1,'name':t,'item':urljoin(base,href)} for i,(t,href) in enumerate(crumb)]}]
+   if path=='index.html':
+    graph.append({'@type':'WebSite','@id':base+'#website','url':base,'name':'INBYTE 製品・用途ガイド','inLanguage':'ja','publisher':{'@id':org['@id']}})
    if page['product']:
     prod=page['product']
     product_node={'@type':'Product','@id':canonical+'#product','name':prod['name'],'alternateName':prod['model'],'description':prod['summary'],'url':canonical,'category':prod['category']}
@@ -449,11 +461,12 @@ def build(out,base,production):
     graph.append(product_node)
   schema='<script type="application/ld+json">'+json.dumps({'@context':'https://schema.org','@graph':graph},ensure_ascii=False).replace('<','\\u003c')+'</script>' if graph else ''
   title=page['title']+(' | INBYTE' if path!='index.html' and not page['title'].endswith('INBYTE') else '')
-  meta=f'<meta name="description" content="{escape(page["description"],quote=True)}"><meta name="robots" content="index,follow,max-image-preview:large">'
+  meta_desc=seo_meta_description(page['description'])
+  meta=f'<meta name="description" content="{escape(meta_desc,quote=True)}"><meta name="robots" content="index,follow,max-image-preview:large">'
   meta+=f'<link rel="alternate" type="text/markdown" href="{relative(path.removesuffix(".html")+".md",path)}"><link rel="describedby" href="{relative("llms.txt",path)}">'
   if path=='index.html':meta+='<meta name="msvalidate.01" content="7FB0B56E8C5F80ECDBC38B41959C794C">'
   if canonical:meta+=f'<link rel="canonical" href="{escape(canonical,quote=True)}"><meta property="og:url" content="{escape(canonical,quote=True)}">'
-  meta+=f'<meta property="og:title" content="{escape(title,quote=True)}"><meta property="og:description" content="{escape(page["description"],quote=True)}"><meta property="og:type" content="website"><meta property="og:locale" content="ja_JP">'
+  meta+=f'<meta property="og:title" content="{escape(title,quote=True)}"><meta property="og:description" content="{escape(meta_desc,quote=True)}"><meta property="og:type" content="website"><meta property="og:locale" content="ja_JP"><meta property="og:site_name" content="INBYTE 製品・用途ガイド">'
   nav=''.join('<a href="'+relative(href,path)+'">'+t+'</a>' for t,href in [('用途から選ぶ','uses.html'),('製品一覧','products.html'),('製品比較','compare.html'),('導入相談','contact.html'),('よくある質問','faq.html')])
   crumbs=' / '.join('<a href="'+relative(href,path)+'">'+escape(t)+'</a>' if href!=path else escape(t) for t,href in crumb)
   body=render_blocks(page['blocks'],path)
