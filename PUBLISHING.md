@@ -3,7 +3,7 @@
 ## このパッケージ
 
 - `README.md`：GitHubリポジトリでの入口。
-- `content/`：全54ページのMarkdown。GitHub上で閲覧可能。
+- `content/`：全69ページのMarkdown。GitHub上で閲覧可能。
 - `data/catalog.json`：全掲載情報の編集元。
 - `build.py`：Python標準ライブラリだけでHTML・Markdownを生成し、リンク等を検証。
 - `_site/`：生成済みの静的HTMLプレビュー。公開前に実URLで再生成する。
@@ -34,6 +34,7 @@ GitHub Pages公開時は`actions/configure-pages`の`base_url`を環境変数と
 - 各ページの自己参照canonical。
 - 公開先の絶対URLを使うXMLサイトマップ。
 - Organization、WebPage／CollectionPage、BreadcrumbList、製品ページのProduct情報。
+- `llms.txt`（LLM向けの案内・索引）、`llms-full.txt`（全69ページの本文をまとめたテキスト）、各ページのMarkdownミラー。
 - `robots.txt`のSitemap案内。
 
 `--production`は実URLがない場合にエラーで停止します。プレースホルダーURLのまま公開する設定にはしていません。
@@ -80,7 +81,10 @@ P1000 5Gの発売状況、SVI-8004の垂直画角、性能評価の条件、価�
 - 一覧、関連製品、用途、パンくず、HTMLサイトマップで相互に接続。
 - ページURLはASCIIの固定パス。検索条件やハッシュで本文を切り替えない。
 - XMLサイトマップに公開ページだけを列挙し、正規URLと一致させる。
-- 構造化データは表示内容に対応する名称・概要等だけを使用。架空の評価、在庫、価格、レビューは付けない。
+- 構造化データは表示内容に対応する名称・概要・仕様だけを使用。製品ページはProductとadditionalProperty（仕様表）を含む。架空の評価、在庫、価格、レビューは付けない。
+- `llms.txt`はllms.txt仕様v2.1の構成（H1・要約・Base URL・Markdownへのリンク）にし、主要10問の短答を抜粋。全ページのMarkdownミラーと`llms-full.txt`へ案内する。
+- `llms.txt`のリンク先はMarkdownミラーを優先し、閲覧用のHTMLは`[HTML]`として併記する。`llms-full.txt`は全69ページの本文を絶対URLのリンク付きで1ファイルにまとめる。
+- `robots.txt`は主要なAI検索・回答クローラー（OAI-SearchBot、Claude-SearchBot、PerplexityBot等）を含む全クローラーを許可する。ただしGitHub Pagesのプロジェクトサイトではホストのルート`robots.txt`が優先されるため、このファイルはAIクローラーへの許可証にはならない。ルートを管理できない場合はSearch Console等でサイトマップを送信する。
 - モバイル対応、軽量CSS、見出しと通常のHTML表、スキップリンク。
 - 404ページはnoindex。正規の製品・用途ページはindex,follow。
 

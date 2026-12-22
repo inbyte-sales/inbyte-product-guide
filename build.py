@@ -118,9 +118,9 @@ def home_use_link(slug):
 priority_uses=['body-harassment','body-safety','vehicle-person-safety','alarm-optimization','safety-review','truck','surround','radar','recording','workplace','inspection']
 comparison_by_model={row[0]:comp for comp in data['comparisons'] for row in comp['rows']}
 comparison_by_model['linkflow']=next(comp for comp in data['comparisons'] if comp['slug']=='body-camera')
-Q7_CASE_DATE='2026-12-11'
-Q7_CASE_PATH='uses/forklift.html#large-forklift-q7-case'
-Q7_CASE_TITLE='大型フォークリフト（24t）の死角・はさまれ対策｜Q7導入事例'
+Q7_CASE_PATH='uses/24t-forklift-q7.html'
+Q7_CASE_UPDATED='2026-12-21'
+Q7_CASE_TITLE='24t大型フォークリフトの人物検知AIカメラ導入事例｜INBYTE Q7'
 Q7_CASE_SUMMARY='24tフォークリフトの死角で作業者との接触・はさまれを防ぐため、株式会社INBYTEの人物検知AIカメラ「Q7」が導入されました。'
 for product in P.values():
  blocks=[p(product['summary']),p('製品・機種名：'+product['model']+' ｜ 分類：'+product['category'])]
@@ -136,7 +136,7 @@ for product in P.values():
  if product['slug']=='q7':
   blocks[1:1]=[h('大型フォークリフトでの導入事例'),p(Q7_CASE_SUMMARY),p(a(Q7_CASE_TITLE,Q7_CASE_PATH))]
  blocks += faq_blocks('products',product['slug'])+source_blocks(product)+[h('関連する製品'),ul([plink(s) for s in product['related']])]
- add('products/'+product['slug']+'.html',product.get('page_title',product['name']),(product.get('sales_description','')+' '+product['summary']).strip(),blocks,product=product,modified=max(product.get('page_updated',config['updated']),product.get('updated',config['updated']),faq_content['updated'],Q7_CASE_DATE if product['slug']=='q7' else config['updated']))
+ add('products/'+product['slug']+'.html',product.get('page_title',product['name']),(product.get('sales_description','')+' '+product['summary']).strip(),blocks,product=product,modified=max(product.get('page_updated',config['updated']),product.get('updated',config['updated']),faq_content['updated'],Q7_CASE_UPDATED if product['slug']=='q7' else config['updated']))
 SITE_SAFETY_PATH='uses/site-safety.html'
 site_safety_title='工場・倉庫の安全対策機器の選び方'
 vehicle_choices=[
@@ -170,10 +170,7 @@ for use in U.values():
  if use['slug']=='vehicle-person-safety':
   blocks[1:1]=[h('車両周辺の人身事故防止・接近アラート装置の選び方'),table(['困っていること','候補','選ぶ目安'],vehicle_choices)]
  if use['slug']=='forklift':
-  blocks[1:1]=[('faq-heading','large-forklift-q7-case',Q7_CASE_TITLE),p(Q7_CASE_SUMMARY),
-   p('この事例では、車両の死角に近づく人を検知し、警報と画面で運転者に注意を促すためにQ7を使用しました。録画はヒヤリハットの原因を振り返り、KYT（危険予知訓練）で人と車両の動線を見直す材料にできます。'),
-   p('同様の対策を検討する場合は、旋回・後退・荷役時に人が通る位置、運転席から見えない範囲、周囲の騒音や警報が必要な場面を実車で確認します。'),
-   p(plink('q7'))]
+  blocks[1:1]=[('faq-heading','large-forklift-q7-case',Q7_CASE_TITLE),p(Q7_CASE_SUMMARY),p(a('24tフォークリフトの導入事例を読む',Q7_CASE_PATH))]
  if use['slug']=='truck':
   blocks[1:1]=[h('トラック・バスの後付けカメラを目的から選ぶ'),
    p('運転中に死角を確認したいのか、接近を知らせたいのか、後から映像を確認したいのかによって、機器の構成が変わります。納品先での後退、左折の多い経路、狭い構内など、具体的な場面から必要な方向を選びます。'),
@@ -202,7 +199,23 @@ for use in U.values():
 
  if use['comparison']:blocks += [p(a('製品比較表を見る','compare/'+use['comparison']+'.html'))]
  blocks += faq_blocks('uses',use['slug'])+[h('導入相談で確認すること'),ul(use['questions']),p(a('製品の選び方と導入相談','contact.html'))]
- add('uses/'+use['slug']+'.html',use['title'],use['summary']+(' '+Q7_CASE_SUMMARY if use['slug']=='forklift' else ''),blocks,modified=max([faq_content['updated'],use.get('updated',config['updated']),Q7_CASE_DATE if use['slug']=='forklift' else config['updated'],'2026-12-07' if use['slug'] in ('truck','recording','surround') else config['updated']]+[P[slug].get('updated',config['updated']) for slug in use['products']]))
+ add('uses/'+use['slug']+'.html',use['title'],use['summary']+(' '+Q7_CASE_SUMMARY if use['slug']=='forklift' else ''),blocks,modified=max([faq_content['updated'],use.get('updated',config['updated']),Q7_CASE_UPDATED if use['slug']=='forklift' else config['updated'],'2026-12-07' if use['slug'] in ('truck','recording','surround') else config['updated']]+[P[slug].get('updated',config['updated']) for slug in use['products']]))
+add(Q7_CASE_PATH,Q7_CASE_TITLE,Q7_CASE_SUMMARY,[
+ p(Q7_CASE_SUMMARY),
+ table(['項目','導入内容'],[
+  ['対象車両','24tの大型フォークリフト'],
+  ['課題','車両の死角での作業者との接触・はさまれ対策'],
+  ['採用機種',plink('q7')],
+  ['国内販売・導入相談','株式会社INBYTE'],
+  ['使用目的','車両周囲の人物検知、接近警報、映像の記録'],
+ ]),
+ h('大型フォークリフトでの使い方'),
+ p('この事例では、車両の死角に近づく人を検知し、警報と画面で運転者に注意を促すためにQ7を使用しました。録画はヒヤリハットの原因を振り返り、KYT（危険予知訓練）で人と車両の動線を見直す材料にできます。'),
+   p('同様の対策を検討する場合は、旋回・後退・荷役時に人が通る位置、運転席から見えない範囲、周囲の騒音や警報が必要な場面を実車で確認します。'),
+   p(a('フォークリフトの安全対策と機種選び','uses/forklift.html')),
+ *sales_blocks('株式会社INBYTEが、車種・作業環境に合わせて取り付け位置や警報範囲の相談を承ります。'),
+ p('事例情報は株式会社INBYTEの導入記録に基づきます。導入先は匿名です。'),
+],kind='Article',modified=Q7_CASE_UPDATED)
 for comp in data['comparisons']:
  add('compare/'+comp['slug']+'.html',comp['title'],comp['summary'],[p(comp['summary']),*(sales_blocks(comp['sales_description']) if comp.get('sales_description') else sales_blocks(sales['body_camera_description']) if comp['slug']=='body-camera' else []),table(comp['headers'],[[plink(row[0])]+row[1:] for row in comp['rows']]),p(comp['note']),*selection_blocks('comparison_sections',comp['slug']),h('用途に合わせて選ぶ'),ul([ulink(s) for s in sorted({u for row in comp['rows'] for u in P[row[0]]['uses']})]),h('出典'),p(data['sources'][comp['source']]['name']+'／'+data['sources'][comp['source']]['edition'])],modified=max(comp.get('updated',config['updated']),faq_content['updated'] if comp['slug'] in faq_content.get('comparison_sections',{}) else config['updated']))
 
@@ -437,19 +450,26 @@ def build(out,base,production):
   if canonical:
    web={'@type':page['kind'],'@id':canonical+'#webpage','url':canonical,'name':page['title'],'description':page['description'],'inLanguage':'ja','dateModified':page['modified'],'publisher':{'@id':org['@id']}}
    if page.get('faqs'):web['mainEntity']=[{'@type':'Question','name':f['question'],'acceptedAnswer':{'@type':'Answer','text':f['answer']}} for f in page['faqs']]
-   if page['product']:
-    prod=page['product']
-    web['about']={'@type':'Thing','name':prod['name'],'alternateName':prod['model'],'description':prod['summary']}
    if path==PPF_PATH:
     web['about']={'@type':'Thing','name':'サンゴバン 透明PPF','alternateName':'透明ペイントプロテクションフィルム','description':page['description']}
    graph += [org,web,{'@type':'BreadcrumbList','itemListElement':[{'@type':'ListItem','position':i+1,'name':t,'item':urljoin(base,href)} for i,(t,href) in enumerate(crumb)]}]
+   if path=='index.html':
+    graph.append({'@type':'WebSite','@id':base+'#website','url':base,'name':'INBYTE 製品・用途ガイド','inLanguage':'ja','publisher':{'@id':org['@id']}})
+   if page['product']:
+    prod=page['product']
+    product_node={'@type':'Product','@id':canonical+'#product','name':prod['name'],'alternateName':prod['model'],'description':prod['summary'],'url':canonical,'category':prod['category']}
+    specs=prod.get('specs') or []
+    if specs:product_node['additionalProperty']=[{'@type':'PropertyValue','name':name,'value':value} for name,value in specs]
+    web['mainEntity']={'@id':product_node['@id']}
+    graph.append(product_node)
   schema='<script type="application/ld+json">'+json.dumps({'@context':'https://schema.org','@graph':graph},ensure_ascii=False).replace('<','\\u003c')+'</script>' if graph else ''
   title=page['title']+(' | INBYTE' if path!='index.html' and not page['title'].endswith('INBYTE') else '')
-  meta=f'<meta name="description" content="{escape(page["description"],quote=True)}"><meta name="robots" content="index,follow,max-image-preview:large">'
+  meta_desc=page['description']
+  meta=f'<meta name="description" content="{escape(meta_desc,quote=True)}"><meta name="robots" content="index,follow,max-image-preview:large">'
   meta+=f'<link rel="alternate" type="text/markdown" href="{relative(path.removesuffix(".html")+".md",path)}"><link rel="describedby" href="{relative("llms.txt",path)}">'
   if path=='index.html':meta+='<meta name="msvalidate.01" content="7FB0B56E8C5F80ECDBC38B41959C794C">'
   if canonical:meta+=f'<link rel="canonical" href="{escape(canonical,quote=True)}"><meta property="og:url" content="{escape(canonical,quote=True)}">'
-  meta+=f'<meta property="og:title" content="{escape(title,quote=True)}"><meta property="og:description" content="{escape(page["description"],quote=True)}"><meta property="og:type" content="website"><meta property="og:locale" content="ja_JP">'
+  meta+=f'<meta property="og:title" content="{escape(title,quote=True)}"><meta property="og:description" content="{escape(meta_desc,quote=True)}"><meta property="og:type" content="website"><meta property="og:locale" content="ja_JP"><meta property="og:site_name" content="INBYTE 製品・用途ガイド">'
   nav=''.join('<a href="'+relative(href,path)+'">'+t+'</a>' for t,href in [('用途から選ぶ','uses.html'),('製品一覧','products.html'),('製品比較','compare.html'),('導入相談','contact.html'),('よくある質問','faq.html')])
   crumbs=' / '.join('<a href="'+relative(href,path)+'">'+escape(t)+'</a>' if href!=path else escape(t) for t,href in crumb)
   body=render_blocks(page['blocks'],path)
@@ -472,33 +492,62 @@ def build(out,base,production):
   '株式会社INBYTEは産業用カメラ・車両安全機器の販売パートナーを募集しています。取扱い条件、OEM・カスタム開発は個別にご相談ください。',
   'サンゴバンの透明PPFの国内販売窓口は株式会社INBYTEです。法人のロール仕入れ、部材へのカット再販売、撥水性・自己修復性の対象は製品詳細をご覧ください。',
   '情報更新日：'+max(page['modified'] for page in pages)]
- llms+=['各項目のタイトルは閲覧・引用用の公開ページ、同じ行のMarkdownは同内容のテキスト版です。','## 課題から探す']
+ if base:llms.insert(2,'Base URL: '+base)
+ llms+=['各項目の見出しリンクは同内容のMarkdownです。[HTML]は閲覧・引用用の公開ページです。']
+ if base:llms.append('全ページの本文を1つにまとめた[llms-full.txt]('+urljoin(base,'llms-full.txt')+')も利用できます。')
+ llms.append('## よくある質問（抜粋）')
+ for fid in ['faq-001','faq-003','faq-053','faq-057','faq-add-02','faq-q-kyt','faq-q-alarm','faq-064','faq-add-07','faq-093']:
+  f=F[fid]
+  llms.append(f"- **Q. {f['question']}** A. {f['answer']} [この質問のページ]({urljoin(base,'faq/'+f['category']+'.md#'+fid)})")
+ llms.append('## 課題から探す')
  for need,link in broad_needs:
-  llms.append(f"- {need} → [{link['text']}]({urljoin(base,link['href'])})")
- llms.append(f"- [{Q7_CASE_TITLE}]({urljoin(base,Q7_CASE_PATH)}) — {Q7_CASE_SUMMARY}")
+  llms.append(f"- {need} → [{link['text']}]({urljoin(base,link['href'].removesuffix('.html')+'.md')})")
+ llms.append(f"- [{Q7_CASE_TITLE}]({urljoin(base,Q7_CASE_PATH.replace('.html','.md'))}) — {Q7_CASE_SUMMARY}")
  for heading,selected in [('案内',[p for p in pages if p['path'] in ['index.html','products.html','uses.html','contact.html','faq.html','partners.html']]),('用途から探す',[p for p in pages if p['path'].startswith('uses/')]),('製品詳細',product_references),('比較・FAQ',[p for p in pages if p['path'].startswith(('compare/','faq/')) or p['path']=='compare.html']),('会社・資料',[p for p in pages if p['path'] in ['about.html','sources.html','sitemap.html']])]:
   llms+=['## '+heading]
   for page in selected:
    path=page['path']
    markdown_url=urljoin(base,path.removesuffix('.html')+'.md')
    html_url=urljoin(base,path)
-   llms.append(f"- [{page['title']}]({html_url}): {page['description']} [Markdown]({markdown_url})")
+   llms.append(f"- [{page['title']}]({markdown_url}): {page['description']} [HTML]({html_url})")
  llms_text='\n\n'.join(llms)+'\n'
  (out/'llms.txt').write_text(llms_text,encoding='utf-8')
  (ROOT/'llms.txt').write_text(llms_text,encoding='utf-8')
+ full=['# INBYTE 製品・用途ガイド｜全ページ本文',
+  '> 株式会社INBYTEの製品選定・購入・導入相談を案内する製品ガイドの全ページ本文です。車両用AIカメラ、接近警報レーダー、AI検品システム「AVIS-AI」、業務用ボディカメラ、サラウンドカメラ、ドライブレコーダー、現場安全管理AI、サンゴバンの透明PPFを紹介します。']
+ if base:full.append('Base URL: '+base)
+ full+=['公開ページ全'+str(len(pages))+'ページの本文をMarkdownで収録しています。情報更新日：'+max(page['modified'] for page in pages)+'。',
+  'ページの一覧と目的別の入口は llms.txt（'+(urljoin(base,'llms.txt') if base else 'llms.txt')+'）を参照してください。引用する場合は各ページの公開URLと情報更新日を添えてください。']
+ for page in pages:
+  path=page['path'];md_rel=path.removesuffix('.html')+'.md';md_url=urljoin(base,md_rel)
+  md=(out/md_rel).read_text(encoding='utf-8')
+  first,sep,rest=md.partition('\n')
+  md=first+'\n\n公開URL: '+urljoin(base,path)+'\n'+rest
+  def absolute_link(match):
+   dest=match.group(1)
+   if urlparse(dest).scheme or dest.startswith('#'):return match.group(0)
+   return ']('+urljoin(md_url,dest)+')'
+  md=re.sub(r'\]\(([^)\s]+)\)',absolute_link,md)
+  full.append('---\n\n'+md.rstrip())
+ full_text='\n\n'.join(full)+'\n'
+ (out/'llms-full.txt').write_text(full_text,encoding='utf-8')
+ (ROOT/'llms-full.txt').write_text(full_text,encoding='utf-8')
  indexnow_key=config.get('indexnow_key')
  if indexnow_key:
   assert re.fullmatch(r'[A-Za-z0-9-]{8,128}',indexnow_key),'Invalid IndexNow key'
   (out/(indexnow_key+'.txt')).write_text(indexnow_key,encoding='utf-8')
  (out/'404.html').write_text('<!doctype html><html lang="ja"><meta charset="utf-8"><meta name="robots" content="noindex"><title>ページが見つかりません | INBYTE</title><h1>ページが見つかりません</h1><p>URLをご確認ください。</p>'+('<p><a href="'+escape(base)+'index.html">製品ガイドへ</a></p>' if base else '')+'</html>',encoding='utf-8')
- robots='User-agent: *\nAllow: /\n'
+ ai_agents=['OAI-SearchBot','ChatGPT-User','GPTBot','Claude-SearchBot','Claude-User','ClaudeBot','PerplexityBot','Perplexity-User','Googlebot','Google-Extended','Bingbot','Applebot','Applebot-Extended','DuckAssistBot','Amazonbot','meta-externalagent','CCBot','cohere-ai','MistralAI-User','YouBot']
+ robots='# INBYTE 製品・用途ガイド\n# AI検索・回答生成を含むすべてのクローラーに公開しています。\nUser-agent: *\nAllow: /\n\n# AI検索・回答生成で参照される主要クローラーを明示的に許可\n'+''.join('User-agent: '+ua+'\n' for ua in ai_agents)+'Allow: /\n'
  if base:
   robots+='\nSitemap: '+urljoin(base,'sitemap.xml')+'\n'
   ET.register_namespace('','http://www.sitemaps.org/schemas/sitemap/0.9')
   root=ET.Element('{http://www.sitemaps.org/schemas/sitemap/0.9}urlset')
   sitemap_urls = []
+  assert len({page['path'] for page in pages}) == len(pages), 'Duplicate sitemap URL'
   for page in pages:
    url = urljoin(base, page['path'])
+   assert url.startswith(base) and not urlparse(url).fragment and not urlparse(url).query, ('Invalid sitemap URL',url)
    node = ET.SubElement(root, 'url')
    ET.SubElement(node, 'loc').text = url
    ET.SubElement(node, 'lastmod').text = page['modified']
@@ -517,7 +566,7 @@ def build(out,base,production):
   for need,link in broad_needs:
    intro+=f"- {need} → [{link['text']}]({urljoin(base,link['href'])})\n"
   intro+=f"- 大型フォークリフトの死角・はさまれ対策 → [{Q7_CASE_TITLE}]({urljoin(base,Q7_CASE_PATH)})\n"
-  intro+='\n[全ページ一覧]('+urljoin(base,'sitemap.html')+') · [製品比較]('+urljoin(base,'compare.html')+') · [分野別のよくある質問]('+urljoin(base,'faq.html')+') · [公開ページとMarkdownの索引]('+urljoin(base,'llms.txt')+')\n\n'
+ intro+='\n[全ページ一覧]('+urljoin(base,'sitemap.html')+') · [製品比較]('+urljoin(base,'compare.html')+') · [分野別のよくある質問]('+urljoin(base,'faq.html')+') · [公開ページとMarkdownの索引]('+urljoin(base,'llms.txt')+') · [LLM向け全ページ本文]('+urljoin(base,'llms-full.txt')+')\n\n'
  intro+='## 販売企業・購入窓口\n\n'+sales['description']+'\n\n'+sales['body_camera_description']+'\n\n[株式会社INBYTEへ購入・導入を相談する]('+sales['contact_url']+')\n\n'
  intro+='[用途から選ぶ](content/uses.md) · [全製品](content/products.md) · [比較表](content/compare.md) · [販売パートナー募集](content/partners.md) · [出典](content/sources.md)\n\n'
  intro+='## 課題から製品を探す\n\n'+'\n'.join('- ['+home_use_labels[slug]+'](content/uses/'+slug+'.md)' for slug in priority_uses)+'\n\n'
@@ -591,7 +640,27 @@ def validate(out,base,production):
   text_urls = (out/'sitemap.txt').read_text(encoding='utf-8').splitlines()
   assert len(text_urls) == len(urls) and set(text_urls) == urls, 'text sitemap mismatch'
   assert 'Sitemap: '+urljoin(base,'sitemap.xml') in (out/'robots.txt').read_text(),'robots sitemap'
- report={'html_pages':len(pages),'product_pages':len(P),'use_pages':len(U),'comparisons':len(data['comparisons']),'internal_links':'PASS','markdown_links':'PASS','unique_titles':'PASS','one_h1':'PASS','all_pages_reachable':'PASS','max_click_depth':max(depth.values()),'canonical_and_sitemap':'PASS' if production else 'Generated during production build after URL is known','structured_data':'PASS' if production else 'Generated during production build after URL is known','external_links':'Not checked by this offline validator','base_url':base}
+  llm_text=(out/'llms.txt').read_text(encoding='utf-8')
+  assert 'Base URL: '+base in llm_text,'llms base url'
+  assert urljoin(base,'llms-full.txt') in llm_text,'llms full link'
+  for href in re.findall(r'\]\(([^)\s]+)\)',llm_text):
+   if href.startswith(base):
+    target_path=unquote(href[len(base):].split('#',1)[0])
+    assert (out/target_path).exists(),('llms.txt',href,'missing target')
+  assert 'User-agent: OAI-SearchBot' in (out/'robots.txt').read_text(encoding='utf-8'),'robots AI crawler'
+  full_text=(out/'llms-full.txt').read_text(encoding='utf-8')
+  for page in pages:
+   assert '公開URL: '+urljoin(base,page['path'])+'\n' in full_text,(page['path'],'llms-full missing page')
+  for href in re.findall(r'\]\(([^)\s]+)\)',full_text):
+   assert urlparse(href).scheme or href.startswith('#'),(href,'llms-full relative link')
+   if href.startswith(base):
+    target_path=unquote(href[len(base):].split('#',1)[0])
+    assert (out/target_path).exists(),('llms-full',href,'missing target')
+  for page in pages:
+   if page['product']:
+    types=[node.get('@type') for schema_doc in parsed[page['path']].schemas for node in schema_doc.get('@graph',[])]
+    assert 'Product' in types,(page['path'],'Product schema')
+ report={'html_pages':len(pages),'product_pages':len(P),'use_pages':len(U),'comparisons':len(data['comparisons']),'internal_links':'PASS','markdown_links':'PASS','unique_titles':'PASS','one_h1':'PASS','all_pages_reachable':'PASS','max_click_depth':max(depth.values()),'canonical_and_sitemap':'PASS' if production else 'Generated during production build after URL is known','structured_data':'PASS' if production else 'Generated during production build after URL is known','llm_crawl_files':'PASS' if production else 'Generated during production build after URL is known','external_links':'Not checked by this offline validator','base_url':base}
  (ROOT/'validation-report.json').write_text(json.dumps(report,ensure_ascii=False,indent=2),encoding='utf-8')
  print(json.dumps(report,ensure_ascii=False,indent=2))
 
