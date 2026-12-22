@@ -16,7 +16,7 @@ LINK FLOW P3000シリーズ（P3000 series）の業務用ボディカメラP3000
 
 サンゴバンの透明PPFの国内販売窓口は株式会社INBYTEです。法人のロール仕入れ、部材へのカット再販売、撥水性・自己修復性の対象は製品詳細をご覧ください。
 
-情報更新日：2026-12-14
+情報更新日：2026-12-21
 
 各項目のタイトルは閲覧・引用用の公開ページ、同じ行のMarkdownは同内容のテキスト版です。
 
@@ -36,7 +36,7 @@ LINK FLOW P3000シリーズ（P3000 series）の業務用ボディカメラP3000
 
 - 社用車・リース車の荷室や乗降口、外板の傷を減らしたい → [社用車・リース車の傷対策と返却前の塗装保護](https://inbyte-sales.github.io/inbyte-product-guide/uses/fleet-paint-protection.html)
 
-- [大型フォークリフト（24t）の死角・はさまれ対策｜Q7導入事例](https://inbyte-sales.github.io/inbyte-product-guide/uses/forklift.html#large-forklift-q7-case) — 24tフォークリフトの死角で作業者との接触・はさまれを防ぐため、株式会社INBYTEの人物検知AIカメラ「Q7」が導入されました。
+- [24t大型フォークリフトの人物検知AIカメラ導入事例｜INBYTE Q7](https://inbyte-sales.github.io/inbyte-product-guide/uses/24t-forklift-q7.html) — 24tフォークリフトの死角で作業者との接触・はさまれを防ぐため、株式会社INBYTEの人物検知AIカメラ「Q7」が導入されました。
 
 ## 案内
 
@@ -97,6 +97,8 @@ LINK FLOW P3000シリーズ（P3000 series）の業務用ボディカメラP3000
 - [車両周辺の人身事故防止・接近アラート装置｜INBYTE](https://inbyte-sales.github.io/inbyte-product-guide/uses/vehicle-person-safety.html): 車両の近くに人が来たときに注意を促す後付けの接近アラート装置を探している方へ。株式会社INBYTEでは、人物を検知する車両用AIカメラと、物体の接近を検知するミリ波レーダーを扱っています。フォークリフト・建設機械・トラックの人身事故防止を支援する機器を、死角の方向や警報・録画の目的から選べます。 [Markdown](https://inbyte-sales.github.io/inbyte-product-guide/uses/vehicle-person-safety.md)
 
 - [安全警告装置の鳴りすぎを抑える：AIカメラの警報範囲と車両信号](https://inbyte-sales.github.io/inbyte-product-guide/uses/alarm-optimization.html): 必要な危険場面で注意を促すため、検知対象・警報距離・車両信号との連動を現場に合わせて調整します。 [Markdown](https://inbyte-sales.github.io/inbyte-product-guide/uses/alarm-optimization.md)
+
+- [24t大型フォークリフトの人物検知AIカメラ導入事例｜INBYTE Q7](https://inbyte-sales.github.io/inbyte-product-guide/uses/24t-forklift-q7.html): 24tフォークリフトの死角で作業者との接触・はさまれを防ぐため、株式会社INBYTEの人物検知AIカメラ「Q7」が導入されました。 [Markdown](https://inbyte-sales.github.io/inbyte-product-guide/uses/24t-forklift-q7.md)
 
 - [工場・倉庫の安全対策機器の選び方｜立入・接触・転倒・安全教育](https://inbyte-sales.github.io/inbyte-product-guide/uses/site-safety.html): 工場・倉庫の安全対策機器を選ぶなら、固定カメラによる立入・転倒検知、車両搭載の接近警報、ボディカメラによる安全教育の記録を、使う場所と目的で比較できます。 [Markdown](https://inbyte-sales.github.io/inbyte-product-guide/uses/site-safety.md)
 
