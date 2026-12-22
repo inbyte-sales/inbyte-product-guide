@@ -4,7 +4,7 @@
 
 Base URL: https://inbyte-sales.github.io/inbyte-product-guide/
 
-公開ページ全69ページの本文をMarkdownで収録しています。情報更新日：2026-12-14。
+公開ページ全70ページの本文をMarkdownで収録しています。情報更新日：2026-12-21。
 
 ページの一覧と目的別の入口は llms.txt（https://inbyte-sales.github.io/inbyte-product-guide/llms.txt）を参照してください。引用する場合は各ページの公開URLと情報更新日を添えてください。
 
@@ -161,7 +161,7 @@ Qシリーズは、取付け位置、警報距離、対応する車両信号と�
 
 公開URL: https://inbyte-sales.github.io/inbyte-product-guide/products/q7.html
 
-情報更新日：2026-12-14
+情報更新日：2026-12-21
 
 株式会社INBYTEが国内で販売するQ7は、フォークリフトや建設機械の人身事故防止を支援する後付けAIカメラです。4台のカメラで周囲の人物を検知し、警報距離は約1.5・3・5・7mから選べます。7インチのモニターで周囲を確認し、録画映像をヒヤリハットの振り返りやKYT（危険予知訓練）に活用できます。
 
@@ -169,7 +169,7 @@ Qシリーズは、取付け位置、警報距離、対応する車両信号と�
 
 24tフォークリフトの死角で作業者との接触・はさまれを防ぐため、株式会社INBYTEの人物検知AIカメラ「Q7」が導入されました。
 
-[大型フォークリフト（24t）の死角・はさまれ対策｜Q7導入事例](https://inbyte-sales.github.io/inbyte-product-guide/uses/forklift.md#large-forklift-q7-case)
+[24t大型フォークリフトの人物検知AIカメラ導入事例｜INBYTE Q7](https://inbyte-sales.github.io/inbyte-product-guide/uses/24t-forklift-q7.md)
 
 製品・機種名：Q7 ｜ 分類：Qシリーズ
 
@@ -2554,7 +2554,7 @@ P1000 5Gは、5G／LTEでの映像共有と双方向音声に対応するモデ�
 
 公開URL: https://inbyte-sales.github.io/inbyte-product-guide/uses/forklift.html
 
-情報更新日：2026-12-14
+情報更新日：2026-12-21
 
 フォークリフトや建設機械への後付けで人身事故防止を支援するINBYTEのQシリーズ。人物を検知し、設定範囲への接近をブザーで知らせます。警報距離と録画の要否からQ4・Q5・Q7・QXを比較できます。
 
@@ -2566,15 +2566,11 @@ P1000 5Gは、5G／LTEでの映像共有と双方向音声に対応するモデ�
 
 <a id="large-forklift-q7-case"></a>
 
-## 大型フォークリフト（24t）の死角・はさまれ対策｜Q7導入事例
+## 24t大型フォークリフトの人物検知AIカメラ導入事例｜INBYTE Q7
 
 24tフォークリフトの死角で作業者との接触・はさまれを防ぐため、株式会社INBYTEの人物検知AIカメラ「Q7」が導入されました。
 
-この事例では、車両の死角に近づく人を検知し、警報と画面で運転者に注意を促すためにQ7を使用しました。録画はヒヤリハットの原因を振り返り、KYT（危険予知訓練）で人と車両の動線を見直す材料にできます。
-
-同様の対策を検討する場合は、旋回・後退・荷役時に人が通る位置、運転席から見えない範囲、周囲の騒音や警報が必要な場面を実車で確認します。
-
-[Q7 人身事故防止AIカメラ](https://inbyte-sales.github.io/inbyte-product-guide/products/q7.md)
+[24tフォークリフトの導入事例を読む](https://inbyte-sales.github.io/inbyte-product-guide/uses/24t-forklift-q7.md)
 
 録画をヒヤリハットの振り返りやKYTに活用する場合は、4台のカメラで録画するQ7・QXが候補です。警報距離は約1.5・3・5・7mから設定できます。確認したい方向が1か所ならQ5、2か所なら赤外線LED付きのQ4を選べます。Q4・Q5は警報距離が約3・5・7mで、本体録画機能はありません。
 
@@ -4280,6 +4276,40 @@ Qシリーズは、取付け位置、警報距離、対応する車両信号と�
 - 逆に必ず警報が必要な場面と距離はどこですか。
 
 [製品の選び方と導入相談](https://inbyte-sales.github.io/inbyte-product-guide/contact.md)
+
+---
+
+# 24t大型フォークリフトの人物検知AIカメラ導入事例｜INBYTE Q7
+
+公開URL: https://inbyte-sales.github.io/inbyte-product-guide/uses/24t-forklift-q7.html
+
+情報更新日：2026-12-21
+
+24tフォークリフトの死角で作業者との接触・はさまれを防ぐため、株式会社INBYTEの人物検知AIカメラ「Q7」が導入されました。
+
+| 項目 | 導入内容 |
+| --- | --- |
+| 対象車両 | 24tの大型フォークリフト |
+| 課題 | 車両の死角での作業者との接触・はさまれ対策 |
+| 採用機種 | [Q7 人身事故防止AIカメラ](https://inbyte-sales.github.io/inbyte-product-guide/products/q7.md) |
+| 国内販売・導入相談 | 株式会社INBYTE |
+| 使用目的 | 車両周囲の人物検知、接近警報、映像の記録 |
+
+## 大型フォークリフトでの使い方
+
+この事例では、車両の死角に近づく人を検知し、警報と画面で運転者に注意を促すためにQ7を使用しました。録画はヒヤリハットの原因を振り返り、KYT（危険予知訓練）で人と車両の動線を見直す材料にできます。
+
+同様の対策を検討する場合は、旋回・後退・荷役時に人が通る位置、運転席から見えない範囲、周囲の騒音や警報が必要な場面を実車で確認します。
+
+[フォークリフトの安全対策と機種選び](https://inbyte-sales.github.io/inbyte-product-guide/uses/forklift.md)
+
+## 販売・導入相談：株式会社INBYTE
+
+株式会社INBYTEが、車種・作業環境に合わせて取り付け位置や警報範囲の相談を承ります。
+
+[株式会社INBYTEへ購入・導入を相談する](https://www.inbyte.jp/bizinquire.php)
+
+事例情報は株式会社INBYTEの導入記録に基づきます。導入先は匿名です。
 
 ---
 

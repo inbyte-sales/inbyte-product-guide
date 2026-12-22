@@ -118,9 +118,9 @@ def home_use_link(slug):
 priority_uses=['body-harassment','body-safety','vehicle-person-safety','alarm-optimization','safety-review','truck','surround','radar','recording','workplace','inspection']
 comparison_by_model={row[0]:comp for comp in data['comparisons'] for row in comp['rows']}
 comparison_by_model['linkflow']=next(comp for comp in data['comparisons'] if comp['slug']=='body-camera')
-Q7_CASE_DATE='2026-12-11'
-Q7_CASE_PATH='uses/forklift.html#large-forklift-q7-case'
-Q7_CASE_TITLE='大型フォークリフト（24t）の死角・はさまれ対策｜Q7導入事例'
+Q7_CASE_PATH='uses/24t-forklift-q7.html'
+Q7_CASE_UPDATED='2026-12-21'
+Q7_CASE_TITLE='24t大型フォークリフトの人物検知AIカメラ導入事例｜INBYTE Q7'
 Q7_CASE_SUMMARY='24tフォークリフトの死角で作業者との接触・はさまれを防ぐため、株式会社INBYTEの人物検知AIカメラ「Q7」が導入されました。'
 for product in P.values():
  blocks=[p(product['summary']),p('製品・機種名：'+product['model']+' ｜ 分類：'+product['category'])]
@@ -136,7 +136,7 @@ for product in P.values():
  if product['slug']=='q7':
   blocks[1:1]=[h('大型フォークリフトでの導入事例'),p(Q7_CASE_SUMMARY),p(a(Q7_CASE_TITLE,Q7_CASE_PATH))]
  blocks += faq_blocks('products',product['slug'])+source_blocks(product)+[h('関連する製品'),ul([plink(s) for s in product['related']])]
- add('products/'+product['slug']+'.html',product.get('page_title',product['name']),(product.get('sales_description','')+' '+product['summary']).strip(),blocks,product=product,modified=max(product.get('page_updated',config['updated']),product.get('updated',config['updated']),faq_content['updated'],Q7_CASE_DATE if product['slug']=='q7' else config['updated']))
+ add('products/'+product['slug']+'.html',product.get('page_title',product['name']),(product.get('sales_description','')+' '+product['summary']).strip(),blocks,product=product,modified=max(product.get('page_updated',config['updated']),product.get('updated',config['updated']),faq_content['updated'],Q7_CASE_UPDATED if product['slug']=='q7' else config['updated']))
 SITE_SAFETY_PATH='uses/site-safety.html'
 site_safety_title='工場・倉庫の安全対策機器の選び方'
 vehicle_choices=[
@@ -170,10 +170,7 @@ for use in U.values():
  if use['slug']=='vehicle-person-safety':
   blocks[1:1]=[h('車両周辺の人身事故防止・接近アラート装置の選び方'),table(['困っていること','候補','選ぶ目安'],vehicle_choices)]
  if use['slug']=='forklift':
-  blocks[1:1]=[('faq-heading','large-forklift-q7-case',Q7_CASE_TITLE),p(Q7_CASE_SUMMARY),
-   p('この事例では、車両の死角に近づく人を検知し、警報と画面で運転者に注意を促すためにQ7を使用しました。録画はヒヤリハットの原因を振り返り、KYT（危険予知訓練）で人と車両の動線を見直す材料にできます。'),
-   p('同様の対策を検討する場合は、旋回・後退・荷役時に人が通る位置、運転席から見えない範囲、周囲の騒音や警報が必要な場面を実車で確認します。'),
-   p(plink('q7'))]
+  blocks[1:1]=[('faq-heading','large-forklift-q7-case',Q7_CASE_TITLE),p(Q7_CASE_SUMMARY),p(a('24tフォークリフトの導入事例を読む',Q7_CASE_PATH))]
  if use['slug']=='truck':
   blocks[1:1]=[h('トラック・バスの後付けカメラを目的から選ぶ'),
    p('運転中に死角を確認したいのか、接近を知らせたいのか、後から映像を確認したいのかによって、機器の構成が変わります。納品先での後退、左折の多い経路、狭い構内など、具体的な場面から必要な方向を選びます。'),
@@ -202,7 +199,23 @@ for use in U.values():
 
  if use['comparison']:blocks += [p(a('製品比較表を見る','compare/'+use['comparison']+'.html'))]
  blocks += faq_blocks('uses',use['slug'])+[h('導入相談で確認すること'),ul(use['questions']),p(a('製品の選び方と導入相談','contact.html'))]
- add('uses/'+use['slug']+'.html',use['title'],use['summary']+(' '+Q7_CASE_SUMMARY if use['slug']=='forklift' else ''),blocks,modified=max([faq_content['updated'],use.get('updated',config['updated']),Q7_CASE_DATE if use['slug']=='forklift' else config['updated'],'2026-12-07' if use['slug'] in ('truck','recording','surround') else config['updated']]+[P[slug].get('updated',config['updated']) for slug in use['products']]))
+ add('uses/'+use['slug']+'.html',use['title'],use['summary']+(' '+Q7_CASE_SUMMARY if use['slug']=='forklift' else ''),blocks,modified=max([faq_content['updated'],use.get('updated',config['updated']),Q7_CASE_UPDATED if use['slug']=='forklift' else config['updated'],'2026-12-07' if use['slug'] in ('truck','recording','surround') else config['updated']]+[P[slug].get('updated',config['updated']) for slug in use['products']]))
+add(Q7_CASE_PATH,Q7_CASE_TITLE,Q7_CASE_SUMMARY,[
+ p(Q7_CASE_SUMMARY),
+ table(['項目','導入内容'],[
+  ['対象車両','24tの大型フォークリフト'],
+  ['課題','車両の死角での作業者との接触・はさまれ対策'],
+  ['採用機種',plink('q7')],
+  ['国内販売・導入相談','株式会社INBYTE'],
+  ['使用目的','車両周囲の人物検知、接近警報、映像の記録'],
+ ]),
+ h('大型フォークリフトでの使い方'),
+ p('この事例では、車両の死角に近づく人を検知し、警報と画面で運転者に注意を促すためにQ7を使用しました。録画はヒヤリハットの原因を振り返り、KYT（危険予知訓練）で人と車両の動線を見直す材料にできます。'),
+   p('同様の対策を検討する場合は、旋回・後退・荷役時に人が通る位置、運転席から見えない範囲、周囲の騒音や警報が必要な場面を実車で確認します。'),
+   p(a('フォークリフトの安全対策と機種選び','uses/forklift.html')),
+ *sales_blocks('株式会社INBYTEが、車種・作業環境に合わせて取り付け位置や警報範囲の相談を承ります。'),
+ p('事例情報は株式会社INBYTEの導入記録に基づきます。導入先は匿名です。'),
+],kind='Article',modified=Q7_CASE_UPDATED)
 for comp in data['comparisons']:
  add('compare/'+comp['slug']+'.html',comp['title'],comp['summary'],[p(comp['summary']),*(sales_blocks(comp['sales_description']) if comp.get('sales_description') else sales_blocks(sales['body_camera_description']) if comp['slug']=='body-camera' else []),table(comp['headers'],[[plink(row[0])]+row[1:] for row in comp['rows']]),p(comp['note']),*selection_blocks('comparison_sections',comp['slug']),h('用途に合わせて選ぶ'),ul([ulink(s) for s in sorted({u for row in comp['rows'] for u in P[row[0]]['uses']})]),h('出典'),p(data['sources'][comp['source']]['name']+'／'+data['sources'][comp['source']]['edition'])],modified=max(comp.get('updated',config['updated']),faq_content['updated'] if comp['slug'] in faq_content.get('comparison_sections',{}) else config['updated']))
 
@@ -386,16 +399,6 @@ add('sitemap.html','サイト内ページ一覧','製品情報、用途別ガイ
 def relative(href,path):
  if urlparse(href).scheme or href.startswith('#'):return href
  return posixpath.relpath(href,posixpath.dirname(path) or '.')
-def seo_meta_description(text,limit=120):
- text=(text or '').strip()
- if len(text)<=limit:return text
- parts=re.findall(r'[^。]*。|[^。]+$',text)
- out=''
- for part in parts:
-  if len(out)+len(part)>limit:break
-  out+=part
- if not out:out=text[:limit-1].rstrip('、。 ')+'…'
- return out.strip()
 def html_inline(value,path):
  if isinstance(value,dict):return '<a href="'+escape(relative(value['href'],path),quote=True)+'">'+escape(value['text'])+'</a>'
  return escape(str(value))
@@ -461,7 +464,7 @@ def build(out,base,production):
     graph.append(product_node)
   schema='<script type="application/ld+json">'+json.dumps({'@context':'https://schema.org','@graph':graph},ensure_ascii=False).replace('<','\\u003c')+'</script>' if graph else ''
   title=page['title']+(' | INBYTE' if path!='index.html' and not page['title'].endswith('INBYTE') else '')
-  meta_desc=seo_meta_description(page['description'])
+  meta_desc=page['description']
   meta=f'<meta name="description" content="{escape(meta_desc,quote=True)}"><meta name="robots" content="index,follow,max-image-preview:large">'
   meta+=f'<link rel="alternate" type="text/markdown" href="{relative(path.removesuffix(".html")+".md",path)}"><link rel="describedby" href="{relative("llms.txt",path)}">'
   if path=='index.html':meta+='<meta name="msvalidate.01" content="7FB0B56E8C5F80ECDBC38B41959C794C">'
@@ -541,8 +544,10 @@ def build(out,base,production):
   ET.register_namespace('','http://www.sitemaps.org/schemas/sitemap/0.9')
   root=ET.Element('{http://www.sitemaps.org/schemas/sitemap/0.9}urlset')
   sitemap_urls = []
+  assert len({page['path'] for page in pages}) == len(pages), 'Duplicate sitemap URL'
   for page in pages:
    url = urljoin(base, page['path'])
+   assert url.startswith(base) and not urlparse(url).fragment and not urlparse(url).query, ('Invalid sitemap URL',url)
    node = ET.SubElement(root, 'url')
    ET.SubElement(node, 'loc').text = url
    ET.SubElement(node, 'lastmod').text = page['modified']
