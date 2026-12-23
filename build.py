@@ -134,9 +134,15 @@ for product in P.values():
   blocks += [p(a(family['title'],'compare/'+family['slug']+'.html'))]
  blocks += [h('こんな用途に'),ul([ulink(s) for s in product['uses']]),h('主な機能・構成'),ul(product['features']),h('仕様・対応条件'),table(['項目','内容'],product['specs']),h('導入・使用条件'),ul(product['conditions'])]
  if product['slug']=='q7':
-  blocks[1:1]=[h('大型フォークリフトでの導入事例'),p(Q7_CASE_SUMMARY),p(a(Q7_CASE_TITLE,Q7_CASE_PATH))]
+  manuals=[('フォークリフト用','q7_manual_forklift'),('重機用','q7_manual_heavy')]
+  blocks[1:1]=[
+   ('faq-heading','manuals','Q7の取扱説明書・マニュアルはどこで見られますか？'),
+   p('フォークリフト用と重機用の取扱説明書を、株式会社INBYTEの公式PDFで確認できます。取り付けた構成に合う説明書を選んでください。'),
+   ul([a('Q7 取扱説明書（'+label+'、公式PDF）',data['sources'][key]['url']) for label,key in manuals]),
+   h('大型フォークリフトでの導入事例'),p(Q7_CASE_SUMMARY),p(a(Q7_CASE_TITLE,Q7_CASE_PATH))
+  ]
  blocks += faq_blocks('products',product['slug'])+source_blocks(product)+[h('関連する製品'),ul([plink(s) for s in product['related']])]
- add('products/'+product['slug']+'.html',product.get('page_title',product['name']),(product.get('sales_description','')+' '+product['summary']).strip(),blocks,product=product,modified=max(product.get('page_updated',config['updated']),product.get('updated',config['updated']),faq_content['updated'],Q7_CASE_UPDATED if product['slug']=='q7' else config['updated']))
+ add('products/'+product['slug']+'.html',product.get('page_title',product['name']),(product.get('sales_description','')+' '+product['summary']).strip(),blocks,product=product,modified=max(product.get('page_updated',config['updated']),product.get('updated',config['updated']),faq_content['updated'],'2026-12-23' if product['slug']=='q7' else config['updated']))
 SITE_SAFETY_PATH='uses/site-safety.html'
 site_safety_title='工場・倉庫の安全対策機器の選び方'
 vehicle_choices=[
