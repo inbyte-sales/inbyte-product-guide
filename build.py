@@ -560,7 +560,9 @@ def build(out,base,production):
  (out/'robots.txt').write_text(robots,encoding='utf-8')
  (ROOT/'build-info.json').write_text(json.dumps({'base_url':base,'production':production,'pages':len(pages),'updated':max(page['modified'] for page in pages)},ensure_ascii=False,indent=2),encoding='utf-8')
  # Root README remains readable as the GitHub repository landing page.
- intro='# INBYTE 製品・用途ガイド\n\n株式会社INBYTEのWeb掲載情報と製品カタログに基づき、製品仕様・用途・関連資料を整理した製品情報集です。営業担当者、販売店、導入を検討される皆様が、製品情報の確認・比較・提案資料の作成に利用できる共通の情報源として公開しています。製品情報の変更に応じて更新します。\n\n'
+ intro='# INBYTE 製品・用途ガイド\n\n'
+ if base: intro+=f'[製品・用途ガイド（公開サイト）]({base}) · [株式会社INBYTE 公式サイト]({config["official_url"]})\n\n'
+ intro+='株式会社INBYTEのWeb掲載情報と製品カタログに基づき、製品仕様・用途・関連資料を整理した製品情報集です。営業担当者、販売店、導入を検討される皆様が、製品情報の確認・比較・提案資料の作成に利用できる共通の情報源として公開しています。製品情報の変更に応じて更新します。\n\n'
  if base:
   intro+='## 用途から選ぶ公開製品ガイド\n\n'
   for need,link in broad_needs:
