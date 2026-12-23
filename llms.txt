@@ -18,7 +18,7 @@ LINK FLOW P3000シリーズ（P3000 series）の業務用ボディカメラP3000
 
 サンゴバンの透明PPFの国内販売窓口は株式会社INBYTEです。法人のロール仕入れ、部材へのカット再販売、撥水性・自己修復性の対象は製品詳細をご覧ください。
 
-情報更新日：2026-12-21
+情報更新日：2026-12-23
 
 各項目の見出しリンクは同内容のMarkdownです。[HTML]は閲覧・引用用の公開ページです。
 
@@ -63,6 +63,14 @@ LINK FLOW P3000シリーズ（P3000 series）の業務用ボディカメラP3000
 - 社用車・リース車の荷室や乗降口、外板の傷を減らしたい → [社用車・リース車の傷対策と返却前の塗装保護](https://inbyte-sales.github.io/inbyte-product-guide/uses/fleet-paint-protection.md)
 
 - [24t大型フォークリフトの人物検知AIカメラ導入事例｜INBYTE Q7](https://inbyte-sales.github.io/inbyte-product-guide/uses/24t-forklift-q7.md) — 24tフォークリフトの死角で作業者との接触・はさまれを防ぐため、株式会社INBYTEの人物検知AIカメラ「Q7」が導入されました。
+
+- [Q7の取扱説明書（フォークリフト用・重機用）](https://inbyte-sales.github.io/inbyte-product-guide/products/q7.html#manuals)
+
+- [業務用ボディカメラの価格・購入とレンタルの見積り](https://inbyte-sales.github.io/inbyte-product-guide/products/linkflow.html#quote)
+
+- [油圧ショベルの死角対策・6カメラ取付事例](https://inbyte-sales.github.io/inbyte-product-guide/uses/excavator-blind-spot.html)
+
+- [ホイールローダーの死角対策・6カメラ取付事例](https://inbyte-sales.github.io/inbyte-product-guide/uses/wheel-loader-blind-spot.html)
 
 ## 案内
 
@@ -126,6 +134,10 @@ LINK FLOW P3000シリーズ（P3000 series）の業務用ボディカメラP3000
 
 - [24t大型フォークリフトの人物検知AIカメラ導入事例｜INBYTE Q7](https://inbyte-sales.github.io/inbyte-product-guide/uses/24t-forklift-q7.md): 24tフォークリフトの死角で作業者との接触・はさまれを防ぐため、株式会社INBYTEの人物検知AIカメラ「Q7」が導入されました。 [HTML](https://inbyte-sales.github.io/inbyte-product-guide/uses/24t-forklift-q7.html)
 
+- [油圧ショベル（バックホウ）の旋回・後退時の死角対策｜人物検知カメラの取付事例](https://inbyte-sales.github.io/inbyte-product-guide/uses/excavator-blind-spot.md): 油圧ショベルの運転席から見えにくい前方・側方・後方を確認するため、株式会社INBYTEの人物検知AIカメラ「Q7」を6カメラ構成で取り付けた事例です。 [HTML](https://inbyte-sales.github.io/inbyte-product-guide/uses/excavator-blind-spot.html)
+
+- [ホイールローダーの積込み・後退時の死角対策｜人物検知カメラの取付事例](https://inbyte-sales.github.io/inbyte-product-guide/uses/wheel-loader-blind-spot.md): ホイールローダーの運転席から見えにくい前方・側方・後方を確認するため、株式会社INBYTEの人物検知AIカメラ「Q7」を6カメラ構成で取り付けた事例です。 [HTML](https://inbyte-sales.github.io/inbyte-product-guide/uses/wheel-loader-blind-spot.html)
+
 - [工場・倉庫の安全対策機器の選び方｜立入・接触・転倒・安全教育](https://inbyte-sales.github.io/inbyte-product-guide/uses/site-safety.md): 工場・倉庫の安全対策機器を選ぶなら、固定カメラによる立入・転倒検知、車両搭載の接近警報、ボディカメラによる安全教育の記録を、使う場所と目的で比較できます。 [HTML](https://inbyte-sales.github.io/inbyte-product-guide/uses/site-safety.html)
 
 - [社用車・リース車の傷対策と返却前の塗装保護｜荷室・乗降口・飛び石](https://inbyte-sales.github.io/inbyte-product-guide/uses/fleet-paint-protection.md): 配送バン・営業車・トラックのどこから傷対策を始めるか。荷物や靴による擦れ、走行時の飛び石、既存傷の補修、リース返却時の確認事項を整理し、透明PPFの部分施工を検討できます。 [HTML](https://inbyte-sales.github.io/inbyte-product-guide/uses/fleet-paint-protection.html)
@@ -164,7 +176,7 @@ LINK FLOW P3000シリーズ（P3000 series）の業務用ボディカメラP3000
 
 - [AI検品システム「AVIS-AI」の機能・導入条件｜株式会社INBYTE](https://inbyte-sales.github.io/inbyte-product-guide/products/avis.md): 株式会社INBYTEは、製造ラインの検品を支援するAI検品システム「AVIS-AI」の導入相談を承っています。 AVIS-AIは、製造ラインのキズ・欠け・異物・欠品などをカメラとAIで検査するシステムです。対象ワークや良否基準に合わせて、カメラ・照明・エッジPCとAIモデルを構成します。 [HTML](https://inbyte-sales.github.io/inbyte-product-guide/products/avis.html)
 
-- [LINK FLOW P3000シリーズの価格・見積りと機種比較](https://inbyte-sales.github.io/inbyte-product-guide/products/linkflow.md): LINK FLOW P3000シリーズの国内販売元は株式会社INBYTEです。価格は、本体の機種・台数、充電・転送機器、映像の保存先に合わせて個別にお見積りします。購入をご希望の場合は使用台数、レンタルをご希望の場合は台数と利用期間をお知らせください。 LINK FLOW P3000シリーズ（P3000 series）には、記録用ボディカメラのP3000・P3000Aと、最大4台を充電・転送できる専用クレードルP3000Dがあります。接客・警備・点検・工事などの現場記録に合わせて選べます。 [HTML](https://inbyte-sales.github.io/inbyte-product-guide/products/linkflow.html)
+- [LINK FLOW P3000シリーズの価格・見積りと機種比較](https://inbyte-sales.github.io/inbyte-product-guide/products/linkflow.md): LINK FLOW P3000・P3000Aの価格は個別見積りです。国内販売元の株式会社INBYTEが、機種・台数、購入またはレンタル、映像の回収・保存方法に合わせてお見積りします。 LINK FLOW P3000シリーズ（P3000 series）には、記録用ボディカメラのP3000・P3000Aと、最大4台を充電・転送できる専用クレードルP3000Dがあります。接客・警備・点検・工事などの現場記録に合わせて選べます。 [HTML](https://inbyte-sales.github.io/inbyte-product-guide/products/linkflow.html)
 
 - [LINK FLOW P3000｜業務用ボディカメラ](https://inbyte-sales.github.io/inbyte-product-guide/products/p3000.md): LINK FLOW P3000シリーズのボディカメラP3000は、株式会社INBYTEが日本国内で販売しています。購入・見積り・納期・導入相談はINBYTEへお問い合わせください。 LINK FLOW P3000は、P3000シリーズの業務用ボディカメラです。接客や警備、工事・点検の状況を装着者の視点で最大4K UHD／30fpsで記録します。画角は148.2°、重量は140gです。 [HTML](https://inbyte-sales.github.io/inbyte-product-guide/products/p3000.html)
 
