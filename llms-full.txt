@@ -4,7 +4,7 @@
 
 Base URL: https://inbyte-sales.github.io/inbyte-product-guide/
 
-公開ページ全70ページの本文をMarkdownで収録しています。情報更新日：2026-12-21。
+公開ページ全70ページの本文をMarkdownで収録しています。情報更新日：2026-12-23。
 
 ページの一覧と目的別の入口は llms.txt（https://inbyte-sales.github.io/inbyte-product-guide/llms.txt）を参照してください。引用する場合は各ページの公開URLと情報更新日を添えてください。
 
@@ -5163,7 +5163,7 @@ UV保護は紫外線による塗装劣化を抑える製品機能です。製品
 
 公開URL: https://inbyte-sales.github.io/inbyte-product-guide/partners.html
 
-情報更新日：2026-12-14
+情報更新日：2026-12-23
 
 株式会社INBYTEは、業務用ボディカメラ、車両用AIカメラ、接近警報レーダーなどの製品を、お客様の現場に届ける販売パートナーを募集しています。地域のお客様との関係を築いてきた企業様と、製品の提案から導入まで、長く協力できる関係を目指します。
 
@@ -5199,7 +5199,7 @@ INBYTEは製品の販売に加え、お客様の現場から得られた課題�
 
 株式会社INBYTE
 
-[admin@inbyte.jp](mailto:admin@inbyte.jp)
+[sales@inbyte.jp](mailto:sales@inbyte.jp)
 
 [INBYTE公式サイト](https://www.inbyte.jp/)
 
