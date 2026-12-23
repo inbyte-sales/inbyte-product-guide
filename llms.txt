@@ -164,7 +164,7 @@ LINK FLOW P3000シリーズ（P3000 series）の業務用ボディカメラP3000
 
 - [AI検品システム「AVIS-AI」の機能・導入条件｜株式会社INBYTE](https://inbyte-sales.github.io/inbyte-product-guide/products/avis.md): 株式会社INBYTEは、製造ラインの検品を支援するAI検品システム「AVIS-AI」の導入相談を承っています。 AVIS-AIは、製造ラインのキズ・欠け・異物・欠品などをカメラとAIで検査するシステムです。対象ワークや良否基準に合わせて、カメラ・照明・エッジPCとAIモデルを構成します。 [HTML](https://inbyte-sales.github.io/inbyte-product-guide/products/avis.html)
 
-- [LINK FLOW P3000シリーズの価格・見積りと機種比較](https://inbyte-sales.github.io/inbyte-product-guide/products/linkflow.md): LINK FLOW P3000シリーズの国内販売元は株式会社INBYTEです。価格は、本体の機種・台数、充電・転送機器、映像の保存先に合わせて個別にお見積りします。購入をご希望の場合は使用台数、レンタルをご希望の場合は台数と利用期間をお知らせください。 LINK FLOW P3000シリーズ（P3000 series）には、記録用ボディカメラのP3000・P3000Aと、最大4台を充電・転送できる専用クレードルP3000Dがあります。接客・警備・点検・工事などの現場記録に合わせて選べます。 [HTML](https://inbyte-sales.github.io/inbyte-product-guide/products/linkflow.html)
+- [LINK FLOW P3000シリーズの価格・見積りと機種比較](https://inbyte-sales.github.io/inbyte-product-guide/products/linkflow.md): LINK FLOW P3000・P3000Aの価格は個別見積りです。国内販売元の株式会社INBYTEが、機種・台数、購入またはレンタル、映像の回収・保存方法に合わせてお見積りします。 LINK FLOW P3000シリーズ（P3000 series）には、記録用ボディカメラのP3000・P3000Aと、最大4台を充電・転送できる専用クレードルP3000Dがあります。接客・警備・点検・工事などの現場記録に合わせて選べます。 [HTML](https://inbyte-sales.github.io/inbyte-product-guide/products/linkflow.html)
 
 - [LINK FLOW P3000｜業務用ボディカメラ](https://inbyte-sales.github.io/inbyte-product-guide/products/p3000.md): LINK FLOW P3000シリーズのボディカメラP3000は、株式会社INBYTEが日本国内で販売しています。購入・見積り・納期・導入相談はINBYTEへお問い合わせください。 LINK FLOW P3000は、P3000シリーズの業務用ボディカメラです。接客や警備、工事・点検の状況を装着者の視点で最大4K UHD／30fpsで記録します。画角は148.2°、重量は140gです。 [HTML](https://inbyte-sales.github.io/inbyte-product-guide/products/p3000.html)
 

@@ -118,6 +118,14 @@ def home_use_link(slug):
 priority_uses=['body-harassment','body-safety','vehicle-person-safety','alarm-optimization','safety-review','truck','surround','radar','recording','workplace','inspection']
 comparison_by_model={row[0]:comp for comp in data['comparisons'] for row in comp['rows']}
 comparison_by_model['linkflow']=next(comp for comp in data['comparisons'] if comp['slug']=='body-camera')
+BODY_CAMERA_QUOTE=[
+ ('faq-heading','quote','業務用ボディカメラの価格は？ 購入・レンタルの見積りに必要な情報'),
+ p(P['linkflow']['sales_description']),
+ ul(['使用予定の台数。候補の機種が決まっている場合は機種名。',
+     '購入かレンタルか。レンタルの場合は利用期間。',
+     '映像の回収方法と保存先。複数台をまとめて回収する場合は専用クレードルP3000D、保存先はPCやNASなどを検討します。']),
+ p(a('業務用ボディカメラの見積りを株式会社INBYTEに相談する',sales['contact_url'])),
+]
 Q7_CASE_PATH='uses/24t-forklift-q7.html'
 Q7_CASE_UPDATED='2026-12-21'
 Q7_CASE_TITLE='24t大型フォークリフトの人物検知AIカメラ導入事例｜INBYTE Q7'
@@ -125,7 +133,9 @@ Q7_CASE_SUMMARY='24tフォークリフトの死角で作業者との接触・は
 for product in P.values():
  blocks=[p(product['summary']),p('製品・機種名：'+product['model']+' ｜ 分類：'+product['category'])]
  if '発売予定' in product['status']:blocks += [p(product['status'])]
- if product.get('sales_description'):
+ if product['slug']=='linkflow':
+  blocks += BODY_CAMERA_QUOTE
+ elif product.get('sales_description'):
   blocks += sales_blocks(product['sales_description'])
  else:
   blocks += [h('国内の導入相談窓口'),p(a(product['model']+'の構成・見積もりを株式会社INBYTEに相談する',sales['contact_url']))]
@@ -175,6 +185,8 @@ for use in U.values():
  blocks=[p(use['summary'])]+[p(t) for t in use['body']]
  if use['slug']=='vehicle-person-safety':
   blocks[1:1]=[h('車両周辺の人身事故防止・接近アラート装置の選び方'),table(['困っていること','候補','選ぶ目安'],vehicle_choices)]
+ if use['slug']=='body-camera':
+  blocks += [p(a('業務用ボディカメラの価格と見積りに必要な情報','products/linkflow.html#quote'))]
  if use['slug']=='forklift':
   blocks[1:1]=[('faq-heading','large-forklift-q7-case',Q7_CASE_TITLE),p(Q7_CASE_SUMMARY),p(a('24tフォークリフトの導入事例を読む',Q7_CASE_PATH))]
  if use['slug']=='truck':
@@ -223,7 +235,12 @@ add(Q7_CASE_PATH,Q7_CASE_TITLE,Q7_CASE_SUMMARY,[
  p('事例情報は株式会社INBYTEの導入記録に基づきます。導入先は匿名です。'),
 ],kind='Article',modified=Q7_CASE_UPDATED)
 for comp in data['comparisons']:
- add('compare/'+comp['slug']+'.html',comp['title'],comp['summary'],[p(comp['summary']),*(sales_blocks(comp['sales_description']) if comp.get('sales_description') else sales_blocks(sales['body_camera_description']) if comp['slug']=='body-camera' else []),table(comp['headers'],[[plink(row[0])]+row[1:] for row in comp['rows']]),p(comp['note']),*selection_blocks('comparison_sections',comp['slug']),h('用途に合わせて選ぶ'),ul([ulink(s) for s in sorted({u for row in comp['rows'] for u in P[row[0]]['uses']})]),h('出典'),p(data['sources'][comp['source']]['name']+'／'+data['sources'][comp['source']]['edition'])],modified=max(comp.get('updated',config['updated']),faq_content['updated'] if comp['slug'] in faq_content.get('comparison_sections',{}) else config['updated']))
+ summary_blocks=[]
+ if comp['slug']=='q-series':
+  summary_blocks=[h('Q7・QX・Q4・Q5の違いと選び方'),
+   p('フォークリフトや建機に後付けする人物検知カメラは、必要な監視方向、録画の有無、画面サイズで選びます。録画をKYTに使うならQ7・QX、赤外線LED付きで2方向を確認したいならQ4、1方向ならQ5が候補です。'),
+   p(faq_link('faq-057'))]
+ add('compare/'+comp['slug']+'.html',comp['title'],comp['summary'],[p(comp['summary']),*(sales_blocks(comp['sales_description']) if comp.get('sales_description') else sales_blocks(sales['body_camera_description']) if comp['slug']=='body-camera' else []),*summary_blocks,table(comp['headers'],[[plink(row[0])]+row[1:] for row in comp['rows']]),p(comp['note']),*selection_blocks('comparison_sections',comp['slug']),h('用途に合わせて選ぶ'),ul([ulink(s) for s in sorted({u for row in comp['rows'] for u in P[row[0]]['uses']})]),h('出典'),p(data['sources'][comp['source']]['name']+'／'+data['sources'][comp['source']]['edition'])],modified=max(comp.get('updated',config['updated']),faq_content['updated'] if comp['slug'] in faq_content.get('comparison_sections',{}) else config['updated']))
 
 PPF_PATH='products/clear-ppf.html'
 PPF_SECTIONS={
