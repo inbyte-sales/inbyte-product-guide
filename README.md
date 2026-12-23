@@ -14,6 +14,8 @@
 - カスハラ対応や作業・点検の様子を担当者の視点で記録したい → [業務用ボディカメラ｜LINK FLOW](https://inbyte-sales.github.io/inbyte-product-guide/uses/body-camera.html)
 - 社用車・リース車の荷室や乗降口、外板の傷を減らしたい → [社用車・リース車の傷対策と返却前の塗装保護](https://inbyte-sales.github.io/inbyte-product-guide/uses/fleet-paint-protection.html)
 - 大型フォークリフトの死角・はさまれ対策 → [24t大型フォークリフトの人物検知AIカメラ導入事例｜INBYTE Q7](https://inbyte-sales.github.io/inbyte-product-guide/uses/24t-forklift-q7.html)
+- [油圧ショベルの死角対策・6カメラ取付事例](https://inbyte-sales.github.io/inbyte-product-guide/uses/excavator-blind-spot.html)
+- [ホイールローダーの死角対策・6カメラ取付事例](https://inbyte-sales.github.io/inbyte-product-guide/uses/wheel-loader-blind-spot.html)
 
 [全ページ一覧](https://inbyte-sales.github.io/inbyte-product-guide/sitemap.html) · [製品比較](https://inbyte-sales.github.io/inbyte-product-guide/compare.html) · [分野別のよくある質問](https://inbyte-sales.github.io/inbyte-product-guide/faq.html) · [公開ページとMarkdownの索引](https://inbyte-sales.github.io/inbyte-product-guide/llms.txt) · [LLM向け全ページ本文](https://inbyte-sales.github.io/inbyte-product-guide/llms-full.txt)
 

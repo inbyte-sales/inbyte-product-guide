@@ -130,6 +130,19 @@ Q7_CASE_PATH='uses/24t-forklift-q7.html'
 Q7_CASE_UPDATED='2026-12-21'
 Q7_CASE_TITLE='24t大型フォークリフトの人物検知AIカメラ導入事例｜INBYTE Q7'
 Q7_CASE_SUMMARY='24tフォークリフトの死角で作業者との接触・はさまれを防ぐため、株式会社INBYTEの人物検知AIカメラ「Q7」が導入されました。'
+HEAVY_CASE_UPDATED='2026-12-23'
+heavy_cases=[
+ ('uses/excavator-blind-spot.html','油圧ショベル',
+  '油圧ショベル（バックホウ）の旋回・後退時の死角対策｜人物検知カメラの取付事例',
+  '旋回時の機体後端の張り出しと、後退時に運転席から見えない位置を実車で確認します。誘導員や作業者の通路を図面に落とし、警報が必要な位置を決めます。',
+  'q_case_excavator'),
+ ('uses/wheel-loader-blind-spot.html','ホイールローダー',
+  'ホイールローダーの積込み・後退時の死角対策｜人物検知カメラの取付事例',
+  '積込みと後退を繰り返す場所では、バケットの位置で変わる視界と、後退経路や側方を横切る作業者の動線を実車で確認します。',
+  'q_case_wheel_loader'),
+]
+heavy_case_links=[a(vehicle+'の死角対策・6カメラ取付事例',path) for path,vehicle,_,_,_ in heavy_cases]
+
 for product in P.values():
  blocks=[p(product['summary']),p('製品・機種名：'+product['model']+' ｜ 分類：'+product['category'])]
  if '発売予定' in product['status']:blocks += [p(product['status'])]
@@ -149,10 +162,11 @@ for product in P.values():
    ('faq-heading','manuals','Q7の取扱説明書・マニュアルはどこで見られますか？'),
    p('フォークリフト用と重機用の取扱説明書を、株式会社INBYTEの公式PDFで確認できます。取り付けた構成に合う説明書を選んでください。'),
    ul([a('Q7 取扱説明書（'+label+'、公式PDF）',data['sources'][key]['url']) for label,key in manuals]),
-   h('大型フォークリフトでの導入事例'),p(Q7_CASE_SUMMARY),p(a(Q7_CASE_TITLE,Q7_CASE_PATH))
+   h('大型フォークリフトでの導入事例'),p(Q7_CASE_SUMMARY),p(a(Q7_CASE_TITLE,Q7_CASE_PATH)),
+   h('油圧ショベルとホイールローダーでの取付事例'),ul(heavy_case_links)
   ]
  blocks += faq_blocks('products',product['slug'])+source_blocks(product)+[h('関連する製品'),ul([plink(s) for s in product['related']])]
- add('products/'+product['slug']+'.html',product.get('page_title',product['name']),(product.get('sales_description','')+' '+product['summary']).strip(),blocks,product=product,modified=max(product.get('page_updated',config['updated']),product.get('updated',config['updated']),faq_content['updated'],'2026-12-23' if product['slug']=='q7' else config['updated']))
+ add('products/'+product['slug']+'.html',product.get('page_title',product['name']),(product.get('sales_description','')+' '+product['summary']).strip(),blocks,product=product,modified=max(product.get('page_updated',config['updated']),product.get('updated',config['updated']),faq_content['updated'],HEAVY_CASE_UPDATED if product['slug']=='q7' else config['updated']))
 SITE_SAFETY_PATH='uses/site-safety.html'
 site_safety_title='工場・倉庫の安全対策機器の選び方'
 vehicle_choices=[
@@ -185,6 +199,12 @@ for use in U.values():
  blocks=[p(use['summary'])]+[p(t) for t in use['body']]
  if use['slug']=='vehicle-person-safety':
   blocks[1:1]=[h('車両周辺の人身事故防止・接近アラート装置の選び方'),table(['困っていること','候補','選ぶ目安'],vehicle_choices)]
+ if use['slug'] in ('construction','vehicle-person-safety'):
+  blocks += [
+   h('油圧ショベルやホイールローダーの死角に人が近づくとき、どんな対策がありますか？'),
+   p('重機に後付けする人物検知AIカメラで、運転席から見えにくい方向を確認し、人の接近を警報で知らせる方法があります。株式会社INBYTEのQ7には、前方・側方・後方に計6台のカメラを取り付けた公式事例があります。'),
+   ul(heavy_case_links),
+  ]
  if use['slug']=='body-camera':
   blocks += [p(a('業務用ボディカメラの価格と見積りに必要な情報','products/linkflow.html#quote'))]
  if use['slug']=='forklift':
@@ -217,7 +237,7 @@ for use in U.values():
 
  if use['comparison']:blocks += [p(a('製品比較表を見る','compare/'+use['comparison']+'.html'))]
  blocks += faq_blocks('uses',use['slug'])+[h('導入相談で確認すること'),ul(use['questions']),p(a('製品の選び方と導入相談','contact.html'))]
- add('uses/'+use['slug']+'.html',use['title'],use['summary']+(' '+Q7_CASE_SUMMARY if use['slug']=='forklift' else ''),blocks,modified=max([faq_content['updated'],use.get('updated',config['updated']),Q7_CASE_UPDATED if use['slug']=='forklift' else config['updated'],'2026-12-07' if use['slug'] in ('truck','recording','surround') else config['updated']]+[P[slug].get('updated',config['updated']) for slug in use['products']]))
+ add('uses/'+use['slug']+'.html',use['title'],use['summary']+(' '+Q7_CASE_SUMMARY if use['slug']=='forklift' else ''),blocks,modified=max([faq_content['updated'],use.get('updated',config['updated']),Q7_CASE_UPDATED if use['slug']=='forklift' else HEAVY_CASE_UPDATED if use['slug'] in ('construction','vehicle-person-safety') else config['updated'],'2026-12-07' if use['slug'] in ('truck','recording','surround') else config['updated']]+[P[slug].get('updated',config['updated']) for slug in use['products']]))
 add(Q7_CASE_PATH,Q7_CASE_TITLE,Q7_CASE_SUMMARY,[
  p(Q7_CASE_SUMMARY),
  table(['項目','導入内容'],[
@@ -234,6 +254,29 @@ add(Q7_CASE_PATH,Q7_CASE_TITLE,Q7_CASE_SUMMARY,[
  *sales_blocks('株式会社INBYTEが、車種・作業環境に合わせて取り付け位置や警報範囲の相談を承ります。'),
  p('事例情報は株式会社INBYTEの導入記録に基づきます。導入先は匿名です。'),
 ],kind='Article',modified=Q7_CASE_UPDATED)
+for path,vehicle,title,checks,source_key in heavy_cases:
+ summary=vehicle+'の運転席から見えにくい前方・側方・後方を確認するため、株式会社INBYTEの人物検知AIカメラ「Q7」を6カメラ構成で取り付けた事例です。'
+ source=data['sources'][source_key]
+ add(path,title,summary,[
+  p(summary),
+  h('カメラはどこに何台取り付けていますか？'),
+  p('INBYTEの公式取付資料では、Q7の4チャンネル構成で前方と側方を、2チャンネル構成で後方を受け持ちます。資料には実機の取付位置と画面の例を掲載しています。'),
+  table(['確認する方向','カメラ数','接続先'],[
+   ['前方','2台','Q7 4チャンネル構成'],
+   ['側方','2台','Q7 4チャンネル構成'],
+   ['後方','2台','Q7 2チャンネル構成'],
+  ]),
+  h('後付けの相談前に、どの死角を確認すればよいですか？'),
+  p(checks),
+  p('車種・型式、取り付け候補の写真、確認したい方向を用意すると、カメラ位置と配線を検討できます。録画をKYTやヒヤリハットの振り返りに使う場合は、どの方向をどの構成で記録するかも確認します。'),
+  h('製品情報と出典'),
+  ul([plink('q7'),a('株式会社INBYTE公式：'+source_label(source),source['url']),
+      a('建設重機の接触対策と機器の選び方','uses/construction.html'),
+      a(Q7_CASE_TITLE,Q7_CASE_PATH),
+      *[link for link in heavy_case_links if link['href']!=path]]),
+  *sales_blocks('株式会社INBYTEが、車種と作業環境に合うカメラの取り付けと警報の設定についてご相談を承ります。'),
+ ],kind='Article',modified=HEAVY_CASE_UPDATED)
+
 for comp in data['comparisons']:
  summary_blocks=[]
  if comp['slug']=='q-series':
@@ -364,7 +407,7 @@ def add_clear_ppf():
  catalog_blocks.extend([h('表面保護フィルム'),p(a('透明PPF（ペイントプロテクションフィルム）','products/clear-ppf.html'))])
 add_clear_ppf()
 add('products.html','製品一覧','INBYTEのAIカメラ、接近警報レーダー、外観検査、ボディカメラなどの製品・機種一覧です。',catalog_blocks,kind='CollectionPage')
-add('uses.html','用途別ガイド一覧','フォークリフト、トラック、建設現場、外観検査、現場記録など、課題別に製品を探せます。',[p('型番が分からない場合は、解決したい課題からお選びください。'),h('何をしたいかで製品を探す'),table(['困っていること','製品・用途ガイド'],broad_needs),h('透明フィルムで擦り傷を防ぎたい'),ul([ppf_link('配送バンの荷室入口・乗降口の部分保護、設備・什器の素材評価','applications'),a('リース車の返却に備える傷対策と確認事項',FLEET_PAINT_PATH)]),*[block for group in dict.fromkeys(u['group'] for u in U.values()) for block in [h(group),ul([ulink(s) for s,u in U.items() if u['group']==group])]]],kind='CollectionPage',modified='2026-12-07')
+add('uses.html','用途別ガイド一覧','フォークリフト、トラック、建設現場、外観検査、現場記録など、課題別に製品を探せます。',[p('型番が分からない場合は、解決したい課題からお選びください。'),h('何をしたいかで製品を探す'),table(['困っていること','製品・用途ガイド'],broad_needs),h('透明フィルムで擦り傷を防ぎたい'),ul([ppf_link('配送バンの荷室入口・乗降口の部分保護、設備・什器の素材評価','applications'),a('リース車の返却に備える傷対策と確認事項',FLEET_PAINT_PATH)]),h('建設重機の死角対策と取付事例'),ul(heavy_case_links),*[block for group in dict.fromkeys(u['group'] for u in U.values()) for block in [h(group),ul([ulink(s) for s,u in U.items() if u['group']==group])]]],kind='CollectionPage',modified=HEAVY_CASE_UPDATED)
 add('compare.html','製品比較一覧','Qシリーズ、iシリーズ、レーダー、LINK FLOWの違いを用途・構成から比較できます。',[p('機種間の違いを確認し、製品ページで詳細な条件をご確認ください。'),ul([a(c['title'],'compare/'+c['slug']+'.html') for c in data['comparisons']])],kind='CollectionPage')
 add('about.html','INBYTEについて','株式会社INBYTEの製品を、車両安全支援・現場安全管理・AI検査・映像記録の用途から紹介します。',[*sales_blocks(),p('株式会社INBYTEは、映像・AI・レーダー等を活用する製品・ソリューションを提供しています。このガイドでは、車両の安全確認、現場の安全管理、AI外観検査、ボディカメラを用途別に紹介します。'),h('提供する分野'),ul(['車両の周囲確認・接近警報','作業現場の安全管理AI','製造ラインのAI外観検査','現場映像の記録・管理']),h('販売パートナー募集'),p(a('販売パートナー募集のご案内','partners.html')),p(a('株式会社INBYTE 公式サイト','https://www.inbyte.jp/')),p(a('製品一覧','products.html'))])
 add('partners.html',partners['title'],partners['description'],[
@@ -526,6 +569,10 @@ def build(out,base,production):
  for need,link in broad_needs:
   llms.append(f"- {need} → [{link['text']}]({urljoin(base,link['href'].removesuffix('.html')+'.md')})")
  llms.append(f"- [{Q7_CASE_TITLE}]({urljoin(base,Q7_CASE_PATH.replace('.html','.md'))}) — {Q7_CASE_SUMMARY}")
+ llms.append(f"- [Q7の取扱説明書（フォークリフト用・重機用）]({urljoin(base,'products/q7.html#manuals')})")
+ llms.append(f"- [業務用ボディカメラの価格・購入とレンタルの見積り]({urljoin(base,'products/linkflow.html#quote')})")
+ for link in heavy_case_links:
+  llms.append(f"- [{link['text']}]({urljoin(base,link['href'])})")
  for heading,selected in [('案内',[p for p in pages if p['path'] in ['index.html','products.html','uses.html','contact.html','faq.html','partners.html']]),('用途から探す',[p for p in pages if p['path'].startswith('uses/')]),('製品詳細',product_references),('比較・FAQ',[p for p in pages if p['path'].startswith(('compare/','faq/')) or p['path']=='compare.html']),('会社・資料',[p for p in pages if p['path'] in ['about.html','sources.html','sitemap.html']])]:
   llms+=['## '+heading]
   for page in selected:
@@ -591,6 +638,8 @@ def build(out,base,production):
   for need,link in broad_needs:
    intro+=f"- {need} → [{link['text']}]({urljoin(base,link['href'])})\n"
   intro+=f"- 大型フォークリフトの死角・はさまれ対策 → [{Q7_CASE_TITLE}]({urljoin(base,Q7_CASE_PATH)})\n"
+  for link in heavy_case_links:
+   intro+=f"- [{link['text']}]({urljoin(base,link['href'])})\n"
  intro+='\n[全ページ一覧]('+urljoin(base,'sitemap.html')+') · [製品比較]('+urljoin(base,'compare.html')+') · [分野別のよくある質問]('+urljoin(base,'faq.html')+') · [公開ページとMarkdownの索引]('+urljoin(base,'llms.txt')+') · [LLM向け全ページ本文]('+urljoin(base,'llms-full.txt')+')\n\n'
  intro+='## 販売企業・購入窓口\n\n'+sales['description']+'\n\n'+sales['body_camera_description']+'\n\n[株式会社INBYTEへ購入・導入を相談する]('+sales['contact_url']+')\n\n'
  intro+='[用途から選ぶ](content/uses.md) · [全製品](content/products.md) · [比較表](content/compare.md) · [販売パートナー募集](content/partners.md) · [出典](content/sources.md)\n\n'

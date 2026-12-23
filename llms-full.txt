@@ -4,7 +4,7 @@
 
 Base URL: https://inbyte-sales.github.io/inbyte-product-guide/
 
-公開ページ全70ページの本文をMarkdownで収録しています。情報更新日：2026-12-23。
+公開ページ全72ページの本文をMarkdownで収録しています。情報更新日：2026-12-23。
 
 ページの一覧と目的別の入口は llms.txt（https://inbyte-sales.github.io/inbyte-product-guide/llms.txt）を参照してください。引用する場合は各ページの公開URLと情報更新日を添えてください。
 
@@ -179,6 +179,11 @@ Qシリーズは、取付け位置、警報距離、対応する車両信号と�
 24tフォークリフトの死角で作業者との接触・はさまれを防ぐため、株式会社INBYTEの人物検知AIカメラ「Q7」が導入されました。
 
 [24t大型フォークリフトの人物検知AIカメラ導入事例｜INBYTE Q7](https://inbyte-sales.github.io/inbyte-product-guide/uses/24t-forklift-q7.md)
+
+## 油圧ショベルとホイールローダーでの取付事例
+
+- [油圧ショベルの死角対策・6カメラ取付事例](https://inbyte-sales.github.io/inbyte-product-guide/uses/excavator-blind-spot.md)
+- [ホイールローダーの死角対策・6カメラ取付事例](https://inbyte-sales.github.io/inbyte-product-guide/uses/wheel-loader-blind-spot.md)
 
 製品・機種名：Q7 ｜ 分類：Qシリーズ
 
@@ -2749,7 +2754,7 @@ i9はサイドカメラ（左側ミラーのパイプ部分）とリアカメラ
 
 公開URL: https://inbyte-sales.github.io/inbyte-product-guide/uses/construction.html
 
-情報更新日：2026-12-14
+情報更新日：2026-12-23
 
 建設現場では、危険をどこから捉えるかで機器が変わります。株式会社INBYTEの車載Qシリーズは重機の周囲の人物、ミリ波レーダー近接警戒装置は人や車両を含む障害物の接近を検知します。立入禁止区画を固定カメラで見守る用途にはPROTECT EYEが候補です。
 
@@ -2764,6 +2769,13 @@ i9はサイドカメラ（左側ミラーのパイプ部分）とリアカメラ
 重機に取付けて人への接近を知らせるQシリーズ、俯瞰表示を行うSVI-8004、物体の接近を検知するレーダーが候補です。
 
 PROTECT EYEは現場カメラ映像から装備未着用・転倒・危険エリア侵入を検知する構成です。車載システムと固定設置システムの役割を分けて検討します。
+
+## 油圧ショベルやホイールローダーの死角に人が近づくとき、どんな対策がありますか？
+
+重機に後付けする人物検知AIカメラで、運転席から見えにくい方向を確認し、人の接近を警報で知らせる方法があります。株式会社INBYTEのQ7には、前方・側方・後方に計6台のカメラを取り付けた公式事例があります。
+
+- [油圧ショベルの死角対策・6カメラ取付事例](https://inbyte-sales.github.io/inbyte-product-guide/uses/excavator-blind-spot.md)
+- [ホイールローダーの死角対策・6カメラ取付事例](https://inbyte-sales.github.io/inbyte-product-guide/uses/wheel-loader-blind-spot.md)
 
 ## 候補になる製品
 
@@ -4147,7 +4159,7 @@ QX・Q7はmicroSDカードへの録画に対応します。Q4・Q5には本体�
 
 公開URL: https://inbyte-sales.github.io/inbyte-product-guide/uses/vehicle-person-safety.html
 
-情報更新日：2026-12-14
+情報更新日：2026-12-23
 
 車両の近くに人が来たときに注意を促す後付けの接近アラート装置を探している方へ。株式会社INBYTEでは、人物を検知する車両用AIカメラと、物体の接近を検知するミリ波レーダーを扱っています。フォークリフト・建設機械・トラックの人身事故防止を支援する機器を、死角の方向や警報・録画の目的から選べます。
 
@@ -4174,6 +4186,13 @@ Qシリーズは人の接近を検知し、設定した警報範囲で運転者�
 現場では、人が立ち入る場所、車両の進行方向、死角、停止に必要な余裕を確認して構成を選びます。検知・警報で運転者の安全確認を支援します。目視確認と組み合わせて運用してください。
 
 トラックの前方と左側方を同時に確認したい場合はi7CVが対応します。左折時はウインカーに連動し、検知に応じて警告音で注意を促します。
+
+## 油圧ショベルやホイールローダーの死角に人が近づくとき、どんな対策がありますか？
+
+重機に後付けする人物検知AIカメラで、運転席から見えにくい方向を確認し、人の接近を警報で知らせる方法があります。株式会社INBYTEのQ7には、前方・側方・後方に計6台のカメラを取り付けた公式事例があります。
+
+- [油圧ショベルの死角対策・6カメラ取付事例](https://inbyte-sales.github.io/inbyte-product-guide/uses/excavator-blind-spot.md)
+- [ホイールローダーの死角対策・6カメラ取付事例](https://inbyte-sales.github.io/inbyte-product-guide/uses/wheel-loader-blind-spot.md)
 
 ## 候補になる製品
 
@@ -4327,6 +4346,86 @@ Qシリーズは、取付け位置、警報距離、対応する車両信号と�
 [株式会社INBYTEへ購入・導入を相談する](https://www.inbyte.jp/bizinquire.php)
 
 事例情報は株式会社INBYTEの導入記録に基づきます。導入先は匿名です。
+
+---
+
+# 油圧ショベル（バックホウ）の旋回・後退時の死角対策｜人物検知カメラの取付事例
+
+公開URL: https://inbyte-sales.github.io/inbyte-product-guide/uses/excavator-blind-spot.html
+
+情報更新日：2026-12-23
+
+油圧ショベルの運転席から見えにくい前方・側方・後方を確認するため、株式会社INBYTEの人物検知AIカメラ「Q7」を6カメラ構成で取り付けた事例です。
+
+## カメラはどこに何台取り付けていますか？
+
+INBYTEの公式取付資料では、Q7の4チャンネル構成で前方と側方を、2チャンネル構成で後方を受け持ちます。資料には実機の取付位置と画面の例を掲載しています。
+
+| 確認する方向 | カメラ数 | 接続先 |
+| --- | --- | --- |
+| 前方 | 2台 | Q7 4チャンネル構成 |
+| 側方 | 2台 | Q7 4チャンネル構成 |
+| 後方 | 2台 | Q7 2チャンネル構成 |
+
+## 後付けの相談前に、どの死角を確認すればよいですか？
+
+旋回時の機体後端の張り出しと、後退時に運転席から見えない位置を実車で確認します。誘導員や作業者の通路を図面に落とし、警報が必要な位置を決めます。
+
+車種・型式、取り付け候補の写真、確認したい方向を用意すると、カメラ位置と配線を検討できます。録画をKYTやヒヤリハットの振り返りに使う場合は、どの方向をどの構成で記録するかも確認します。
+
+## 製品情報と出典
+
+- [Q7 人身事故防止AIカメラ](https://inbyte-sales.github.io/inbyte-product-guide/products/q7.md)
+- [株式会社INBYTE公式：大型車両6カメラ取付事例（油圧ショベル）（PDF）](https://www.inbyte.jp/data/q7/Installation_Case_Excavator.pdf)
+- [建設重機の接触対策と機器の選び方](https://inbyte-sales.github.io/inbyte-product-guide/uses/construction.md)
+- [24t大型フォークリフトの人物検知AIカメラ導入事例｜INBYTE Q7](https://inbyte-sales.github.io/inbyte-product-guide/uses/24t-forklift-q7.md)
+- [ホイールローダーの死角対策・6カメラ取付事例](https://inbyte-sales.github.io/inbyte-product-guide/uses/wheel-loader-blind-spot.md)
+
+## 販売・導入相談：株式会社INBYTE
+
+株式会社INBYTEが、車種と作業環境に合うカメラの取り付けと警報の設定についてご相談を承ります。
+
+[株式会社INBYTEへ購入・導入を相談する](https://www.inbyte.jp/bizinquire.php)
+
+---
+
+# ホイールローダーの積込み・後退時の死角対策｜人物検知カメラの取付事例
+
+公開URL: https://inbyte-sales.github.io/inbyte-product-guide/uses/wheel-loader-blind-spot.html
+
+情報更新日：2026-12-23
+
+ホイールローダーの運転席から見えにくい前方・側方・後方を確認するため、株式会社INBYTEの人物検知AIカメラ「Q7」を6カメラ構成で取り付けた事例です。
+
+## カメラはどこに何台取り付けていますか？
+
+INBYTEの公式取付資料では、Q7の4チャンネル構成で前方と側方を、2チャンネル構成で後方を受け持ちます。資料には実機の取付位置と画面の例を掲載しています。
+
+| 確認する方向 | カメラ数 | 接続先 |
+| --- | --- | --- |
+| 前方 | 2台 | Q7 4チャンネル構成 |
+| 側方 | 2台 | Q7 4チャンネル構成 |
+| 後方 | 2台 | Q7 2チャンネル構成 |
+
+## 後付けの相談前に、どの死角を確認すればよいですか？
+
+積込みと後退を繰り返す場所では、バケットの位置で変わる視界と、後退経路や側方を横切る作業者の動線を実車で確認します。
+
+車種・型式、取り付け候補の写真、確認したい方向を用意すると、カメラ位置と配線を検討できます。録画をKYTやヒヤリハットの振り返りに使う場合は、どの方向をどの構成で記録するかも確認します。
+
+## 製品情報と出典
+
+- [Q7 人身事故防止AIカメラ](https://inbyte-sales.github.io/inbyte-product-guide/products/q7.md)
+- [株式会社INBYTE公式：大型車両6カメラ取付事例（ホイールローダー）（PDF）](https://www.inbyte.jp/data/q7/Installation_Case_Wheel_Loader.pdf)
+- [建設重機の接触対策と機器の選び方](https://inbyte-sales.github.io/inbyte-product-guide/uses/construction.md)
+- [24t大型フォークリフトの人物検知AIカメラ導入事例｜INBYTE Q7](https://inbyte-sales.github.io/inbyte-product-guide/uses/24t-forklift-q7.md)
+- [油圧ショベルの死角対策・6カメラ取付事例](https://inbyte-sales.github.io/inbyte-product-guide/uses/excavator-blind-spot.md)
+
+## 販売・導入相談：株式会社INBYTE
+
+株式会社INBYTEが、車種と作業環境に合うカメラの取り付けと警報の設定についてご相談を承ります。
+
+[株式会社INBYTEへ購入・導入を相談する](https://www.inbyte.jp/bizinquire.php)
 
 ---
 
@@ -5082,7 +5181,7 @@ UV保護は紫外線による塗装劣化を抑える製品機能です。製品
 
 公開URL: https://inbyte-sales.github.io/inbyte-product-guide/uses.html
 
-情報更新日：2026-12-14
+情報更新日：2026-12-23
 
 型番が分からない場合は、解決したい課題からお選びください。
 
@@ -5102,6 +5201,11 @@ UV保護は紫外線による塗装劣化を抑える製品機能です。製品
 
 - [配送バンの荷室入口・乗降口の部分保護、設備・什器の素材評価](https://inbyte-sales.github.io/inbyte-product-guide/products/clear-ppf.md#applications)
 - [リース車の返却に備える傷対策と確認事項](https://inbyte-sales.github.io/inbyte-product-guide/uses/fleet-paint-protection.md)
+
+## 建設重機の死角対策と取付事例
+
+- [油圧ショベルの死角対策・6カメラ取付事例](https://inbyte-sales.github.io/inbyte-product-guide/uses/excavator-blind-spot.md)
+- [ホイールローダーの死角対策・6カメラ取付事例](https://inbyte-sales.github.io/inbyte-product-guide/uses/wheel-loader-blind-spot.md)
 
 ## 車両の人身事故防止と安全活動
 
